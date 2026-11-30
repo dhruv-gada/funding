@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-29T21:50:00+00:00",
-  "run_label": "Evening brief · Nov 29, 2026",
+  "last_updated": "2026-11-30T13:55:00+00:00",
+  "run_label": "Morning brief · Nov 30, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "A sixth straight quiet holiday-weekend brief with no new bio×AI deal; the window is still defined by Isomorphic's $5B Series C and pharma licensing AI design on back-loaded terms",
-    "summary": "Disclosed, closed bio×AI venture in the 45-day window holds at about $6.02B, with Isomorphic's $5B Series C (Nov 17) roughly 83% of it, and the 7-day closed-venture count stays at about $11M (Leash Bio, Nov 24). The latest deal is still Schrödinger–ENPICOM (closed Nov 25, ~€22M all cash), the window's second AI-platform company buying a tool maker after Astromech's $230M all-stock deal for Form Bio. The largest partnership headlines remain Third Rock–Funnel (up to ~$2.16B) and argenx–Unnatural Products ($550M cash).",
+    "headline": "US offices reopen to a thin deal tape: the only new bio×AI money is a Chinese closed-loop protein-design round and a $500M generalist fund that files drug discovery under physical AI, while Isomorphic's $5B still defines the window",
+    "summary": "Disclosed, closed bio×AI venture in the 45-day window is about $5.82B after the Oct 15 deals aged out, with Isomorphic's $5B Series C (Nov 17) about 86% of it; the 7-day closed-venture count stays at about $11M (Leash Bio, Nov 24) plus Liying Bio's Series A+ of more than RMB 100M (Nov 27), which has no USD figure. The new money this morning is Liying's round for AI protein design tied to cell-free production and Chemistry's $500M second fund (Nov 30), which counts drug discovery as part of physical AI. The largest partnership headlines remain Third Rock–Funnel (up to ~$2.16B) and argenx–Unnatural Products ($550M cash).",
     "themes": [
       {
         "title": "AI labs move from vendor to drug owner, and design platforms find new kinds of buyers",
@@ -16,7 +16,7 @@
       },
       {
         "title": "Make, test and manufacture: money for the physical layer",
-        "detail": "Warp ($215M, chemistry robots), Multiply Labs ($75M, robotic biomanufacturing), Opentrons ($40M Series E for AI-driven benchtop robots already in most top-20 pharma labs), Xaira's X-Automate and Rivercell (€22M) all bet the bottleneck has moved from design to the lab. Danaher is building NVIDIA AI into its instruments for closed-loop experiments, and Anthropic's filing talks about models running lab robots. UCB's Nov 4 deal with Cradle and Roche's Nov 5 deal with Chai are the software side of the same split: pharma keeps the wet lab and licenses the design models (Cradle's retrain on each batch of UCB results; Chai-3 goes across Roche's discovery programs). The Nov 9 argenx deal puts a price on a working make-and-test loop: $550M in cash for machine learning tied to massively parallel peptide synthesis and direct-to-biology screening, bought by a partner that had watched it run for more than two years. XtalPi's Pierre Fabre deal the same day also sells AI and robotics as one package. Automation is also reaching the cell supply itself: on Nov 10 Mitsui Chemicals took a stake in iORGANBIO, which makes human cells and organoids for drug testing in a closed loop of AI, single-cell readouts and robots, and will co-develop culture conditions with it. Revenue-stage protein design is following the same playbook: Biomatter's $18M Series A (Nov 12), led by Astanor, pays for a 2,000 m² Vilnius design-and-test site to shorten enzyme design cycles for customers that include AstraZeneca and Sanofi. Chinese platforms are bundling the same way: BioMap's Nov 12 partner slate, with no terms, includes MegaStream TechBio, an automated closed-loop discovery venture with Harbour BioMed, and an AI biomanufacturing lab with Revvity. Oral macrocycles are the clearest product bet in this layer: argenx paid cash for Unnatural Products' peptide make-and-test loop on Nov 9, and four days later Hansoh hired AilsynBio's AI platform for the same drug class. The same bundle is drawing robot makers onto cap tables in China: Tourson Intelligence, which pairs an agent-driven protein design platform with its own wet lab, disclosed back-to-back Pre-A rounds (Nov 9, several hundred million yuan) with lab-automation maker MegaRobo among the backers. And the layer is now drawing sovereign money at scale: on Nov 19 MegaRobo, the same Beijing automation maker that backed Tourson, raised nearly $200M led by the Oman Investment Authority for robotic drug-screening labs (plus chip-line inspection), with a Hong Kong IPO filing still pending. Seed money is following the same logic: Capable's $38M seed (Oct 16), backed by Cathay Innovation and Abstract with Andrej Karpathy and Fidji Simo as angels, pays for a San Francisco lab that grew roughly elevenfold in weeks so AI-designed peptides can be made and tested fast enough to feed the next design, starting with a sleep program now entering preclinical safety work."
+        "detail": "Warp ($215M, chemistry robots), Multiply Labs ($75M, robotic biomanufacturing), Opentrons ($40M Series E for AI-driven benchtop robots already in most top-20 pharma labs), Xaira's X-Automate and Rivercell (€22M) all bet the bottleneck has moved from design to the lab. Danaher is building NVIDIA AI into its instruments for closed-loop experiments, and Anthropic's filing talks about models running lab robots. UCB's Nov 4 deal with Cradle and Roche's Nov 5 deal with Chai are the software side of the same split: pharma keeps the wet lab and licenses the design models (Cradle's retrain on each batch of UCB results; Chai-3 goes across Roche's discovery programs). The Nov 9 argenx deal puts a price on a working make-and-test loop: $550M in cash for machine learning tied to massively parallel peptide synthesis and direct-to-biology screening, bought by a partner that had watched it run for more than two years. XtalPi's Pierre Fabre deal the same day also sells AI and robotics as one package. Automation is also reaching the cell supply itself: on Nov 10 Mitsui Chemicals took a stake in iORGANBIO, which makes human cells and organoids for drug testing in a closed loop of AI, single-cell readouts and robots, and will co-develop culture conditions with it. Revenue-stage protein design is following the same playbook: Biomatter's $18M Series A (Nov 12), led by Astanor, pays for a 2,000 m² Vilnius design-and-test site to shorten enzyme design cycles for customers that include AstraZeneca and Sanofi. Chinese platforms are bundling the same way: BioMap's Nov 12 partner slate, with no terms, includes MegaStream TechBio, an automated closed-loop discovery venture with Harbour BioMed, and an AI biomanufacturing lab with Revvity. Oral macrocycles are the clearest product bet in this layer: argenx paid cash for Unnatural Products' peptide make-and-test loop on Nov 9, and four days later Hansoh hired AilsynBio's AI platform for the same drug class. The same bundle is drawing robot makers onto cap tables in China: Tourson Intelligence, which pairs an agent-driven protein design platform with its own wet lab, disclosed back-to-back Pre-A rounds (Nov 9, several hundred million yuan) with lab-automation maker MegaRobo among the backers. And the layer is now drawing sovereign money at scale: on Nov 19 MegaRobo, the same Beijing automation maker that backed Tourson, raised nearly $200M led by the Oman Investment Authority for robotic drug-screening labs (plus chip-line inspection), with a Hong Kong IPO filing still pending. Seed money is following the same logic: Capable's $38M seed (Oct 16), backed by Cathay Innovation and Abstract with Andrej Karpathy and Fidji Simo as angels, pays for a San Francisco lab that grew roughly elevenfold in weeks so AI-designed peptides can be made and tested fast enough to feed the next design, starting with a sleep program now entering preclinical safety work. The loop is being funded as a factory in China too: on Nov 27 Liying Bio closed a Series A+ of more than RMB 100M (Haohe Capital lead) to mass-build its integrated design-and-test machines and expand GMP protein production, and on Nov 30 generalist firm Chemistry raised a $500M second fund that files drug discovery under physical AI."
       },
       {
         "title": "Scale of data over number of platforms: big tech and pharma pay for the data layer, and investors now fund simulated data and physics too",
@@ -76,10 +76,9 @@
         "player": "NVIDIA",
         "kind": "Big tech",
         "direction": "In the cap tables and now inside lab instruments",
-        "detail": "NVentures joined Basecamp's $140M Series C, NVIDIA-backed Iambic raised $172.5M in its IPO (with the overallotment), and Danaher is building NVIDIA computing and BioNeMo models into its lab instruments. NVIDIA rarely leads, but it now spans model companies, public drug developers and lab hardware. It is also supplying compute in kind to Biohub's virtual-cell coalition.",
+        "detail": "NVentures joined Basecamp's $140M Series C, NVIDIA-backed Iambic raised $172.5M in its IPO (with the overallotment), and Danaher is building NVIDIA computing and BioNeMo models into its lab instruments. NVIDIA rarely leads, but it now spans model companies, public drug developers and lab hardware. It is also supplying compute in kind to Biohub's virtual-cell coalition. Its two Oct 15 deals (Iambic's IPO and the Danaher instrument tie-up) aged out of the 45-day window this run; its remaining in-window link is as an anchor in Anthropic's $26B private placement alongside the IPO.",
         "evidence": [
-          "2026-10-15-iambic-ipo",
-          "2026-10-15-danaher-nvidia-autonomous-lab"
+          "2026-10-26-anthropic-s1-drug-rd"
         ]
       },
       {
@@ -100,7 +99,6 @@
         "detail": "AstraZeneca signed insitro for MASH and cardiomyopathy targets, a term sheet with Oracle for AI trial recruitment (starting in Abu Dhabi with M42), a research deal with Tremont AI for AI-read preclinical toxicology, invested in Multiply Labs' $75M round, partners with Pathos on an ER PROTAC and is exploring up to 30 trials in Abu Dhabi by 2030. On Nov 18 it disclosed a renewal of its Tempus AI oncology data and model collaboration for 2027–2031, about $200M in fees with a $32M yearly minimum.",
         "evidence": [
           "2026-11-18-astrazeneca-tempus-renewal",
-          "2026-10-15-astrazeneca-insitro",
           "2026-10-20-astrazeneca-oracle-trials",
           "2026-10-28-astrazeneca-tremont-ai",
           "2026-10-23-pathos-series-e",
@@ -180,14 +178,15 @@
         ]
       },
       {
-        "player": "Generalist growth & software VCs (Sequoia, Greenoaks, a16z, Thrive, Bessemer, Insight)",
+        "player": "Generalist growth & software VCs (Sequoia, Greenoaks, a16z, Thrive, Bessemer, Insight, Chemistry)",
         "kind": "VC",
         "direction": "Bringing software-scale cheques to AI drug design, now to open-model platforms as well as drug developers",
-        "detail": "Greenoaks and Sequoia co-led Isomorphic's $5B Series C on Nov 17, with Andreessen Horowitz joining as a new investor and Thrive, which led the $2.1B Series B in May, returning. These funds usually back software and frontier AI labs, so their entry treats AI drug design as a platform business rather than a pipeline bet. On Nov 18 Bessemer led Boltz's $110M Series A, with a16z, a seed co-lead, investing again; both firms pitch it as a usage-priced software business whose open models already reach top-20 pharma, the same platform logic they apply to coding tools. Insight Partners co-led Leash Biosciences' $11M with Innovation Endeavors on Nov 24, a smaller cheque with the same software logic: Leash sells lab-measured training environments to AI agent builders rather than drugs.",
+        "detail": "Greenoaks and Sequoia co-led Isomorphic's $5B Series C on Nov 17, with Andreessen Horowitz joining as a new investor and Thrive, which led the $2.1B Series B in May, returning. These funds usually back software and frontier AI labs, so their entry treats AI drug design as a platform business rather than a pipeline bet. On Nov 18 Bessemer led Boltz's $110M Series A, with a16z, a seed co-lead, investing again; both firms pitch it as a usage-priced software business whose open models already reach top-20 pharma, the same platform logic they apply to coding tools. Insight Partners co-led Leash Biosciences' $11M with Innovation Endeavors on Nov 24, a smaller cheque with the same software logic: Leash sells lab-measured training environments to AI agent builders rather than drugs. Former Bessemer, a16z and Index partners at Chemistry closed a $500M second fund on Nov 30 that lists drug discovery as one of four areas, treating it as part of physical AI and robotics; it has not yet named a bio investment.",
         "evidence": [
           "2026-11-18-boltz-series-a",
           "2026-10-08-isomorphic-series-c-talks",
-          "2026-11-24-leash-bio-financing"
+          "2026-11-24-leash-bio-financing",
+          "2026-11-30-chemistry-second-fund"
         ]
       },
       {
@@ -220,8 +219,6 @@
         "direction": "Positioning for AI-biotech IPOs, late rounds and data partnerships",
         "detail": "ARK and Duquesne indicated about 40% of Iambic's IPO, ARK, Janus Henderson and Driehaus took part in Recursion's $200M follow-on, CPP Investments is in Hexagon's Series C, the UK's Sovereign AI fund co-led Potential Sciences' seed and added supercomputer time, the Abu Dhabi Investment Council and Duke's endowment joined Biossil's $153M round, Abu Dhabi is offering its health data to AI drug companies, and the US Energy Department pledged more than $500M over five years to Biohub's open cell-data effort. Aramco's venture arm Prosperity7 joined INFevo's Chinese virtual-cell Pre-A (more than RMB 100M) on Nov 16. MGX, Temasek and the UK Sovereign AI Fund all returned for Isomorphic's $5B Series C (Nov 17). IQT, the US intelligence community's venture arm, backed Tesorai's $5.3M proteomics-data seed on Nov 18. Oman's sovereign fund led MegaRobo's round of nearly $200M (Nov 19) for AI-run robotic labs, the first Gulf-led lab-automation deal in the window.",
         "evidence": [
-          "2026-10-15-iambic-ipo",
-          "2026-10-15-recursion-offering-sanofi",
           "2026-10-23-hexagon-bio-series-c",
           "2026-10-23-abudhabi-isomorphic",
           "2026-11-05-potential-sciences-seed",
@@ -262,17 +259,18 @@
         ]
       },
       {
-        "player": "Chinese venture firms & AI incubators (Qiming, HongShan, Shunwei, Legend, IDG, XtalPi)",
+        "player": "Chinese venture firms & AI incubators (Qiming, HongShan, Shunwei, Legend, IDG, Haohe, XtalPi)",
         "kind": "VC",
         "direction": "Incubating domestic copies of US AI-bio models: virtual cells and agent-run clinical development",
-        "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. They follow Golden Tripod's place in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C (Nov 9). Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab.",
+        "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. They follow Golden Tripod's place in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C (Nov 9). Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab. Haohe Capital extended the pattern into manufacturing on Nov 27, leading Liying Bio's Series A+ of more than RMB 100M for AI protein design tied to cell-free expression and GMP production, with a Shenzhen district state group alongside.",
         "evidence": [
           "2026-11-16-catax-ai-seed",
           "2026-11-16-infevo-pre-a",
           "2026-11-09-tourson-pre-a-plus",
           "2026-11-09-sanyou-series-c",
           "2026-11-19-yuanshi-pre-a",
-          "2026-11-18-onex-intelligence-first-round"
+          "2026-11-18-onex-intelligence-first-round",
+          "2026-11-27-liying-bio-series-a-plus"
         ]
       },
       {
@@ -341,11 +339,86 @@
       "Lab automation money from the Gulf: whether MegaRobo's Hong Kong IPO moves after its Oman-led round of nearly $200M, whether Oman or other Gulf funds pair it with a local lab build-out, and whether US automation players (Opentrons, Multiply Labs, Automata) answer with raises of their own",
       "Data and genetics contracts: whether Tempus's filing or Q4 call adds detail on the AstraZeneca renewal (and whether other pharma customers sign multi-year minimums), whether Vertex credits a clinical program to Genomics or Genomics signs a second pharma for Mystra AI, and whether Bionsight and Astellas reach a preclinical candidate or convert the project into a licence with disclosed terms",
       "Training data as a product: whether Leash publishes the promised results that its Minos environments improve agent or model performance and names a first AI-lab or pharma buyer, and whether Xellar names a pharma partner (CSPC is the obvious one) or gets organ-chip data accepted under China's new-method pilot",
-      "Seed-stage closed-loop labs: whether Capable names its sleep-peptide candidate or shows preclinical safety data, adds programs or outside partners on its expanded Mission Bay lab, and whether other frontier-AI angels back similar own-the-lab seed rounds"
+      "Seed-stage closed-loop labs: whether Capable names its sleep-peptide candidate or shows preclinical safety data, adds programs or outside partners on its expanded Mission Bay lab, and whether other frontier-AI angels back similar own-the-lab seed rounds; and whether Liying Bio wins approval for its recombinant collagen filler, names industrial customers or starts selling its integrated design-and-test machines to other labs, and whether Chemistry's new fund leads its first AI drug-discovery or self-driving-lab round"
     ],
-    "since_last_run": "Quiet run: no new qualifying funding round, acquisition, partnership or IPO surfaced since this morning's brief, on the last day of the US Thanksgiving weekend, and no existing item changed status. This evening's searches across AI drug discovery funding, AI biotech acquisitions, pharma–AI licensing and antibody-design collaborations, protein design raises, lab automation, Chinese AI-pharma financings and the named leaders (Isomorphic, Xaira, insitro, Recursion, Insilico, Chai, Generate, Lila, Enveda) returned only weekend recaps of deals already recorded: Isomorphic's $5B Series C and Merck pact, Leash Bio's $11M, Boltz's $110M, Tesorai's $5.3M, AstraZeneca–Tempus and Schrödinger–ENPICOM. Screened out: AstraZeneca's purchase of Modella AI and Aureka's $100M Series B, both announced well before the 45-day window, and Chinese reports of an RMB 2B raise by ByteDance spin-off Anew Labs that give no date or investors and appear to restate its September financing. One non-deal signal: OpenAI said in a Nov 24 preprint that GPT-6.2 helped design proteins that were tested with partner Onava, with about 11% of 322 de novo designs binding their targets and 128 of 182 antibody redesigns keeping binding; it is a capability claim, not a transaction, so it is noted under OpenAI's mover entry only. Nothing aged out this run; the Oct 15 deals (AZ–insitro, Iambic's IPO, Recursion's offering, Danaher–NVIDIA) drop at the next brief. The 7-day closed-venture count stays at about $11M (Leash Bio, Nov 24). No prediction resolved, and the themes and watchlist are unchanged; with US offices reopening tomorrow and the pre-J.P. Morgan deal season starting, Monday's briefs should be busier."
+    "since_last_run": "Two new items since last night's brief, both small. Liying Bio, a Shenzhen AI protein-design company that runs designs through cell-free expression and on into GMP production, closed a Series A+ of more than RMB 100M on Nov 27, led by Haohe Capital with a Guangming district state group and a Nanjing health fund; no exact size was disclosed, so it adds nothing to the dollar totals. Chemistry, the early-stage firm of former Bessemer, a16z and Index partners, confirmed a $500M second fund on Nov 30 with drug discovery as one of four focus areas; it is fund capital, so it is not counted as venture. Updated: Tourson Intelligence (Nov 9) gains a second source, a Nov 17 repost that adds Qingke Holdings to its investors and confirms the two rounds totalled several hundred million yuan. Screened out: Incyte's $80M-upfront Genesis expansion and its Edison Scientific pact (both from May, resurfacing in feeds), AstraZeneca's Modella AI purchase (January), BioNexus's stock-paid licence of the CogniAI document platform (lab records software, no AI-biology angle), Kejun Pharmaceutical's Series C+ (a prodrug and mRNA developer where AI is secondary) and Aevius's $22M clinical-intelligence round (Nov 17), which could not be confirmed from a readable source. Aged out: the Oct 15 deals (AstraZeneca–insitro, Iambic's $172.5M IPO, Recursion's $200M offering, Danaher–NVIDIA), which lowers the window's closed venture total; NVIDIA's mover entry now rests on its Anthropic anchor stake. Movers: Haohe Capital joins the Chinese venture entry and Chemistry the generalist-VC entry. No prediction resolved; the AZ–insitro reference in the low-upfront call is now historical."
   },
   "items": [
+    {
+      "id": "2026-11-30-chemistry-second-fund",
+      "date": "2026-11-30",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "Chemistry",
+      "counterparty": "LPs not named",
+      "amount_usd": null,
+      "amount_label": "$500M second fund (LP commitments)",
+      "round": "Second venture fund",
+      "valuation_label": null,
+      "investors": [],
+      "area": "Early-stage VC: physical AI, robotics and drug discovery",
+      "summary": "Chemistry, the early-stage firm started in 2024 by Ethan Kurzweil (ex-Bessemer), Kristina Shen (ex-a16z) and Mark Goldberg (ex-Index), confirmed a $500M second fund, up from $350M in its first. It names biology and drug discovery as one of four focus areas, alongside physical AI and robotics, compute and applied AI.",
+      "why_invested": "Stated by the partners: AI has made the best outcomes larger, so a single early bet can return a whole fund, and $500M was sized to stay early-stage. Shen framed drug discovery as part of physical AI, because the wet lab is where models meet the real world. No bio-specific allocation or LPs were disclosed.",
+      "whats_next": "No check sizes or portfolio targets were given, and none of the first fund's named companies is a bio company. Watch for Chemistry's first lead in an AI drug-discovery or self-driving-lab round. Not counted in the venture total because it is fund capital, not money raised by a company.",
+      "why_it_matters": "A software-first generalist fund now pitches drug discovery as an extension of robotics and physical AI, which widens the pool of seed and Series A money for closed-loop labs beyond specialist biotech investors.",
+      "links": [
+        {
+          "title": "Fortune: Chemistry raises $500M second fund for physical AI, robotics and drug discovery",
+          "url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/"
+        },
+        {
+          "title": "TokenPost: Chemistry's $500M fund for physical AI and drug discovery",
+          "url": "https://www.tokenpost.com/news/business/65071"
+        },
+        {
+          "title": "TechCrunch (Jul 7): Chemistry's $500M second fund in an SEC filing",
+          "url": "https://techcrunch.com/2026/07/07/chemistry-ventures-is-raising-500m-for-its-second-fund/"
+        }
+      ],
+      "url": "https://fortune.com/2026/11/30/chemistry-raises-500-million-second-fund-back-physical-ai-robotics-drug-discovery/",
+      "source_name": "Fortune",
+      "first_seen": "2026-11-30T13:55:00+00:00"
+    },
+    {
+      "id": "2026-11-27-liying-bio-series-a-plus",
+      "date": "2026-11-27",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "Liying Bio (粒影生物)",
+      "counterparty": "Haohe Capital",
+      "amount_usd": null,
+      "amount_label": "Over RMB 100M (exact size undisclosed)",
+      "round": "Series A+",
+      "valuation_label": null,
+      "investors": [
+        "Haohe Capital (皓禾资本)",
+        "Guangming Science City Industrial Development Group",
+        "Nanjing Health Fund",
+        "Existing shareholders"
+      ],
+      "area": "AI protein design + cell-free expression (closed loop)",
+      "summary": "Shenzhen's Liying Bio, founded in 2022, links AI protein-design agents (ProteinCraft, ProteinFlow) to cell-free protein synthesis and automated testing, and carries the results through to pilot and GMP production for enzymes, recombinant collagen and other protein products. It closed a Series A+ of more than RMB 100M led by Haohe Capital, with a Guangming district state group and a Nanjing health fund joining.",
+      "why_invested": "Haohe's partner pointed to the team's own research and its build-out of a sales force; the Guangming group presented it as a flagship biomanufacturing company for the district. Likely also: the company says its loop now validates about 20,000 sequences a month, up from about 200, at a twentieth of the cost per experiment, and it already sells product, so investors are paying for throughput and revenue rather than a drug pipeline.",
+      "whats_next": "The money goes to upgrading the AI platform and building integrated design-and-test machines in volume, registering medical-device products (a recombinant collagen filler is the lead), adding industrial capacity, and sales. Watch for the device approval, named industrial customers (one report names Wanhua Chemical) and whether it sells its dry-wet machines to others.",
+      "why_it_matters": "In China, AI protein design is being funded as a manufacturing business with a closed design-make-test loop, the same physical-layer bet as Warp and Opentrons but aimed at industrial and consumer proteins rather than drugs.",
+      "links": [
+        {
+          "title": "NewTimeSpace: Liying Bio closes RMB 100M-level Series A+ led by Haohe Capital",
+          "url": "https://www.newtimespace.com/en/tech/1465906.html"
+        },
+        {
+          "title": "Startup Booted: Liying Biotechnology's Series A+ to scale AI protein design",
+          "url": "https://www.startupbooted.com/liying-biotechnology-secures-rmb-110m"
+        },
+        {
+          "title": "TechStartups: funding roundup, Nov 27 (Liying Biotechnology entry)",
+          "url": "https://techstartups.com/2026/11/27/startup-funding-news-today-november-27-2026-altair-semiconductor-zerith-vector-singularity-more/"
+        }
+      ],
+      "url": "https://www.newtimespace.com/en/tech/1465906.html",
+      "source_name": "NewTimeSpace",
+      "first_seen": "2026-11-30T13:55:00+00:00"
+    },
     {
       "id": "2026-11-25-schrodinger-enpicom",
       "date": "2026-11-25",
@@ -1611,7 +1684,8 @@
         "Zhongsheng Leading (中生引领)",
         "Zhoushan Tuyi (舟山途毅)",
         "Golden Tripod Capital (金鼎资本)",
-        "MegaRobo (镁伽科技)"
+        "MegaRobo (镁伽科技)",
+        "Qingke Holdings (清科控股)"
       ],
       "area": "AI protein design (agent + dry-wet closed loop)",
       "summary": "Wuxi-based Tourson Intelligence, founded in 2023, calls itself an AI biopharma factory: an agent-driven design platform (ToursynClaw) tied to its own wet lab and a library of designed proteins. It disclosed two back-to-back rounds totalling several hundred million yuan, the first led by a Shanghai state-owned tech investor and the second joined by Golden Tripod and lab-automation maker MegaRobo.",
@@ -1622,6 +1696,10 @@
         {
           "title": "ChinaVenture: Tourson Intelligence completes Pre-A and Pre-A+ rounds (Chinese)",
           "url": "https://m.chinaventure.com.cn/news/111-20261109-393954.html"
+        },
+        {
+          "title": "Sina Finance (repost of Jiqizhixin, Nov 17): Tourson's two rounds and investor comments (Chinese)",
+          "url": "https://finance.sina.cn/tech/2026-11-17/detail-iniyzhhm7702258.d.html?vt=4"
         }
       ],
       "url": "https://m.chinaventure.com.cn/news/111-20261109-393954.html",
@@ -3068,171 +3146,6 @@
       "url": "https://dealroom.co/news/164409-capable-raises-38m-seed-to-build-ai-drug-discovery-lab/",
       "source_name": "Dealroom",
       "first_seen": "2026-11-25T21:55:00+00:00"
-    },
-    {
-      "id": "2026-10-15-iambic-ipo",
-      "date": "2026-10-15",
-      "type": "IPO",
-      "status": "Closed",
-      "company": "Iambic Therapeutics",
-      "counterparty": "Public market investors",
-      "amount_usd": 172500000,
-      "amount_label": "$172.5M (incl. full overallotment)",
-      "round": "IPO (Nasdaq: IAM)",
-      "valuation_label": "$800M+ (reported at pricing)",
-      "investors": [
-        "ARK Investment Management (indicated)",
-        "Duquesne Family Office (indicated)"
-      ],
-      "area": "AI small-molecule design",
-      "summary": "NVIDIA-backed Iambic, which designs small-molecule cancer drugs with its own AI platform, priced its Nasdaq IPO at $16, the middle of its range. With the underwriters' option fully exercised it sold about 10.8M shares for $172.5M gross (about $156M net).",
-      "why_invested": "Likely: public investors get a clinical-stage AI drug developer with a Phase 1 asset (IAM1363, a brain-penetrant HER2 inhibitor) and a long list of pharma partners. Existing holders ARK and Duquesne signalled they would take about 40% of the deal, which de-risked the book.",
-      "whats_next": "About $75M goes to mid-stage work on IAM1363, about $15M each to IAM217 (KIF18A) and IAM-C1 (CDK2/4), and about $20M to the AI platform. Its first public quarterly report (Nov 16) put pro forma cash at about $455M including AbbVie's roughly $47M upfront; watch IAM217 preclinical data at EORTC-NCI-AACR (Nov 18–20), the IAM-C1 IND this quarter, and a registrational HER2+ breast cancer study for IAM1363 planned for 2027.",
-      "why_it_matters": "The IPO window is open again for AI-native drugmakers with clinical assets, giving late-stage private rounds a public exit to price against.",
-      "links": [
-        {
-          "title": "Iambic (BioSpace): pricing of IPO",
-          "url": "https://www.biospace.com/press-releases/iambic-announces-pricing-of-initial-public-offering"
-        },
-        {
-          "title": "Iambic (GlobeNewswire): Q3 2026 results, IPO close and AbbVie upfront",
-          "url": "https://www.globenewswire.com/news-release/2026/11/16/3403472/0/en/iambic-provides-business-updates-and-third-quarter-2026-financial-results.html"
-        },
-        {
-          "title": "pharmaphorum: Iambic sets IPO terms, use of proceeds",
-          "url": "https://pharmaphorum.com/news/iambic-prices-its-ipo-seeking-raise-160m"
-        },
-        {
-          "title": "pharmaphorum: AI drug discovery news watch, October 2026",
-          "url": "https://pharmaphorum.com/news/ai-drug-discovery-development-news-watch-october-2026"
-        },
-        {
-          "title": "SEC: Iambic 424B4 prospectus",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001997038/000119312526422865/iambic_inception_424b4.htm"
-        }
-      ],
-      "url": "https://www.biospace.com/press-releases/iambic-announces-pricing-of-initial-public-offering",
-      "source_name": "BioSpace (company release)",
-      "first_seen": "2026-10-27T13:20:00+00:00"
-    },
-    {
-      "id": "2026-10-15-astrazeneca-insitro",
-      "date": "2026-10-15",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "insitro",
-      "counterparty": "AstraZeneca",
-      "amount_usd": 1500000000,
-      "amount_label": "$40M upfront · up to $1.5B",
-      "round": "Discovery collaboration",
-      "valuation_label": null,
-      "investors": [],
-      "area": "ML target discovery (MASH, cardiomyopathy)",
-      "summary": "insitro's Virtual Human platform will take AstraZeneca-chosen targets in MASH and cardiomyopathy to development candidates. AstraZeneca then takes over clinical development and gets worldwide rights. Royalties are single-digit.",
-      "why_it_matters": "A typical shape for an AI-discovery deal: a large headline total, but only about 3% guaranteed upfront.",
-      "url": "https://www.tikr.com/blog/astrazeneca-signs-ai-drug-discovery-deal-worth-up-to-1-5-billion-only-40-million-is-guaranteed",
-      "source_name": "TIKR",
-      "first_seen": "2026-10-27T02:45:00+00:00",
-      "why_invested": "AstraZeneca calls target selection one of the most critical R&D decisions and wants AI to find the root-cause biology of disease. It is handing that step to insitro's Virtual Human platform in two cardiometabolic areas with high unmet need.",
-      "whats_next": "insitro takes AstraZeneca-nominated targets to development-candidate stage, and then AstraZeneca runs the clinic. Watch for the first candidate nominations, which would trigger milestones.",
-      "links": [
-        {
-          "title": "TIKR: only $40M guaranteed",
-          "url": "https://www.tikr.com/blog/astrazeneca-signs-ai-drug-discovery-deal-worth-up-to-1-5-billion-only-40-million-is-guaranteed"
-        },
-        {
-          "title": "BioXconomy: MASH and cardiomyopathies",
-          "url": "https://www.bioxconomy.com/partnering/az-and-insitro-ink-ai-collaboration-to-target-mash-and-cardiomyopathies"
-        },
-        {
-          "title": "NewsBytes summary",
-          "url": "https://www.newsbytesapp.com/news/business/astrazeneca-partners-with-insitro-in-40-million-ai-drug-development-deal/tldr"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-15-recursion-offering-sanofi",
-      "date": "2026-10-15",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "Recursion",
-      "counterparty": "Public market investors",
-      "amount_usd": 200000000,
-      "amount_label": "$200M",
-      "round": "Public follow-on offering (Nasdaq: RXRX)",
-      "valuation_label": null,
-      "investors": [
-        "Janus Henderson Investors",
-        "Invus",
-        "Longaeva Partners",
-        "ARK Invest",
-        "Driehaus Capital Management"
-      ],
-      "area": "AI drug discovery platform",
-      "summary": "Recursion sold about 61.5M shares at $3.25 to raise roughly $200M, on the same day Sanofi picked the first development candidate from their AI small-molecule collaboration, an oral drug for inflammatory disease that triggers a $10M milestone. The shares jumped more than 16% on the Sanofi news.",
-      "why_invested": "Likely: specialist holders such as Janus Henderson, ARK and Driehaus bought in on the first pharma-picked candidate from the platform, which adds validation and lifts total Sanofi payments to $144M.",
-      "whats_next": "Recursion's Q3 report (Nov 2) put cash at about $562M at quarter end, roughly $749M counting the October offering, with runway into 2029. On the call, management said the Sanofi-optioned molecule is an oral dual-target inflammation drug that its AI platform helped design; Sanofi now leads and funds it, Phase 1 is planned for 2027, and each such program carries up to $343M in milestones plus royalties. Genentech has also optioned a first neuroscience target from Recursion's biological maps, and total partner cash received now tops $535M. Clinically, REC-4881 cut polyp burden in 13 of 15 FAP patients at 12 weeks (median 47%), and the Nov 3 investor webinar walked through that data; a registrational study is targeted for the second half of 2027 if the FDA agrees on design, and analysts were told it will likely need to show hard outcomes. Watch more partner milestones in 2027 and how the stock holds after the data.",
-      "why_it_matters": "First-generation AI biotechs can still raise from public markets, but at a discount and only when a pharma partner backs a molecule.",
-      "links": [
-        {
-          "title": "Utah Business: Recursion prices $200M offering as Sanofi picks a candidate",
-          "url": "https://www.utahbusiness.com/industry/2026/10/15/recursion-prices-200m-stock-offering-as-sanofi-picks-a-partnered-drug-candidate/"
-        },
-        {
-          "title": "Stocktwits: RXRX heads for its best day in over a year",
-          "url": "https://stocktwits.com/news-articles/markets/equity/rxrx-stock-heads-for-its-best-day-in-over-a-year-what-s-driving-the-rally-today/cZxhcH4RBrX"
-        },
-        {
-          "title": "Recursion: pricing of $200M public offering",
-          "url": "https://seekingalpha.com/pr/19770760-recursion-announces-pricing-of-200-million-public-offering-of-class-a-common-stock"
-        },
-        {
-          "title": "BioPharmaWatch: Recursion Q3 2026 results and clinical data",
-          "url": "https://www.biopharmawatch.com/news/RXRX/recursion-reports-q3-2026-results-and-clinical-data"
-        },
-        {
-          "title": "Motley Fool: Recursion Q3 2026 earnings call transcript",
-          "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/recursion-rxrx-q3-2026-earnings-call-transcript/"
-        }
-      ],
-      "url": "https://www.utahbusiness.com/industry/2026/10/15/recursion-prices-200m-stock-offering-as-sanofi-picks-a-partnered-drug-candidate/",
-      "source_name": "Utah Business",
-      "first_seen": "2026-10-28T13:10:00+00:00"
-    },
-    {
-      "id": "2026-10-15-danaher-nvidia-autonomous-lab",
-      "date": "2026-10-15",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Danaher",
-      "counterparty": "NVIDIA",
-      "amount_usd": null,
-      "amount_label": "Undisclosed",
-      "round": null,
-      "valuation_label": null,
-      "investors": [],
-      "area": "AI-enabled lab instruments / autonomous science",
-      "summary": "Danaher, which owns Beckman Coulter, Leica, Cytiva and other lab-instrument businesses, agreed to build NVIDIA computing and AI into its instruments: DGX Spark at the edge, RAPIDS analytics and BioNeMo models, with Cosmos and Omniverse digital twins being explored. A small set of priority instruments comes first. No financial terms were given.",
-      "why_invested": "Both sides say the aim is a closed loop in which experiment results train models and models choose the next experiments, which shortens the step from prediction to proof. For NVIDIA it puts its stack inside the installed base of lab hardware. Danaher keeps customers free to use other models, which suggests it wants AI as an instrument feature rather than a lock-in.",
-      "whats_next": "Pilot results on the first instruments, then a decision on rolling out across the portfolio. Watch for named pharma pilot sites and for links to Danaher's own autonomous antibody lab.",
-      "why_it_matters": "The incumbent instrument makers now want the 'AI lab' business that startups such as Lila, Warp and Multiply are raising for, and NVIDIA is supplying both sides.",
-      "links": [
-        {
-          "title": "BioXconomy: Danaher and NVIDIA partner on AI-driven lab automation",
-          "url": "https://www.bioxconomy.com/partnering/danaher-and-nvidia-partner-on-ai-driven-lab-automation"
-        },
-        {
-          "title": "GEN: Danaher, NVIDIA combine lab instrumentation and AI",
-          "url": "https://www.genengnews.com/topics/artificial-intelligence/danaher-nvidia-combine-lab-instrumentation-and-ai-to-advance-autonomous-science/"
-        },
-        {
-          "title": "pharmaphorum: AI in drug discovery news watch, October 2026",
-          "url": "https://pharmaphorum.com/news/ai-drug-discovery-and-development-news-watch-0"
-        }
-      ],
-      "url": "https://www.bioxconomy.com/partnering/danaher-and-nvidia-partner-on-ai-driven-lab-automation",
-      "source_name": "BioXconomy",
-      "first_seen": "2026-10-28T20:48:27+00:00"
     }
   ]
 }

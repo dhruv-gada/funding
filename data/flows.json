@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T21:50:00+00:00",
+  "last_updated": "2026-11-30T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -346,9 +346,14 @@
           "label": "Shanghai Guotou Xiandao joins Xellar's organ-chip data round",
           "amount": "Tens of millions of yuan",
           "deal": "v-xellar-strategic"
+        },
+        {
+          "label": "Shenzhen's Guangming district group joins Liying Bio's closed-loop protein-design round",
+          "amount": "Over RMB 100M (round)",
+          "deal": "v-liying"
         }
       ],
-      "insight": "Sovereign and state funds mostly join late-stage rounds as co-investors and lead only small local deals, though the UK's Sovereign AI now co-leads seeds and pays partly in compute (Potential Sciences). The pattern looks like industrial policy, with each country backing its own champions. France's Bpifrance joined Orakl's Series A as a co-investor (Nov 12), fitting the same co-investor pattern. Shanghai's state tech investor leading Tourson Intelligence's Pre-A (Nov 9) is another local-lead case, two weeks after China Life Capital led BioGeometry's A+. The US joins through IQT, the intelligence community's venture arm, which backed Tesorai's $5.3M seed (Nov 18) for re-mining archived proteomics data, after its earlier stake in Lila Sciences. Oman's lead on MegaRobo's round of nearly $200M (Nov 19) breaks the co-investor pattern at scale: a Gulf sovereign leading a late round in a Chinese lab-automation company, with Belt and Road expansion as the stated use. The newest step, Shanghai's state manager in Xellar (Nov 18), shows state money moving from models into the human-tissue data that trains them."
+      "insight": "Sovereign and state funds mostly join late-stage rounds as co-investors and lead only small local deals, though the UK's Sovereign AI now co-leads seeds and pays partly in compute (Potential Sciences). The pattern looks like industrial policy, with each country backing its own champions. France's Bpifrance joined Orakl's Series A as a co-investor (Nov 12), fitting the same co-investor pattern. Shanghai's state tech investor leading Tourson Intelligence's Pre-A (Nov 9) is another local-lead case, two weeks after China Life Capital led BioGeometry's A+. The US joins through IQT, the intelligence community's venture arm, which backed Tesorai's $5.3M seed (Nov 18) for re-mining archived proteomics data, after its earlier stake in Lila Sciences. Oman's lead on MegaRobo's round of nearly $200M (Nov 19) breaks the co-investor pattern at scale: a Gulf sovereign leading a late round in a Chinese lab-automation company, with Belt and Road expansion as the stated use. The newest step, Shanghai's state manager in Xellar (Nov 18), shows state money moving from models into the human-tissue data that trains them. Local Chinese state money is also following design into production: a Guangming district group joined Liying Bio's Series A+ (Nov 27), which pays for GMP capacity and design-and-test machines rather than a drug pipeline."
     },
     {
       "id": "c-downstream",
@@ -4182,6 +4187,36 @@
       "url": "https://www.biospace.com/press-releases/schrodinger-acquires-enpicom-to-establish-end-to-end-computational-platform-for-biologics-discovery",
       "source_name": "Business Wire (via BioSpace)",
       "note": "Closed Nov 25, 2026. Price disclosed only in euros (about €22M, all cash), so not counted in USD totals. Bioinformatics and ML software that ranks antibody candidates from sequencing data; to be integrated with LiveDesign for Biologics."
+    },
+    {
+      "id": "v-liying",
+      "date": "2026-11-27",
+      "type": "Venture",
+      "company": "Liying Bio",
+      "sector": "Protein & antibody design",
+      "round": "Series A+",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Over RMB 100M",
+      "payers": [
+        {
+          "name": "Haohe Capital",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Guangming Science City Industrial Development Group",
+          "kind": "Sovereign & state"
+        },
+        {
+          "name": "Nanjing Health Fund",
+          "kind": "Undisclosed"
+        }
+      ],
+      "url": "https://www.newtimespace.com/en/tech/1465906.html",
+      "source_name": "NewTimeSpace",
+      "note": "Exact size undisclosed and reported only in RMB, so not counted in USD totals. AI protein design with cell-free expression, automated testing and GMP production; cumulative Series A financing reported as several hundred million yuan."
     }
   ]
 }
