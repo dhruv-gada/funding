@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30T13:55:00+00:00",
-  "run_label": "Morning brief · Nov 30, 2026",
+  "last_updated": "2026-11-30T21:55:00+00:00",
+  "run_label": "Evening brief · Nov 30, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated one idea: the small-budget self-driving lab idea adds Liying Bio's Nov 27 Series A+ (over RMB 100M for an AI design plus cell-free expression loop) as evidence and notes Chemistry's $500M fund. No ideas added or retired.",
+  "since_last_run": "No changes to the ideas this run: no new deals landed this evening. The Nov 30 report that Anthropic wants to license private drug-discovery data, including failed-experiment results, adds context to ideas built on negative or shelved-program data (such as the shelved-drug rescue scan) but is not a deal, so no evidence was added.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
