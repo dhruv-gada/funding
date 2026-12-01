@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30T21:55:00+00:00",
-  "run_label": "Evening brief · Nov 30, 2026",
+  "last_updated": "2026-12-01T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 1, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run: no new deals landed this evening. The Nov 30 report that Anthropic wants to license private drug-discovery data, including failed-experiment results, adds context to ideas built on negative or shelved-program data (such as the shelved-drug rescue scan) but is not a deal, so no evidence was added.",
+  "since_last_run": "Updated one idea, added none and retired none. The binder-score audit now cites Lilly–Biolojic (Dec 1, milestones that may pass $1B) as more evidence that pharma pays for design platforms whose choices rest on computed scores; its two Adaptyv GitHub repositories were re-checked and still resolve. Visium's $9M round is operations-focused and does not open a new research angle.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -168,14 +168,15 @@
       "id": "binder-metrics-audit",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-11-18T21:55:00+00:00",
+      "updated": "2026-12-01T13:55:00+00:00",
       "title": "Do in-silico confidence scores predict which designed binders actually bind?",
       "kind": "Analysis",
       "area": "Protein and antibody design",
       "difficulty": "Starter",
       "question": "Across hundreds of community-designed binders that were tested in a lab, which computed scores (interface confidence, pLDDT, energy terms, sequence novelty) predict binding and expression, and how much do they add over each other?",
-      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy.",
+      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more.",
       "evidence": [
+        "2026-12-01-lilly-biolojic",
         "2026-11-17-argenx-cradle-expansion",
         "2026-11-06-third-rock-funnel",
         "2026-11-05-roche-chai",
@@ -220,7 +221,7 @@
         "Basic structural biology",
         "Running AlphaFold-class models"
       ],
-      "who_cares": "Chai, Cradle, Generate, AI Proteins, BigHat, Funnel and their pharma and venture partners, all of whom choose what to synthesise from these scores.",
+      "who_cares": "Chai, Cradle, Generate, AI Proteins, BigHat, Funnel, Biolojic and their pharma and venture partners, all of whom choose what to synthesise from these scores.",
       "risks": "One target (EGFR) may not generalise; say so, and add other public design-plus-assay sets if you find them."
     },
     {

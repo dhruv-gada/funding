@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T21:55:00+00:00",
+  "last_updated": "2026-12-01T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -222,9 +222,14 @@
           "label": "Fauna Bio names a second obesity target",
           "amount": "Undisclosed milestone",
           "deal": "p-lilly-fauna"
+        },
+        {
+          "label": "Returns to Biolojic for AI multispecific antibodies, with equity",
+          "amount": "Over $1B in milestones",
+          "deal": "p-lilly-biolojic"
         }
       ],
-      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (most recently Fathom's $55M physics-plus-AI Series A), signs licences with large milestone totals, and then pays them out step by step, as with Fauna Bio's second obesity target on Nov 11."
+      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows."
     },
     {
       "id": "c-passthrough",
@@ -4217,6 +4222,65 @@
       "url": "https://www.newtimespace.com/en/tech/1465906.html",
       "source_name": "NewTimeSpace",
       "note": "Exact size undisclosed and reported only in RMB, so not counted in USD totals. AI protein design with cell-free expression, automated testing and GMP production; cumulative Series A financing reported as several hundred million yuan."
+    },
+    {
+      "id": "p-lilly-biolojic",
+      "date": "2026-12-01",
+      "type": "Partnership",
+      "company": "Biolojic Design",
+      "sector": "Protein & antibody design",
+      "round": "Multi-target multibody discovery and development collaboration",
+      "cash_usd": null,
+      "headline_usd": 1000000000,
+      "amount_label": "Undisclosed upfront + equity · milestones may total over $1B · tiered royalties",
+      "payers": [
+        {
+          "name": "Eli Lilly",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412738/0/en/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojic-s-ai-driven-design-platform.html",
+      "source_name": "GlobeNewswire",
+      "note": "Upfront and equity amounts undisclosed; headline is the 'over $1B' milestone figure, used as a floor. Second Lilly deal with Biolojic after a 2021 diabetes antibody collaboration."
+    },
+    {
+      "id": "v-visium",
+      "date": "2026-12-01",
+      "type": "Venture",
+      "company": "Visium",
+      "sector": "Clinical & development AI",
+      "round": "First institutional round",
+      "cash_usd": 9000000,
+      "headline_usd": 9000000,
+      "amount_label": "$9M",
+      "payers": [
+        {
+          "name": "Concentric",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Columbus Venture Partners",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Thomas Wolf",
+          "kind": "Undisclosed"
+        },
+        {
+          "name": "Peter Sarlin",
+          "kind": "Undisclosed"
+        },
+        {
+          "name": "Sam Bourton",
+          "kind": "Undisclosed"
+        }
+      ],
+      "url": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "note": "Closed earlier in 2026, announced Dec 1. Borderline scope: agentic AI for life-science lab, quality and manufacturing operations plus antibody-developability models; filed under development AI as the nearest sector."
     }
   ]
 }
