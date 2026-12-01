@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T13:55:00+00:00",
+  "last_updated": "2026-12-01T21:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -227,9 +227,14 @@
           "label": "Returns to Biolojic for AI multispecific antibodies, with equity",
           "amount": "Over $1B in milestones",
           "deal": "p-lilly-biolojic"
+        },
+        {
+          "label": "Biogen copies the METiS delivery deal",
+          "amount": "~$500M milestones",
+          "deal": "p-biogen-metis"
         }
       ],
-      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows."
+      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery."
     },
     {
       "id": "c-passthrough",
@@ -4281,6 +4286,27 @@
       "url": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
       "source_name": "SiliconANGLE",
       "note": "Closed earlier in 2026, announced Dec 1. Borderline scope: agentic AI for life-science lab, quality and manufacturing operations plus antibody-developability models; filed under development AI as the nearest sector."
+    },
+    {
+      "id": "p-biogen-metis",
+      "date": "2026-11-30",
+      "type": "Partnership",
+      "company": "METiS TechBio",
+      "sector": "Targets, delivery & biology",
+      "round": "Muscle-targeted LNP research collaboration",
+      "cash_usd": null,
+      "headline_usd": 500000000,
+      "amount_label": "Up to mid-teens $M near-term over 3 years · ~$500M in milestones · tiered royalties",
+      "payers": [
+        {
+          "name": "Biogen",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.metistechbio.com/en/qyxw/254.html",
+      "source_name": "METiS TechBio",
+      "note": "Near-term package (upfront, research reimbursement and one preclinical milestone) is given only as up to the mid-teens of millions, so it isn't counted as cash. Second big-pharma METiS deal after Lilly (Oct 19)."
     }
   ]
 }

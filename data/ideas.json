@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 1, 2026",
+  "last_updated": "2026-12-01T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 1, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated one idea, added none and retired none. The binder-score audit now cites Lilly–Biolojic (Dec 1, milestones that may pass $1B) as more evidence that pharma pays for design platforms whose choices rest on computed scores; its two Adaptyv GitHub repositories were re-checked and still resolve. Visium's $9M round is operations-focused and does not open a new research angle.",
+  "since_last_run": "No changes to the ideas this run. Biogen–METiS (Nov 30) is a second AI delivery-design deal after Lilly–METiS and could support a future idea on predicting lipid-nanoparticle tissue targeting, but no idea is added until its datasets have been checked.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
