@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:55:00+00:00",
+  "last_updated": "2026-12-02T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -189,9 +189,14 @@
           "label": "Danaher builds NVIDIA AI into lab instruments",
           "amount": "Undisclosed",
           "deal": "p-danaher-nvidia"
+        },
+        {
+          "label": "NVIDIA-backed Genesis wins a wider Gilead deal",
+          "amount": "$25M upfront · up to $1.3B",
+          "deal": "p-gilead-genesis-expansion"
         }
       ],
-      "insight": "NVIDIA rarely leads a round, but it shows up in the cap tables of GPU-heavy companies, co-funds pharma's compute build-out, and now sits inside Danaher's lab instruments. With Iambic's IPO its portfolio is reaching public markets."
+      "insight": "NVIDIA rarely leads a round, but it shows up in the cap tables of GPU-heavy companies, co-funds pharma's compute build-out, and now sits inside Danaher's lab instruments. With Iambic's IPO its portfolio is reaching public markets, and with Gilead's expanded Genesis deal pharma milestone money is flowing to its portfolio companies too."
     },
     {
       "id": "c-lilly",
@@ -4307,6 +4312,52 @@
       "url": "https://www.metistechbio.com/en/qyxw/254.html",
       "source_name": "METiS TechBio",
       "note": "Near-term package (upfront, research reimbursement and one preclinical milestone) is given only as up to the mid-teens of millions, so it isn't counted as cash. Second big-pharma METiS deal after Lilly (Oct 19)."
+    },
+    {
+      "id": "p-gilead-genesis-expansion",
+      "date": "2026-12-02",
+      "type": "Partnership",
+      "company": "Genesis Molecular AI",
+      "sector": "Small molecule & peptide design",
+      "round": "Collaboration expansion to five targets",
+      "cash_usd": 25000000,
+      "headline_usd": 1300000000,
+      "amount_label": "$25M upfront · up to $1.3B in milestones",
+      "payers": [
+        {
+          "name": "Gilead Sciences",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413837/0/en/genesis-molecular-ai-expands-strategic-collaboration-with-gilead-sciences-to-advance-ai-driven-drug-discovery.html",
+      "source_name": "GlobeNewswire",
+      "note": "Milestone total covers all five targets, including the three in the original deal; tiered royalties on top."
+    },
+    {
+      "id": "v-talus",
+      "date": "2026-12-02",
+      "type": "Venture",
+      "company": "Talus Bio",
+      "sector": "Small molecule & peptide design",
+      "round": "Undisclosed stage",
+      "cash_usd": 14000000,
+      "headline_usd": 14000000,
+      "amount_label": "$14M",
+      "payers": [
+        {
+          "name": "Two Bear Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Abstract Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
+      "source_name": "GeekWire",
+      "note": "Brings total funding to $33.5M; separate from a $2M NIH grant."
     }
   ]
 }
