@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T13:55:00+00:00",
+  "last_updated": "2026-12-02T21:57:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -459,9 +459,14 @@
           "label": "Innovation Endeavors and Insight fund Leash's lab-built AI training environments",
           "amount": "$11M",
           "deal": "v-leash"
+        },
+        {
+          "label": "GKCC leads BostonGene's patient-simulation engine for early cancer trials",
+          "amount": "$90M",
+          "deal": "v-bostongene"
         }
       ],
-      "insight": "In October, money moved past molecule design toward delivery, lab robots (Warp, Multiply Labs, Opentrons) and manufacturing, and now trial design, recruitment and clinical assets. Microsoft and Oracle are entering at the trial stage, and Formation Bio's $600M fund brings endowment and hospital money in to buy drugs that are already in the clinic. argenx's Nov 9 deal shows the exit route: a pharma partner that has seen the design-and-make loop work pays mostly in cash to own it. The loop now reaches the cells the drugs are tested on: Mitsui Chemicals' Nov 10 stake puts a materials supplier inside iORGANBIO's automated cell factory. On Nov 12 digital twins reached a mid-size obesity developer, Structure Therapeutics, through Unlearn. Europe's early-stage funds are joining at the trial stage too: Orakl's $34M (Nov 12) pays to predict cancer-trial outcomes from patient tumour organoids before pharma commits to a Phase 2. On Nov 12 the money reached patient selection itself: Prolong is paying ChronicleBio to pick which ME/CFS patients get an existing drug in a Phase 2a. The model is now being copied in China: CataX AI's Nov 16 seed funds a lean team that licenses early assets and runs them through the clinic with AI agents. Leash (Nov 24) adds a twist: the lab's output is sold to AI agent builders as training data, not to pharma as drug candidates."
+      "insight": "In October, money moved past molecule design toward delivery, lab robots (Warp, Multiply Labs, Opentrons) and manufacturing, and now trial design, recruitment and clinical assets. Microsoft and Oracle are entering at the trial stage, and Formation Bio's $600M fund brings endowment and hospital money in to buy drugs that are already in the clinic. argenx's Nov 9 deal shows the exit route: a pharma partner that has seen the design-and-make loop work pays mostly in cash to own it. The loop now reaches the cells the drugs are tested on: Mitsui Chemicals' Nov 10 stake puts a materials supplier inside iORGANBIO's automated cell factory. On Nov 12 digital twins reached a mid-size obesity developer, Structure Therapeutics, through Unlearn. Europe's early-stage funds are joining at the trial stage too: Orakl's $34M (Nov 12) pays to predict cancer-trial outcomes from patient tumour organoids before pharma commits to a Phase 2. On Nov 12 the money reached patient selection itself: Prolong is paying ChronicleBio to pick which ME/CFS patients get an existing drug in a Phase 2a. The model is now being copied in China: CataX AI's Nov 16 seed funds a lean team that licenses early assets and runs them through the clinic with AI agents. Leash (Nov 24) adds a twist: the lab's output is sold to AI agent builders as training data, not to pharma as drug candidates. BostonGene's $90M (Dec 2) is the largest step yet at the trial-design end: investors are paying for software that simulates how patients' tumours and immune systems respond, to decide who enters a Phase Ib and on which combination."
     }
   ],
   "deals": [
@@ -4358,6 +4363,74 @@
       "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
       "source_name": "GeekWire",
       "note": "Brings total funding to $33.5M; separate from a $2M NIH grant."
+    },
+    {
+      "id": "v-bostongene",
+      "date": "2026-12-02",
+      "type": "Venture",
+      "company": "BostonGene",
+      "sector": "Clinical & development AI",
+      "round": "Series B-2",
+      "cash_usd": 90000000,
+      "headline_usd": 90000000,
+      "amount_label": "$90M",
+      "payers": [
+        {
+          "name": "GKCC, LLC",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Existing investors (not named)",
+          "kind": "Undisclosed"
+        }
+      ],
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-2-bostongene-unveils-biological-simulation-engine-to-anticipate-treatment-resistance-and-toxicity-backed-by-90-million-series-b-2-financing",
+      "source_name": "Business Wire",
+      "note": "GKCC, LLC is a new investor whose type the release does not describe."
+    },
+    {
+      "id": "p-top15pharma-bullfrog",
+      "date": "2026-12-02",
+      "type": "Partnership",
+      "company": "BullFrog AI",
+      "sector": "Targets, delivery & biology",
+      "round": "Commercial R&D pilot (inflammatory disease)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Unnamed top-15 pharma",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413865/0/en/bullfrog-ai-announces-commercial-agreement-with-top-15-global-pharmaceutical-company-to-advance-inflammatory-disease-research.html",
+      "source_name": "GlobeNewswire",
+      "note": "Partner not named; expansion depends on a joint review of pilot data."
+    },
+    {
+      "id": "v-linkgevity",
+      "date": "2026-12-01",
+      "type": "Venture",
+      "company": "LinkGevity",
+      "sector": "Small molecule & peptide design",
+      "round": "Strategic stake; Salsano to lead planned Series A",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Salsano Group",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [],
+      "url": "https://natlawreview.com/press-releases/salsano-group-backs-cambridge-biotech-linkgevity-and-agrees-lead-series",
+      "source_name": "National Law Review (press release)",
+      "note": "Stake and Series A size both undisclosed; Series A not yet closed."
     }
   ]
 }

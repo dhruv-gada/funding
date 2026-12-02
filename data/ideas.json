@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 2, 2026",
+  "last_updated": "2026-12-02T21:57:00+00:00",
+  "run_label": "Evening brief · Dec 2, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated one idea: the dynamics-versus-static binding test now cites Talus Bio's $14M (Dec 2) for a sequence-only binding model and Gilead's expanded Genesis Molecular AI deal ($25M upfront, up to $1.3B), and adds a sequence-only third arm to the approach. Its three datasets (MISATO, PLINDER, mdCATH) were re-checked and their pages still match. No ideas added or retired.",
+  "since_last_run": "Updated two ideas, none added or retired. The ALS digital-twin control-arm test now cites BostonGene's $90M Series B-2 (Dec 2) for patient-response simulation in early cancer trials; its PRO-ACT link was re-checked and Project Data Sphere was confirmed through its Vivli member page. The genetic-support target score now cites BullFrog AI's Dec 2 pilot with an unnamed top-15 pharma on causal inflammatory-disease drivers; the Open Targets data-access page and the Minikel et al. 2024 article and supplementary data were re-checked and still match.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -117,20 +117,21 @@
       "id": "als-digital-twin-control-arm",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-11-12T21:55:00+00:00",
+      "updated": "2026-12-02T21:57:00+00:00",
       "title": "How many placebo patients can a digital twin replace? A test on past ALS trials",
       "kind": "Research project",
       "area": "Clinical trial AI / synthetic control arms",
       "difficulty": "Intermediate",
       "question": "If you train a disease-progression model on placebo arms from older ALS trials, how much does adjusting for its predictions shrink the sample size a new trial needs, without biasing the treatment effect?",
-      "why_now": "Trial-stage AI is drawing money and partners: Boehringer is testing Microsoft's digital patient twins and synthetic control arms, AstraZeneca and Oracle are working on AI-driven recruitment, Atlas Bio raised a $10M seed to simulate Phase II trials, Formation Bio raised $600M to run drugs through an AI-native development platform, and on Nov 12 Unlearn began modelling untreated outcomes for Structure Therapeutics' oral GLP-1 extension study. On Nov 12 Orakl Oncology raised a $34M Series A to forecast cancer-trial outcomes from tumour organoids and patient records, which makes the Project Data Sphere oncology repeat of this analysis more relevant. The open question for all of them is how many patients a model can stand in for, measured on real trials.",
+      "why_now": "Trial-stage AI is drawing money and partners: Boehringer is testing Microsoft's digital patient twins and synthetic control arms, AstraZeneca and Oracle are working on AI-driven recruitment, Atlas Bio raised a $10M seed to simulate Phase II trials, Formation Bio raised $600M to run drugs through an AI-native development platform, and on Nov 12 Unlearn began modelling untreated outcomes for Structure Therapeutics' oral GLP-1 extension study. On Nov 12 Orakl Oncology raised a $34M Series A to forecast cancer-trial outcomes from tumour organoids and patient records, which makes the Project Data Sphere oncology repeat of this analysis more relevant. The open question for all of them is how many patients a model can stand in for, measured on real trials. On Dec 2 BostonGene raised a $90M Series B-2 for an engine that simulates tumour and immune responses to plan Phase Ib and expansion cohorts, the biggest venture bet yet on simulating patients rather than molecules, which raises the value of an honest, public test of how far such models can stand in for real patients.",
       "evidence": [
         "2026-10-24-boehringer-microsoft-twins",
         "2026-10-27-atlas-bio-seed",
         "2026-10-20-astrazeneca-oracle-trials",
         "2026-10-28-formation-bio-600m-fund",
         "2026-11-12-unlearn-structure-twins",
-        "2026-11-12-orakl-oncology-series-a"
+        "2026-11-12-orakl-oncology-series-a",
+        "2026-12-02-bostongene-series-b2"
       ],
       "datasets": [
         {
@@ -454,17 +455,18 @@
       "id": "genetic-support-target-score",
       "status": "New",
       "first_seen": "2026-11-20T14:05:00+00:00",
-      "updated": "2026-11-20T14:05:00+00:00",
+      "updated": "2026-12-02T21:57:00+00:00",
       "title": "Rebuild a genetic-support score for drug targets from open data and test whether it still predicts clinical progress",
       "kind": "Analysis",
       "area": "Human genetics / target prioritisation",
       "difficulty": "Intermediate",
       "question": "Using only open genetic association data, how much of the published link between genetic support and a target–indication pair's clinical success can be reproduced, and does it hold for indications and target classes the original analysis covered thinly?",
-      "why_now": "On Nov 18 Vertex extended Genomics' genetics-led target platform for four more years at up to more than $220M plus royalties, and AstraZeneca renewed Tempus AI's oncology data and model access for 2027–2031 at about $200M in fees; in October AstraZeneca also paid insitro $40M upfront for AI target discovery. Pharma is paying recurring sums for evidence that a target is causal in humans, so an open, reproducible estimate of how much genetic support is worth, and where it breaks down, is directly useful to the people signing these contracts.",
+      "why_now": "On Nov 18 Vertex extended Genomics' genetics-led target platform for four more years at up to more than $220M plus royalties, and AstraZeneca renewed Tempus AI's oncology data and model access for 2027–2031 at about $200M in fees; in October AstraZeneca also paid insitro $40M upfront for AI target discovery. Pharma is paying recurring sums for evidence that a target is causal in humans, so an open, reproducible estimate of how much genetic support is worth, and where it breaks down, is directly useful to the people signing these contracts. On Dec 2 an unnamed top-15 drugmaker also started a paid pilot with BullFrog AI to rank causal drivers of inflammatory disease from transcriptomic data, a reminder that pharma keeps paying several vendors for target-ranking claims that are rarely checked against open benchmarks.",
       "evidence": [
         "2026-11-18-vertex-genomics-extension",
         "2026-11-18-astrazeneca-tempus-renewal",
-        "2026-10-15-astrazeneca-insitro"
+        "2026-10-15-astrazeneca-insitro",
+        "2026-12-02-bullfrog-ai-top15-pharma-pilot"
       ],
       "datasets": [
         {
