@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 3, 2026",
+  "last_updated": "2026-12-03T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 3, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated two ideas, none added or retired. The virtual-cell scaling test now cites Google DeepMind's open CellGemma model (Dec 1) and adds it as a candidate learned model; its Tahoe-100M, Replogle 2022 (pertpy) and Arc Virtual Cell Atlas links were re-checked and still match. The small-budget self-driving lab now cites Novo Nordisk's $250M Waltham autonomous lab (Dec 2); its ProteinGym and FLIP links were re-checked and still load. Neither launch opens an angle the current ideas miss.",
+  "since_last_run": "Updated one idea, none added or retired. The shelved-drug rescue scan now cites Noah AI–HiFiBiO (Dec 3, terms undisclosed), where agents rank indications for two programs before Phase 1/2; its AACT, Open Targets and ChEMBL links were re-checked and still load. Oncopeptides–Mavatar (Dec 3) uses public transcriptomes for disease models, which the virtual-cell and target-score ideas already cover, so it opens no new angle.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -286,18 +286,19 @@
       "id": "shelved-drug-rescue-scan",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-11-16T21:54:00+00:00",
+      "updated": "2026-12-03T21:55:00+00:00",
       "title": "Shelf scan: which stopped trials were dropped for business reasons but have strong biology?",
       "kind": "Dataset build",
       "area": "Drug repurposing / clinical assets",
       "difficulty": "Starter",
       "question": "Among Phase 1–2 trials that were stopped early, which were stopped for funding or strategy rather than safety or efficacy, and which of those hit targets with strong human genetic support?",
-      "why_now": "Buying shelved drugs has become an AI business model. Biossil raised $153M in a round led by OpenAI's startup fund and has started buying paused assets (Theriva's transplant-gut enzyme for $350K upfront), and Formation Bio raised a $600M fund to buy and develop Phase 1–2 drugs. Published analyses have found that drugs aimed at genetically supported targets succeed more often. A public, ranked list of rescue candidates does not exist. A related route appeared on Nov 12: Prolong is funding a Phase 2a of PP-007, an oxygen carrier already tested in more than 300 people, in ME/CFS patients that ChronicleBio's multi-omic models place in a matching subtype. Matching existing assets to biologically defined patient groups is the same scan run from the patient side. A Chinese version appeared on Nov 16: Qiming's RMB 40M seed for CataX AI, which plans to license preclinical and early clinical assets and run them to proof of concept with AI agents, is another buyer that needs exactly this kind of ranked candidate list.",
+      "why_now": "Buying shelved drugs has become an AI business model. Biossil raised $153M in a round led by OpenAI's startup fund and has started buying paused assets (Theriva's transplant-gut enzyme for $350K upfront), and Formation Bio raised a $600M fund to buy and develop Phase 1–2 drugs. Published analyses have found that drugs aimed at genetically supported targets succeed more often. A public, ranked list of rescue candidates does not exist. A related route appeared on Nov 12: Prolong is funding a Phase 2a of PP-007, an oxygen carrier already tested in more than 300 people, in ME/CFS patients that ChronicleBio's multi-omic models place in a matching subtype. Matching existing assets to biologically defined patient groups is the same scan run from the patient side. A Chinese version appeared on Nov 16: Qiming's RMB 40M seed for CataX AI, which plans to license preclinical and early clinical assets and run them to proof of concept with AI agents, is another buyer that needs exactly this kind of ranked candidate list. Indication choice is now being sold as an agent service: on Dec 3 HiFiBiO hired Noah AI to rank candidate indications for two programs before Phase 1/2, so an open, testable ranking method has a direct commercial comparison.",
       "evidence": [
         "2026-11-02-biossil-theriva-enzymes",
         "2026-10-28-formation-bio-600m-fund",
         "2026-11-12-chroniclebio-prolong",
-        "2026-11-16-catax-ai-seed"
+        "2026-11-16-catax-ai-seed",
+        "2026-12-03-noah-ai-hifibio"
       ],
       "datasets": [
         {
