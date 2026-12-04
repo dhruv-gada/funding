@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 3, 2026",
+  "last_updated": "2026-12-04T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 4, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated one idea, none added or retired. The shelved-drug rescue scan now cites Noah AI–HiFiBiO (Dec 3, terms undisclosed), where agents rank indications for two programs before Phase 1/2; its AACT, Open Targets and ChEMBL links were re-checked and still load. Oncopeptides–Mavatar (Dec 3) uses public transcriptomes for disease models, which the virtual-cell and target-score ideas already cover, so it opens no new angle.",
+  "since_last_run": "No changes to the ideas this run. Insilico–Hansa (Dec 3, terms undisclosed) points to AI enzyme design, an angle no current idea covers, but one undisclosed research pact is not enough backing to add an idea yet; it will be added if a second enzyme-design deal or a sizeable one follows. Scry Bio's $7.4M DNA-computing pre-seed (Dec 1) is a hardware diagnostics bet with no open dataset to build on, so it opens no idea either.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T21:55:00+00:00",
+  "last_updated": "2026-12-04T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -293,9 +293,14 @@
           "label": "Luoxin Pharmaceuticals",
           "amount": "Undisclosed (non-binding)",
           "deal": "p-luoxin-insilico"
+        },
+        {
+          "label": "Hansa Biopharma (AI-designed enzymes)",
+          "amount": "Undisclosed",
+          "deal": "p-hansa-insilico"
         }
       ],
-      "insight": "About $6.3B in headline value but only about $152M in disclosed upfront cash, which shows how far pharma–AI deals are back-loaded; the newest step, Luoxin (Nov 13), is a Chinese mid-size pharma signing on before any money is fixed."
+      "insight": "About $6.3B in headline value but only about $152M in disclosed upfront cash, which shows how far pharma–AI deals are back-loaded; the newest step, Luoxin (Nov 13), is a Chinese mid-size pharma signing on before any money is fixed. On Dec 3 the same model reached biologics buyers: Hansa Biopharma signed Insilico's Generative Biologics platform to design therapeutic enzymes, a first enzyme licensee, terms undisclosed."
     },
     {
       "id": "c-sovereign",
@@ -4478,6 +4483,73 @@
       "url": "https://news.cision.com/mavatar-ab/r/oncopeptides-and-mavatar-enter-strategic-ai-collaboration-to-bring-biological-intelligence-into-rese,c4432322",
       "source_name": "Cision",
       "note": "Oncopeptides is a small Nasdaq Stockholm-listed biotech; no financial terms disclosed."
+    },
+    {
+      "id": "p-hansa-insilico",
+      "date": "2026-12-03",
+      "type": "Partnership",
+      "company": "Insilico Medicine",
+      "sector": "Protein & antibody design",
+      "round": "AI-designed therapeutic enzymes (autoimmune)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Hansa Biopharma",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-and-insilico-medicine-to-create-novel-ai-designed-enzymes",
+      "source_name": "Hansa Biopharma (via Inderes)",
+      "note": "Research collaboration on Insilico's Generative Biologics platform; no financial terms disclosed."
+    },
+    {
+      "id": "v-scry-bio",
+      "date": "2026-12-01",
+      "type": "Venture",
+      "company": "Scry Bio",
+      "sector": "Diagnostics & pathology AI",
+      "round": "Pre-seed",
+      "cash_usd": 7400000,
+      "headline_usd": 7400000,
+      "amount_label": "$7.4M",
+      "payers": [
+        {
+          "name": "Outlander VC",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Draper Associates",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Onto Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Output Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Alumni Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Boost VC",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Arben Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://betakit.com/scry-bio-raises-7-4-million-usd-to-make-useful-computers-out-of-dna/",
+      "source_name": "BetaKit",
+      "note": "DNA-based molecular computing for in-sample diagnostics; first target a rapid lung cancer test."
     }
   ]
 }
