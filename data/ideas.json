@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 4, 2026",
+  "last_updated": "2026-12-04T21:50:00+00:00",
+  "run_label": "Evening brief · Dec 4, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. Insilico–Hansa (Dec 3, terms undisclosed) points to AI enzyme design, an angle no current idea covers, but one undisclosed research pact is not enough backing to add an idea yet; it will be added if a second enzyme-design deal or a sizeable one follows. Scry Bio's $7.4M DNA-computing pre-seed (Dec 1) is a hardware diagnostics bet with no open dataset to build on, so it opens no idea either.",
+  "since_last_run": "No changes to the ideas this run. No new qualifying deal landed since the morning brief, so no idea's evidence or why_now changed; AI enzyme design (Insilico–Hansa, Dec 3) is still a single undisclosed pact and stays unadded until a second or sizeable deal backs it.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
