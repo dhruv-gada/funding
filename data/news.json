@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-04T21:50:00+00:00",
-  "run_label": "Evening brief · Dec 4, 2026",
+  "last_updated": "2026-12-05T13:47:00+00:00",
+  "run_label": "Morning brief · Dec 5, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "A fourth quiet run in a row: no new bio×AI deal surfaced on Dec 4, so BostonGene's $90M and Gilead's $1.3B Genesis expansion (both Dec 2) still lead the week, and the open question has shifted from who is raising to whether frontier labs can buy the proprietary biotech data they now say they need",
-    "summary": "No new qualifying deal was found since this morning's brief. Disclosed, closed bio×AI venture in the 45-day window is about $5.91B, with Isomorphic's $5B Series C (Nov 17) about 85% of it; the 7-day closed-venture count is about $120M (BostonGene's $90M and Talus Bio's $14M on Dec 2, Visium's $9M and Scry Bio's $7.4M on Dec 1), plus Liying Bio's Series A+ of more than RMB 100M (Nov 27), which has no USD figure. The three newest licences are all back-loaded: Biogen–METiS (Nov 30, up to the mid-teens of millions near-term against about $500M), Lilly–Biolojic (Dec 1, undisclosed upfront and equity against milestones that may pass $1B) and Gilead–Genesis (Dec 2, $25M upfront against up to $1.3B, about 2%), while BullFrog AI's Dec 2 pilot with an unnamed top-15 pharma shows the small-ticket end. The largest partnership headlines remain Third Rock–Funnel (up to ~$2.16B) and argenx–Unnatural Products ($550M cash). Two non-deal launches since the last brief bear on where money goes next: Novo Nordisk's $250M Waltham facility (Dec 2) pairs a round-the-clock autonomous lab with the Novo Horizon incubator, which will offer early-stage capital from Q1 2027, and Google DeepMind's open CellGemma (Dec 1, Apache 2.0, trained on more than 564M cell profiles) gives away the cell-response prediction that several newly funded Chinese and European virtual-cell startups are selling. Three partnerships with no disclosed terms landed on Dec 3: Noah AI's agents will pick indications and draft early trial designs for two HiFiBiO programs, Mavatar will model glioblastoma from public transcriptomes for Oncopeptides, and Insilico will design new therapeutic enzymes for Hansa Biopharma's autoimmune pipeline; none changes the dollar totals.",
+    "headline": "A fifth quiet run: no new bio×AI deal surfaced on Dec 4–5, so BostonGene's $90M and Gilead's $1.3B Genesis expansion (both Dec 2) still lead the week, and with OpenAI's Orchestra buy now out of the 45-day window, the AI-lab story rests on Anthropic's listed drug ambitions and its so-far unanswered hunt for proprietary biotech data",
+    "summary": "No new qualifying deal was found since last night's brief. Disclosed, closed bio×AI venture in the 45-day window is still about $5.91B, with Isomorphic's $5B Series C (Nov 17) about 85% of it; the 7-day closed-venture count is about $120M (BostonGene's $90M and Talus Bio's $14M on Dec 2, Visium's $9M and Scry Bio's $7.4M on Dec 1), plus Liying Bio's Series A+ of more than RMB 100M (Nov 27), which has no USD figure. The newest licences stay back-loaded: Biogen–METiS (Nov 30, up to the mid-teens of millions near-term against about $500M), Lilly–Biolojic (Dec 1, undisclosed upfront and equity against milestones that may pass $1B) and Gilead–Genesis (Dec 2, $25M upfront against up to $1.3B, about 2%), while the largest partnership headlines remain Third Rock–Funnel (up to ~$2.16B) and argenx–Unnatural Products ($550M cash). Two Oct 20 items aged out of the window this run, OpenAI's purchase of Orchestra Bio and AstraZeneca's AI trial-recruitment term sheet with Oracle; both stay in the cumulative money map. The non-deal backdrop is unchanged: Novo Nordisk's $250M Waltham autonomous lab and Novo Horizon incubator (Dec 2), Google DeepMind's open CellGemma (Dec 1), and three no-terms partnerships on Dec 3 (Noah AI–HiFiBiO, Mavatar–Oncopeptides, Insilico–Hansa).",
     "themes": [
       {
         "title": "AI labs move from vendor to drug owner, and design platforms find new kinds of buyers",
@@ -30,7 +30,6 @@
         "direction": "From models to owning life-sciences workflows, and now backing clinical-asset buyers",
         "detail": "OpenAI bought Orchestra Bio to put pharma-operations agents into Rosalind and is an investor in Chai, which added Roche on Nov 5 after GSK in October. It also works with Formation Bio (with Sanofi), which just raised a $600M drug-acquisition fund. Alumni are spinning out bio companies: Kevin Weil's Warp, and Miles Wang reportedly raising about $200M. Its startup fund led Biossil's $153M round at a reported $1B, and Biossil has started buying shelved clinical drugs (Theriva's SYN-004 on Nov 2). Another alumna is now signing deals: Fidji Simo's ChronicleBio landed its first drug partner on Nov 12, Prolong, which will fund a trial of PP-007 in ME/CFS patients chosen by ChronicleBio's models. On Nov 20 it published MedChemBench, a 99-problem medicinal-chemistry test on which its newest models score about 84%, while noting the result does not show the models can find new drugs. In a Nov 24 preprint it reported that GPT-6.2 helped design proteins tested with Onava: 35 of 322 de novo designs bound their targets and 128 of 182 antibody redesigns kept binding, a capability claim rather than a deal.",
         "evidence": [
-          "2026-10-20-openai-orchestra-bio",
           "2026-10-22-warp-sciences-launch",
           "2026-10-22-miles-wang-raise-talks",
           "2026-10-28-formation-bio-600m-fund",
@@ -57,7 +56,6 @@
         "detail": "Microsoft is testing digital patient twins and synthetic control arms with Boehringer Ingelheim, and Oracle signed a term sheet with AstraZeneca to use hospital data and AI for trial recruitment. Cloud vendors are pitching at the trial stage, while Google's Isomorphic stays in discovery. Specialists are taking the same tools to smaller sponsors: Unlearn's Nov 12 digital-twin analysis for Structure Therapeutics' oral GLP-1. Venture money is following them: BostonGene's $90M Series B-2 (Dec 2) funds a tumour-and-immune simulation engine that partners already use to plan Phase Ib and expansion cohorts. Agent makers are taking the same job to small biotechs: Noah AI (Dec 3) will pick indications and design early trials for two HiFiBiO programs.",
         "evidence": [
           "2026-10-24-boehringer-microsoft-twins",
-          "2026-10-20-astrazeneca-oracle-trials",
           "2026-11-12-unlearn-structure-twins",
           "2026-12-02-bostongene-series-b2",
           "2026-12-03-noah-ai-hifibio"
@@ -104,7 +102,6 @@
         "detail": "AstraZeneca signed insitro for MASH and cardiomyopathy targets, a term sheet with Oracle for AI trial recruitment (starting in Abu Dhabi with M42), a research deal with Tremont AI for AI-read preclinical toxicology, invested in Multiply Labs' $75M round, partners with Pathos on an ER PROTAC and is exploring up to 30 trials in Abu Dhabi by 2030. On Nov 18 it disclosed a renewal of its Tempus AI oncology data and model collaboration for 2027–2031, about $200M in fees with a $32M yearly minimum.",
         "evidence": [
           "2026-11-18-astrazeneca-tempus-renewal",
-          "2026-10-20-astrazeneca-oracle-trials",
           "2026-10-28-astrazeneca-tremont-ai",
           "2026-10-23-pathos-series-e",
           "2026-10-23-abudhabi-isomorphic"
@@ -355,7 +352,7 @@
       "Lab automation money from the Gulf: whether MegaRobo's Hong Kong IPO moves after its Oman-led round of nearly $200M, whether Oman or other Gulf funds pair it with a local lab build-out, and whether US automation players (Opentrons, Multiply Labs, Automata) answer with raises of their own",
       "Data and genetics contracts: whether Tempus's filing or Q4 call adds detail on the AstraZeneca renewal (and whether other pharma customers sign multi-year minimums), whether Vertex credits a clinical program to Genomics or Genomics signs a second pharma for Mystra AI, and whether Bionsight and Astellas reach a preclinical candidate or convert the project into a licence with disclosed terms"
     ],
-    "since_last_run": "A fourth quiet run: searches across AI drug-discovery funding, AI-biotech M&A, pharma–AI licensing, protein design and computational-biology raises, lab automation, Chinese AI-drug financings and the named leaders turned up no new qualifying deal dated Dec 3–4, so no items were added, changed or aged out and the dollar totals stand (7-day closed venture still about $120M). One non-deal development was folded into the watchlist: a Dec 1 report that Anthropic is seeking to buy or license proprietary biotech data and that several companies are declining, with no licence terms public, which keeps the open Anthropic data-deal question unresolved. Checked and screened out: a Merck–Variational AI collaboration (up to $349M) that resurfaced on a press-release aggregator with a November date, but which BetaKit dates to Sept 23, 2025; an Incyte–Genesis $80M expansion that resurfaced in a feed but dates from May 2026; Gestala's Pre-A of more than RMB 300M (Dec 4, brain-computer interface, no drug or biology-model angle); BCI Sonics' cumulative ~$42M (neurotech); and Anew Labs' ByteDance spin-out round (Sept 2026, outside the window). No prediction resolved."
+    "since_last_run": "A fifth quiet run: searches across AI drug-discovery funding, AI-biotech M&A, pharma–AI licensing, protein design and foundation-model raises, lab automation, Chinese AI-drug financings and the named leaders turned up no new qualifying deal dated Dec 4–5, so no items were added or changed and the dollar totals stand (7-day closed venture still about $120M). Two items aged out of the 45-day window: OpenAI–Orchestra Bio (Oct 20) and AstraZeneca–Oracle trial recruitment (Oct 20); their ids were removed from the OpenAI, Microsoft & Oracle and AstraZeneca mover evidence, though both moves still shape those players' directions. Checked and screened out: a Dec 4 write-up of a $34M Series A for an AI cancer-response spin-out of Gustave Roussy, which is Orakl Oncology's round already logged on Nov 12; BiVictriX's ~$6M pre-Series A (Dec 3, antibody-drug conjugates, no AI angle); ExtRNA's $19M Form D (no AI angle stated); and items already screened in earlier runs (Discovery Loop's $1.2B seed, Amazon–Lila's materials-only deal, SRTD Biotech, Gestala). No prediction resolved, and Anthropic's reported search for proprietary biotech data still has no named licensor or terms."
   },
   "items": [
     {
@@ -3527,80 +3524,6 @@
           "url": "https://www.pharmajournalist.com/ai-proteins-and-astellas-sign-400-million-drug-discovery-deal/"
         }
       ]
-    },
-    {
-      "id": "2026-10-20-openai-orchestra-bio",
-      "date": "2026-10-20",
-      "type": "Acquisition",
-      "status": "Closed",
-      "company": "Orchestra Bio",
-      "counterparty": "OpenAI (acquirer)",
-      "amount_usd": null,
-      "amount_label": "Undisclosed",
-      "round": "Acquisition",
-      "valuation_label": null,
-      "investors": [],
-      "area": "AI agents for drug development operations",
-      "summary": "Orchestra builds agents that monitor studies, track development timelines and flag delays for pharma teams. OpenAI is folding its team and technology into Rosalind, its suite for life-sciences researchers.",
-      "why_it_matters": "OpenAI's first biotech acquisition, a sign that frontier labs want to own life-sciences workflows rather than just supply the models.",
-      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-openai-acquired-orchestra-bio-175504169.html",
-      "source_name": "Yahoo Finance / Axios",
-      "first_seen": "2026-10-27T02:45:00+00:00",
-      "why_invested": "OpenAI wants agents that run real pharma workflows (study monitoring, timelines, delay flags) inside Rosalind, its life-sciences suite. Buying Orchestra gets it a team and product that already work in pharma operations, rather than building them from scratch.",
-      "whats_next": "Orchestra's team and technology get folded into Rosalind. Watch for Rosalind pricing or enterprise pharma customers, and more OpenAI tuck-in acquisitions in clinical operations or regulatory tools.",
-      "links": [
-        {
-          "title": "Yahoo Finance / Axios: exclusive",
-          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-openai-acquired-orchestra-bio-175504169.html"
-        },
-        {
-          "title": "DIGITIMES: OpenAI's biotech acquisition",
-          "url": "https://www.digitimes.com/news/a20261022PD203/openai-biotech-acquisition-medical-startup.html"
-        },
-        {
-          "title": "The Pharma Letter",
-          "url": "https://www.thepharmaletter.com/biotech-news/openai-buys-orchestra-bio-to-expand-drug-development-tools"
-        },
-        {
-          "title": "Tech Insider: 5 things it changes",
-          "url": "https://tech-insider.org/openai-acquires-orchestra-bio-drug-discovery-2026/"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-20-astrazeneca-oracle-trials",
-      "date": "2026-10-20",
-      "type": "Partnership",
-      "status": "Announced",
-      "company": "AstraZeneca",
-      "counterparty": "Oracle Health and Life Sciences",
-      "amount_usd": null,
-      "amount_label": "Undisclosed (non-binding term sheet)",
-      "round": null,
-      "valuation_label": null,
-      "investors": [],
-      "area": "Clinical-trial AI / patient recruitment",
-      "summary": "AstraZeneca and Oracle signed a non-binding term sheet to use Oracle's cloud, AI tools and de-identified hospital data to find trial patients sooner, spot disease earlier and monitor drug safety. The first project is an uncontrolled-hypertension program in Abu Dhabi with UAE health company M42.",
-      "why_invested": "The stated goal is to cut the slow patient enrollment that makes trials long and costly, pairing Oracle's data and AI with AstraZeneca's trial and regulatory know-how. Likely: Oracle gets a top pharma anchor for its health-data business, and AstraZeneca extends its Abu Dhabi trial push.",
-      "whats_next": "Terms still have to be finalised. More projects are planned in the US, Middle East and Europe across cancer, cardiorenal, respiratory, immunology and rare disease, each after legal, privacy and ethics review.",
-      "why_it_matters": "A second big pharma–big tech trial-AI tie-up in a week (after Boehringer–Microsoft) shows the spending moving to recruitment and trial execution.",
-      "links": [
-        {
-          "title": "The Next Web: AstraZeneca and Oracle team up on AI to find trial patients",
-          "url": "https://thenextweb.com/news/astrazeneca-oracle-ai-drug-trials"
-        },
-        {
-          "title": "RTTNews: AstraZeneca, Oracle launch AI collaboration to optimise clinical trials",
-          "url": "https://www.rttnews.com/3700351/astrazeneca-oracle-launch-ai-collaboration-to-optimise-clinical-trials.aspx?type=alleco"
-        },
-        {
-          "title": "PharmaShots Weekly (Oct 26): deal roundup",
-          "url": "https://pharmashots.substack.com/p/pharmashots-weekly-oct-26-2026-edition"
-        }
-      ],
-      "url": "https://thenextweb.com/news/astrazeneca-oracle-ai-drug-trials",
-      "source_name": "The Next Web",
-      "first_seen": "2026-10-28T13:10:00+00:00"
     }
   ]
 }
