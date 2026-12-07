@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-06T21:46:06+00:00",
-  "run_label": "Evening brief · Dec 6, 2026",
+  "last_updated": "2026-12-07T13:52:00+00:00",
+  "run_label": "Morning brief · Dec 7, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "An eighth quiet run: nothing new in bio×AI deals through Sunday evening, Dec 6, so the week still turns on BostonGene's $90M round and Gilead's up-to-$1.3B Genesis expansion (both Dec 2), against Crunchbase's count of about $15B raised by AI-biotech startups in 2026",
-    "summary": "No new qualifying deal was found since this morning's brief, the eighth quiet run in a row, which is typical for a weekend in the run-up to the J.P. Morgan conference in January. Disclosed, closed bio×AI venture in the 45-day window is still about $5.91B, with Isomorphic's $5B Series C (Nov 17) about 85% of it, and the 7-day closed-venture count is about $120M (BostonGene's $90M and Talus Bio's $14M on Dec 2, Visium's $9M and Scry Bio's $7.4M on Dec 1); Crunchbase's Dec 4 snapshot, as reported on Dec 5, puts all AI-biotech startup funding this year at about $15B, roughly a third of more than $45B in total biotech venture, with Isomorphic's round about a third of the AI share. The newest licences stay back-loaded: Biogen–METiS (Nov 30, up to the mid-teens of millions near-term against about $500M), Lilly–Biolojic (Dec 1, undisclosed upfront and equity against milestones that may pass $1B) and Gilead–Genesis (Dec 2, $25M upfront against up to $1.3B, about 2%), while the largest partnership headlines in the window remain Third Rock–Funnel (up to ~$2.16B) and argenx–Unnatural Products ($550M cash). Astellas–AI Proteins (Oct 21) aged out of the window on Dec 6 but stays in the cumulative money map; the non-deal backdrop is open models and in-house labs, with NVIDIA's CodonFM-5B RNA models (Dec 2), Google DeepMind's CellGemma (Dec 1) and Novo Nordisk's $250M Waltham autonomous lab (Dec 2).",
+    "headline": "A ninth quiet run: no new bio×AI deal surfaced over the weekend through Monday morning, Dec 7, so last week's marks still stand: BostonGene's $90M Series B-2 and Gilead's up-to-$1.3B Genesis expansion (both Dec 2), against Crunchbase's tally of about $15B raised by AI-biotech startups in 2026",
+    "summary": "No new qualifying deal was found since last night's brief, the ninth quiet run in a row, as the market drifts toward the J.P. Morgan conference in January. With Warp's $215M launch (Oct 22) now out of the 45-day window, disclosed closed bio×AI venture in the window is about $5.69B, about 88% of it Isomorphic's $5B Series C (Nov 17); the 7-day closed-venture count is still about $120M (BostonGene $90M and Talus Bio $14M on Dec 2, Visium $9M and Scry Bio $7.4M on Dec 1), and Crunchbase's early-December count puts all AI-biotech startup funding this year at about $15B. The newest licences remain back-loaded: Biogen–METiS (Nov 30, near-term cash up to the mid-teens of millions against about $500M), Lilly–Biolojic (Dec 1, undisclosed upfront and equity against milestones that may pass $1B) and Gilead–Genesis (Dec 2, $25M upfront against up to $1.3B, about 2%), while the backdrop is open models and in-house labs: NVIDIA's CodonFM-5B (Dec 2), Google DeepMind's CellGemma (Dec 1) and Novo Nordisk's $250M Waltham autonomous lab (Dec 2).",
     "themes": [
       {
         "title": "AI labs move from vendor to drug owner, and design platforms find new kinds of buyers",
-        "detail": "Anthropic's S-1 sells drug discovery and lab-running models to public investors; after a $70 to $78 range and a book Bloomberg put at about six times covered, it confirmed on Nov 18 a price of $83 a share, raising $81.3B on 980M shares, the largest IPO on record, with Nasdaq trading from Nov 19; the company owns Mithril's muscular-dystrophy antibodies with candidates planned for 2027, and its drug R&D head now puts its pipeline at two to five preclinical programs. OpenAI bought Orchestra Bio and backs Chai and Biossil, the $1B drug-repurposing startup whose $153M round its fund led and which signed its first asset buy on Nov 2; Anthropic's Anthology Fund joined Basecamp's $140M. Generate Biomedicines' Q3 report (Nov 12) confirms a research collaboration with Anthropic on agentic CAR-T design, in which Claude helped shrink a key CAR component by about 70%. Former OpenAI staff founded Warp ($215M) and another is reportedly raising about $200M. Startups are getting the same pipeline-wide access: Pfizer is putting Edison Scientific's Kosmos agent to work on its internal data across oncology, immunology and internal medicine. Alphabet's Isomorphic closed a $5B Series C on Nov 17, co-led by Greenoaks and Sequoia with a16z new to the cap table, to take its first oncology and immunology programs toward the clinic and add biologics; it no longer gives a trial date. Two days later, on Nov 19, Merck became its fourth big-pharma partner after Lilly, Novartis and J&J, hiring IsoDDE for one oncology small-molecule target on Merck's own data, with an upfront, milestones and royalties, none quantified, and an option for Isomorphic to co-fund development for higher royalties. Buyers of AI design are widening beyond pharma: Third Rock Ventures, a company-creation venture firm, signed up to about $2.16B with Beijing's Funnel Biosciences for de novo antibodies against targets it chooses, its second such pact with a Chinese AI shop after Perpetual Medicine. At the small end, platforms are changing hands for stock: on Nov 10 Rakovina licensed Artemis.AI for its DNA-repair cancer targets for C$1M in shares and no cash, after iSpecimen's mostly-stock FoldLab purchase the week before. Chinese pharma is buying the same way at home: on Nov 13 Hansoh signed Hong Kong spin-off AilsynBio to find oral cyclic peptides against targets Hansoh picks, for up to RMB317M in total payments plus royalties, with Hansoh keeping the IP; and in a filing dated Nov 13, Luoxin Pharmaceuticals signed a non-binding cooperation with Insilico for digestive and metabolic drugs, with terms still to be negotiated. Software licences are growing inside pharma once they show results: on Nov 17 argenx extended Cradle's platform to more scientists and antibody programs after a first phase of lead optimisation, eight days after agreeing to buy Unnatural Products. Stock is also becoming the currency for consolidation one rung up: on Nov 17 Astromech, the Church and Lamm evolutionary-AI company valued at a reported $3.8B in August, agreed to buy sister Colossal spinout Form Bio for $230M in shares, adding AI design tools for gene-therapy constructs used by Lilly, Taysha and Solid Biosciences. Flagship is consolidating too, with no stock price attached: on Nov 11 it merged Valo Health with Montai Therapeutics under the Valo name, its second AI-platform merger in two weeks after Etcelera, leading with Montai's Phase 1 oral NRF2 agonist for ulcerative colitis. Japanese pharma keeps adding small Asian AI partners: on Nov 19 Astellas signed Korea's Bionsight, which pairs AI design with proteome-wide chemoproteomics, for a first-in-class innate-immune autoimmune program, terms undisclosed. Cash is changing hands at the listed end too: on Nov 25 Schrödinger closed a roughly €22M all-cash purchase of ENPICOM, whose machine-learning sequence analytics rank antibody candidates from sequencing runs, to feed its own biologics design software. Delivery is now licensed the same way as design: on Nov 30 Biogen signed METiS, six weeks after Lilly did, for AI-designed lipid nanoparticles that reach muscle, with up to the mid-teens of millions near-term and about $500M in milestones. Repeat customers are widening deals rather than starting new ones: on Dec 2 Gilead added two targets to its two-year-old Genesis Molecular AI collaboration, for five in all, paying $25M upfront against up to $1.3B in milestones and royalties, a day after Lilly signed its second deal with Biolojic. Investors with frontier-lab stakes are also buying into AI-found drugs directly: on Dec 1 Salsano Group, which holds OpenAI and Anthropic shares, took an undisclosed stake in Cambridge's LinkGevity and agreed to lead its Series A to take the anti-necrosis small molecule LINK-001 into kidney-injury trials. Protein design is reaching enzymes as drugs too: on Dec 3 Hansa Biopharma, maker of the IgG-cleaving transplant enzyme imlifidase, hired Insilico's Generative Biologics platform to design new enzyme classes for autoimmune disease from scratch, terms undisclosed, a biologics sale for a company best known for small molecules."
+        "detail": "Anthropic's S-1 sells drug discovery and lab-running models to public investors; after a $70 to $78 range and a book Bloomberg put at about six times covered, it confirmed on Nov 18 a price of $83 a share, raising $81.3B on 980M shares, the largest IPO on record, with Nasdaq trading from Nov 19; the company owns Mithril's muscular-dystrophy antibodies with candidates planned for 2027, and its drug R&D head now puts its pipeline at two to five preclinical programs. OpenAI bought Orchestra Bio and backs Chai and Biossil, the $1B drug-repurposing startup whose $153M round its fund led and which signed its first asset buy on Nov 2; Anthropic's Anthology Fund joined Basecamp's $140M. Generate Biomedicines' Q3 report (Nov 12) confirms a research collaboration with Anthropic on agentic CAR-T design, in which Claude helped shrink a key CAR component by about 70%. Former OpenAI staff founded Warp ($215M, Oct 22, now outside the window) and another was reported to be raising about $200M. Startups are getting the same pipeline-wide access: Pfizer is putting Edison Scientific's Kosmos agent to work on its internal data across oncology, immunology and internal medicine. Alphabet's Isomorphic closed a $5B Series C on Nov 17, co-led by Greenoaks and Sequoia with a16z new to the cap table, to take its first oncology and immunology programs toward the clinic and add biologics; it no longer gives a trial date. Two days later, on Nov 19, Merck became its fourth big-pharma partner after Lilly, Novartis and J&J, hiring IsoDDE for one oncology small-molecule target on Merck's own data, with an upfront, milestones and royalties, none quantified, and an option for Isomorphic to co-fund development for higher royalties. Buyers of AI design are widening beyond pharma: Third Rock Ventures, a company-creation venture firm, signed up to about $2.16B with Beijing's Funnel Biosciences for de novo antibodies against targets it chooses, its second such pact with a Chinese AI shop after Perpetual Medicine. At the small end, platforms are changing hands for stock: on Nov 10 Rakovina licensed Artemis.AI for its DNA-repair cancer targets for C$1M in shares and no cash, after iSpecimen's mostly-stock FoldLab purchase the week before. Chinese pharma is buying the same way at home: on Nov 13 Hansoh signed Hong Kong spin-off AilsynBio to find oral cyclic peptides against targets Hansoh picks, for up to RMB317M in total payments plus royalties, with Hansoh keeping the IP; and in a filing dated Nov 13, Luoxin Pharmaceuticals signed a non-binding cooperation with Insilico for digestive and metabolic drugs, with terms still to be negotiated. Software licences are growing inside pharma once they show results: on Nov 17 argenx extended Cradle's platform to more scientists and antibody programs after a first phase of lead optimisation, eight days after agreeing to buy Unnatural Products. Stock is also becoming the currency for consolidation one rung up: on Nov 17 Astromech, the Church and Lamm evolutionary-AI company valued at a reported $3.8B in August, agreed to buy sister Colossal spinout Form Bio for $230M in shares, adding AI design tools for gene-therapy constructs used by Lilly, Taysha and Solid Biosciences. Flagship is consolidating too, with no stock price attached: on Nov 11 it merged Valo Health with Montai Therapeutics under the Valo name, its second AI-platform merger in two weeks after Etcelera, leading with Montai's Phase 1 oral NRF2 agonist for ulcerative colitis. Japanese pharma keeps adding small Asian AI partners: on Nov 19 Astellas signed Korea's Bionsight, which pairs AI design with proteome-wide chemoproteomics, for a first-in-class innate-immune autoimmune program, terms undisclosed. Cash is changing hands at the listed end too: on Nov 25 Schrödinger closed a roughly €22M all-cash purchase of ENPICOM, whose machine-learning sequence analytics rank antibody candidates from sequencing runs, to feed its own biologics design software. Delivery is now licensed the same way as design: on Nov 30 Biogen signed METiS, six weeks after Lilly did, for AI-designed lipid nanoparticles that reach muscle, with up to the mid-teens of millions near-term and about $500M in milestones. Repeat customers are widening deals rather than starting new ones: on Dec 2 Gilead added two targets to its two-year-old Genesis Molecular AI collaboration, for five in all, paying $25M upfront against up to $1.3B in milestones and royalties, a day after Lilly signed its second deal with Biolojic. Investors with frontier-lab stakes are also buying into AI-found drugs directly: on Dec 1 Salsano Group, which holds OpenAI and Anthropic shares, took an undisclosed stake in Cambridge's LinkGevity and agreed to lead its Series A to take the anti-necrosis small molecule LINK-001 into kidney-injury trials. Protein design is reaching enzymes as drugs too: on Dec 3 Hansa Biopharma, maker of the IgG-cleaving transplant enzyme imlifidase, hired Insilico's Generative Biologics platform to design new enzyme classes for autoimmune disease from scratch, terms undisclosed, a biologics sale for a company best known for small molecules."
       },
       {
         "title": "AI moves into trial design, recruitment and clinical assets",
@@ -28,10 +28,8 @@
         "player": "OpenAI",
         "kind": "AI lab",
         "direction": "From models to owning life-sciences workflows, and now backing clinical-asset buyers",
-        "detail": "OpenAI bought Orchestra Bio to put pharma-operations agents into Rosalind and is an investor in Chai, which added Roche on Nov 5 after GSK in October. It also works with Formation Bio (with Sanofi), which just raised a $600M drug-acquisition fund. Alumni are spinning out bio companies: Kevin Weil's Warp, and Miles Wang reportedly raising about $200M. Its startup fund led Biossil's $153M round at a reported $1B, and Biossil has started buying shelved clinical drugs (Theriva's SYN-004 on Nov 2). Another alumna is now signing deals: Fidji Simo's ChronicleBio landed its first drug partner on Nov 12, Prolong, which will fund a trial of PP-007 in ME/CFS patients chosen by ChronicleBio's models. On Nov 20 it published MedChemBench, a 99-problem medicinal-chemistry test on which its newest models score about 84%, while noting the result does not show the models can find new drugs. In a Nov 24 preprint it reported that GPT-6.2 helped design proteins tested with Onava: 35 of 322 de novo designs bound their targets and 128 of 182 antibody redesigns kept binding, a capability claim rather than a deal.",
+        "detail": "OpenAI bought Orchestra Bio to put pharma-operations agents into Rosalind and is an investor in Chai, which added Roche on Nov 5 after GSK in October. It also works with Formation Bio (with Sanofi), which just raised a $600M drug-acquisition fund. Alumni keep spinning out bio companies: Kevin Weil's Warp launched with $215M and Miles Wang was reported to be raising about $200M (both Oct 22, now outside the 45-day window). Its startup fund led Biossil's $153M round at a reported $1B, and Biossil has started buying shelved clinical drugs (Theriva's SYN-004 on Nov 2). Another alumna is now signing deals: Fidji Simo's ChronicleBio landed its first drug partner on Nov 12, Prolong, which will fund a trial of PP-007 in ME/CFS patients chosen by ChronicleBio's models. On Nov 20 it published MedChemBench, a 99-problem medicinal-chemistry test on which its newest models score about 84%, while noting the result does not show the models can find new drugs. In a Nov 24 preprint it reported that GPT-6.2 helped design proteins tested with Onava: 35 of 322 de novo designs bound their targets and 128 of 182 antibody redesigns kept binding, a capability claim rather than a deal.",
         "evidence": [
-          "2026-10-22-warp-sciences-launch",
-          "2026-10-22-miles-wang-raise-talks",
           "2026-10-28-formation-bio-600m-fund",
           "2026-11-02-biossil-theriva-enzymes",
           "2026-11-05-roche-chai",
@@ -174,16 +172,6 @@
         ]
       },
       {
-        "player": "Lightspeed",
-        "kind": "VC",
-        "direction": "Concentrating on OpenAI-alumni bio founders",
-        "detail": "Lightspeed led Warp's $215M launch and is reportedly in talks to lead Miles Wang's ~$200M round.",
-        "evidence": [
-          "2026-10-22-warp-sciences-launch",
-          "2026-10-22-miles-wang-raise-talks"
-        ]
-      },
-      {
         "player": "Generalist growth & software VCs (Sequoia, Greenoaks, a16z, Thrive, Bessemer, Insight, Chemistry)",
         "kind": "VC",
         "direction": "Bringing software-scale cheques to AI drug design, now to open-model platforms as well as drug developers",
@@ -193,15 +181,6 @@
           "2026-10-08-isomorphic-series-c-talks",
           "2026-11-24-leash-bio-financing",
           "2026-11-30-chemistry-second-fund"
-        ]
-      },
-      {
-        "player": "Lux Capital",
-        "kind": "VC",
-        "direction": "Owning the make-and-test layer end to end",
-        "detail": "Lux is in Warp (automated chemistry) and Multiply Labs (robotic manufacturing), and earlier this autumn backed Enveda (AI natural-product discovery, now clinical).",
-        "evidence": [
-          "2026-10-22-warp-sciences-launch"
         ]
       },
       {
@@ -297,7 +276,7 @@
         "call": "At least one more OpenAI or DeepMind alumni bio startup announces a $100M+ launch round",
         "timeframe": "Next 3 months",
         "confidence": "High",
-        "based_on": "Warp's $215M, plus Miles Wang's reported ~$200M round in talks"
+        "based_on": "Warp's $215M and Miles Wang's reported ~$200M round in talks (both Oct 22, now outside the 45-day window but still the base rate); no new alumni round has surfaced since"
       },
       {
         "call": "Another frontier AI lab or big tech company announces a new bio acquisition (tooling startup or drug developer), after OpenAI–Orchestra and Anthropic–Mithril",
@@ -351,7 +330,7 @@
       "Lab automation money from the Gulf: whether MegaRobo's Hong Kong IPO moves after its Oman-led round of nearly $200M, whether Oman or other Gulf funds pair it with a local lab build-out, and whether US automation players (Opentrons, Multiply Labs, Automata) answer with raises of their own",
       "Data and genetics contracts: whether Tempus's filing or Q4 call adds detail on the AstraZeneca renewal (and whether other pharma customers sign multi-year minimums), whether Vertex credits a clinical program to Genomics or Genomics signs a second pharma for Mystra AI, and whether Bionsight and Astellas reach a preclinical candidate or convert the project into a licence with disclosed terms"
     ],
-    "since_last_run": "An eighth quiet run: evening searches across AI drug-discovery funding, AI-biotech M&A, pharma–AI licensing, protein and antibody design raises, computational biology and genomics, lab automation, clinical-trial AI, Chinese and Korean AI-drug financings, AI-lab bio deals and the named leaders (Isomorphic, Xaira, insitro, Recursion, Insilico, Chai, Generate, Lila, Enveda) found no new qualifying deal dated Dec 4–6, so no items were added, changed or dropped. Screened out: a reported five-year AI manufacturing-optimisation deal between Palantir and Italian ingredient maker FIS (around Dec 4, no terms), which is production software with no biology design angle; Genentech–Caris (up to $1.1B), which resurfaced in searches but dates from December 2025; Isomorphic's $2.1B Series B (May 2026) in Korean coverage; Dec 4 Form D-style filings for Concerto Biosciences ($5.2M, microbial ingredients) and Adara Therapeutics ($3.5M, prostate cancer), neither with a stated AI platform; and the week's general-AI megarounds (Baseten, Cognition, Aikido, Discovery Loop's $1.2B seed, screened earlier). Hansa–Insilico (Dec 3) is already logged. No prediction resolved. The 7-day closed-venture count stays about $120M and the 45-day closed-venture total about $5.91B. Tomorrow, Warp's $215M launch and the reported Miles Wang raise talks (both Oct 22) leave the window, followed later in the week by Pathos's $237M Series E, Hexagon Bio's Series C, Xaira's automation deal and Abu Dhabi–Isomorphic (Oct 23)."
+    "since_last_run": "A ninth quiet run: Monday-morning searches across AI drug-discovery funding, AI-biotech M&A, pharma–AI licensing, protein and antibody design raises, computational biology and genomics, lab automation, clinical-trial AI, Chinese and Korean AI-drug financings, AI-lab bio deals and the named leaders (Isomorphic, Xaira, insitro, Recursion, Insilico, Chai, Generate, Lila, Enveda) found no new qualifying deal dated Dec 4–7, so no items were added or changed. Two items aged out of the 45-day window: Warp's $215M launch and the reported Miles Wang raise talks (both Oct 22); with them the Lightspeed and Lux Capital mover entries, whose only in-window evidence they were, were dropped, and OpenAI's evidence list was trimmed. Screened out: NEC and QuEra's Dec 7 memorandum to explore quantum-AI methods for drug discovery and materials, which has no terms, money or bio program attached; Geninus's SABCS poster on its IntelliRVL target-discovery platform (a data presentation, not a deal); Incyte's AI pacts with Genesis and Edison, which resurfaced in feeds but date from May 2026; Codebreaker Labs' $4.5M seed (Sept 24) and WhiteLab Genomics' $26M Series B (Oct 6), both older than this run's window and outside the 45 days; and commentary on biotechs refusing to sell failed-trial data to AI labs, which adds no signed deal. No prediction resolved. The 7-day closed-venture count stays about $120M and the 45-day closed-venture total falls to about $5.69B as Warp leaves the window. Later this week Pathos's $237M Series E, Hexagon Bio's Series C, Xaira's automation deal and Abu Dhabi–Isomorphic (Oct 23) are next to age out."
   },
   "items": [
     {
@@ -3417,81 +3396,6 @@
           "url": "https://enterpriseam.com/uae/2026/10/23/abu-dhabi-opens-its-health-data-to-isomorphic-labs-whoop-and-astrazeneca-and-lulu-plans-a-inr-25-bn-push-into-delhi"
         }
       ]
-    },
-    {
-      "id": "2026-10-22-warp-sciences-launch",
-      "date": "2026-10-22",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "Warp Sciences",
-      "counterparty": "Lightspeed (lead)",
-      "amount_usd": 215000000,
-      "amount_label": "$215M",
-      "round": "Launch round",
-      "valuation_label": "$865M",
-      "investors": [
-        "Lightspeed",
-        "IVP",
-        "Mayfield",
-        "Lux Capital",
-        "Premji Invest",
-        "Menlo Ventures"
-      ],
-      "area": "Lab automation / medicinal chemistry",
-      "summary": "Founded by Kevin Weil, OpenAI's former science lead. Human chemists wearing cameras and sensor gloves train robots that synthesize and test compounds around the clock. The company also wants to bring outsourced molecule synthesis back onshore.",
-      "why_it_matters": "One of the largest debut rounds for a wet-lab automation company. It targets the step where most AI drug-discovery pipelines slow down: making and testing the molecules.",
-      "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-      "source_name": "TechCrunch",
-      "first_seen": "2026-10-27T02:45:00+00:00",
-      "why_invested": "Two stated reasons. First, drugmakers depend on Chinese contract labs such as WuXi AppTec for molecule optimization, which looks riskier amid US–China tension and data-security worries. Second, frontier AI hasn't transformed experiment-driven chemistry the way it has software, because models need real lab data. Warp produces that data, using robots trained on chemists' movements, in the US. Angels include OpenAI CFO Sarah Friar, Brian Armstrong and Reid Hoffman.",
-      "whats_next": "Build a fully automated US lab for drug optimization (not discovery). The team of about 20 has already bought robot arms and AI chips. No timeline was given. Watch for a first pharma customer and the lab's opening.",
-      "links": [
-        {
-          "title": "TechCrunch: Warp launches to automate wet labs",
-          "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/"
-        },
-        {
-          "title": "The Next Web: the $215M drug lab and the WuXi context",
-          "url": "https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab"
-        },
-        {
-          "title": "SiliconANGLE: Warp Sciences $215M",
-          "url": "https://siliconangle.com/2026/10/22/ex-openai-science-chief-kevin-weil-launches-warp-sciences-with-215m-for-drug-chemistry/"
-        },
-        {
-          "title": "Startup Fortune: Weil leaves OpenAI",
-          "url": "https://startupfortune.com/kevin-weil-leaves-openai-and-raises-215-million-for-drug-discovery-startup/"
-        }
-      ]
-    },
-    {
-      "id": "2026-10-22-miles-wang-raise-talks",
-      "date": "2026-10-22",
-      "type": "Funding",
-      "status": "In talks",
-      "company": "Miles Wang's drug startup (unnamed)",
-      "counterparty": "Lightspeed (reportedly in talks to lead)",
-      "amount_usd": null,
-      "amount_label": "~$200M (reported)",
-      "round": "Launch round (talks)",
-      "valuation_label": null,
-      "investors": [
-        "Lightspeed"
-      ],
-      "area": "AI drug discovery",
-      "summary": "An OpenAI researcher is reportedly raising about $200M for his own drug-discovery startup, with Lightspeed in talks to lead. Reported in coverage of Warp Sciences' launch.",
-      "why_it_matters": "This would be a second OpenAI-alumni bio startup in the same month with a $200M-class launch round, and it would make Lightspeed the go-to lead for that group.",
-      "why_invested": "The reported pattern is backing frontier-lab researchers who move into drug discovery. Founders are getting large launch rounds on pedigree before showing any data.",
-      "whats_next": "Watch for the company name, the round closing and the investors. Its scope compared with Warp (discovery or chemistry) will show whether these founders are competing or splitting the space.",
-      "links": [
-        {
-          "title": "The Next Web: reported in Warp Sciences coverage",
-          "url": "https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab"
-        }
-      ],
-      "url": "https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab",
-      "source_name": "The Next Web",
-      "first_seen": "2026-10-27T02:45:00+00:00"
     }
   ]
 }
