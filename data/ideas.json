@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07T13:52:00+00:00",
-  "run_label": "Morning brief · Dec 7, 2026",
+  "last_updated": "2026-12-07T21:50:00+00:00",
+  "run_label": "Evening brief · Dec 7, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No new deals this run, so no idea's evidence or why_now changed, and none was added or retired. One housekeeping change: the cyclic-peptide permeability idea, first listed Nov 10, moves from New to Active after four weeks; genetic-support target scoring stays marked New. Warp's $215M launch, cited by the small-budget self-driving lab idea, has left the deals window but still supports that idea.",
+  "since_last_run": "No changes to the ideas this run. No new deals landed, so no idea's evidence or why_now changed, and none was added or retired.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
