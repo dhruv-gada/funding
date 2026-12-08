@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:50:00+00:00",
+  "last_updated": "2026-12-08T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -146,9 +146,14 @@
           "label": "Ex-OpenAI executive Fidji Simo's ChronicleBio signs its first drug partner, Prolong",
           "amount": "Undisclosed",
           "deal": "p-prolong-chroniclebio"
+        },
+        {
+          "label": "OpenAI-backed Chai adds Gilead",
+          "amount": "Undisclosed",
+          "deal": "p-gilead-chai"
         }
       ],
-      "insight": "AI labs reach bio four ways: buying small teams, investing in model companies that sell to pharma, alumni who found companies, and owning drug programs outright (Anthropic–Mithril), now also via portfolio companies like Biossil that buy shelved clinical drugs. Anthropic's S-1 now pitches that bio push to public investors. Most terms stay undisclosed. Chai's Roche deal (Nov 5) makes seven pharma or biotech partners this year for one OpenAI-backed model company. Anthropic's collaboration with Generate, a public AI biotech, shows a lab working inside someone else's pipeline as well as building its own. Alumni companies are now earning pharma money too: ChronicleBio's Nov 12 Prolong deal is its first."
+      "insight": "AI labs reach bio four ways: buying small teams, investing in model companies that sell to pharma, alumni who found companies, and owning drug programs outright (Anthropic–Mithril), now also via portfolio companies like Biossil that buy shelved clinical drugs. Anthropic's S-1 now pitches that bio push to public investors. Most terms stay undisclosed. Chai's Gilead deal (Dec 8), after Roche on Nov 5, makes eight pharma or biotech partners this year for one OpenAI-backed model company, all on undisclosed terms. Anthropic's collaboration with Generate, a public AI biotech, shows a lab working inside someone else's pipeline as well as building its own. Alumni companies are now earning pharma money too: ChronicleBio's Nov 12 Prolong deal is its first."
     },
     {
       "id": "c-nvidia",
@@ -4550,6 +4555,73 @@
       "url": "https://betakit.com/scry-bio-raises-7-4-million-usd-to-make-useful-computers-out-of-dna/",
       "source_name": "BetaKit",
       "note": "DNA-based molecular computing for in-sample diagnostics; first target a rapid lung cancer test."
+    },
+    {
+      "id": "p-gilead-chai",
+      "date": "2026-12-08",
+      "type": "Partnership",
+      "company": "Chai Discovery",
+      "sector": "Foundation models & platforms",
+      "round": "Platform access (Chai-3 antibody design) across early research",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Gilead Sciences",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-chai-discovery-announces-partnership-with-gilead-to-bring-ai-enabled-drug-design-across-its-research-portfolio",
+      "source_name": "Business Wire",
+      "note": "No financial terms disclosed; follows a Gilead lab evaluation."
+    },
+    {
+      "id": "v-genesight",
+      "date": "2026-11-26",
+      "type": "Venture",
+      "company": "GeneSight (Huayuan Zhiyin)",
+      "sector": "Foundation models & platforms",
+      "round": "Angel",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Over RMB 100M",
+      "payers": [
+        {
+          "name": "Huagai Capital",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Hofon Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Meridian Capital (Huaying)",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Plum Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "iFlytek Ventures",
+          "kind": "Big tech & AI labs"
+        },
+        {
+          "name": "Tongxin Fund",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Qifu Capital",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001j0cq",
+      "source_name": "36Kr (via Sina Finance)",
+      "note": "Size only given as over RMB 100M, so not counted in totals. Virtual-cell model trained on patient-sample perturbation data."
     }
   ]
 }

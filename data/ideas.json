@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-07T21:50:00+00:00",
-  "run_label": "Evening brief · Dec 7, 2026",
+  "last_updated": "2026-12-08T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 8, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. No new deals landed, so no idea's evidence or why_now changed, and none was added or retired.",
+  "since_last_run": "Two ideas updated, none added or retired. Binder metrics audit: added Gilead–Chai (Dec 8), a fourth big drugmaker licensing Chai's design models on computed scores. Virtual-cell scaling test: added GeneSight's angel round of more than RMB 100M (Nov 26), whose untested claim that patient-sample perturbations beat cell-line data is a natural test for the idea. Dataset links on both ideas were re-checked and still resolve.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-12-03T13:55:00+00:00",
+      "updated": "2026-12-08T13:55:00+00:00",
       "title": "Does more perturbation data actually help? A scaling test for virtual-cell models",
       "kind": "Benchmark",
       "area": "Virtual cell / perturbation prediction",
       "difficulty": "Intermediate",
       "question": "As training data grows from thousands to millions of perturbed cells, do perturbation-response models beat a simple mean-shift baseline on genes and cell lines they have not seen, and where does the curve flatten?",
-      "why_now": "Big tech and pharma are paying for perturbation data at scale: Google DeepMind, Isomorphic and Meta put $300M into Biohub's open virtual-cell coalition, GSK, Pfizer and Sanofi joined Parse and Nomic's 100M-cell Cascade dataset, and Flagship rebuilt Etcelera around a 150M-cell model. Several published evaluations have found that simple baselines are hard to beat, so a clean scaling curve on open data would tell everyone whether the money is buying accuracy. Arc's 2026 Virtual Cell Challenge (zero-shot prediction in unseen cell lines) closed on Nov 5 and names winners in mid-to-late November, which gives you fresh methods to compare against. Smaller players are betting on these models too: on Nov 9 DeepLife, whose TwinCell virtual-cell model its partner describes as built on more than 100 million single-cell data points, signed 3billion to pick drug targets with it. The race now includes China: on Nov 16 XtalPi-incubated INFevo raised more than RMB 100M for OCOO, a multi-omics virtual-cell model it validates in its own automated lab, so an open scaling test would also show whether in-house perturbation data beats public atlases. Three days later YuanShi Tech raised a Pre-A of nearly RMB 300M, led by Legend Capital, for virtual-cell models plus an automation platform, the second Chinese round in the space in a week; neither company has published benchmarks, so an open scaling curve is still missing. A third Chinese round followed on Nov 18: IDG Capital led OneX Intelligence's first round of several hundred million yuan; its MAP perturbation model has been published in Nature Machine Intelligence, so it is a ready, citable baseline to include in the comparison. On Dec 1 Google DeepMind released CellGemma, an open Apache 2.0 cell-response model trained on more than 564M single-cell profiles that runs on one workstation GPU; it is a free, strong learned model to put on the scaling curve, and it sharpens the question for the paid startups above, which now have to beat an open model as well as the mean baseline.",
+      "why_now": "Big tech and pharma are paying for perturbation data at scale: Google DeepMind, Isomorphic and Meta put $300M into Biohub's open virtual-cell coalition, GSK, Pfizer and Sanofi joined Parse and Nomic's 100M-cell Cascade dataset, and Flagship rebuilt Etcelera around a 150M-cell model. Several published evaluations have found that simple baselines are hard to beat, so a clean scaling curve on open data would tell everyone whether the money is buying accuracy. Arc's 2026 Virtual Cell Challenge (zero-shot prediction in unseen cell lines) closed on Nov 5 and names winners in mid-to-late November, which gives you fresh methods to compare against. Smaller players are betting on these models too: on Nov 9 DeepLife, whose TwinCell virtual-cell model its partner describes as built on more than 100 million single-cell data points, signed 3billion to pick drug targets with it. The race now includes China: on Nov 16 XtalPi-incubated INFevo raised more than RMB 100M for OCOO, a multi-omics virtual-cell model it validates in its own automated lab, so an open scaling test would also show whether in-house perturbation data beats public atlases. Three days later YuanShi Tech raised a Pre-A of nearly RMB 300M, led by Legend Capital, for virtual-cell models plus an automation platform, the second Chinese round in the space in a week; neither company has published benchmarks, so an open scaling curve is still missing. A third Chinese round followed on Nov 18: IDG Capital led OneX Intelligence's first round of several hundred million yuan; its MAP perturbation model has been published in Nature Machine Intelligence, so it is a ready, citable baseline to include in the comparison. On Dec 1 Google DeepMind released CellGemma, an open Apache 2.0 cell-response model trained on more than 564M single-cell profiles that runs on one workstation GPU; it is a free, strong learned model to put on the scaling curve, and it sharpens the question for the paid startups above, which now have to beat an open model as well as the mean baseline. A fourth Chinese round surfaced on Dec 7: Beijing's GeneSight closed an angel round of more than RMB 100M (Nov 26, Huagai Capital lead) for a model trained on perturbations of patient-derived clinical samples, and claims a 190–240% gain over cell-line data in internal tests; that claim is exactly what a public scaling test across cell-line atlases like Tahoe-100M and Replogle could check.",
       "evidence": [
         "2026-10-07-biohub-virtual-biology-1-8b",
         "2026-10-29-parse-nomic-cascade",
@@ -24,7 +24,8 @@
         "2026-11-16-infevo-pre-a",
         "2026-11-19-yuanshi-pre-a",
         "2026-11-18-onex-intelligence-first-round",
-        "2026-12-01-deepmind-cellgemma"
+        "2026-12-01-deepmind-cellgemma",
+        "2026-11-26-genesight-angel"
       ],
       "datasets": [
         {
@@ -170,14 +171,15 @@
       "id": "binder-metrics-audit",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-12-01T13:55:00+00:00",
+      "updated": "2026-12-08T13:55:00+00:00",
       "title": "Do in-silico confidence scores predict which designed binders actually bind?",
       "kind": "Analysis",
       "area": "Protein and antibody design",
       "difficulty": "Starter",
       "question": "Across hundreds of community-designed binders that were tested in a lab, which computed scores (interface confidence, pLDDT, energy terms, sequence novelty) predict binding and expression, and how much do they add over each other?",
-      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more.",
+      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more. On Dec 8 Gilead signed Chai Discovery to use its Chai-3 antibody models across early research, after a lab test in which Gilead chose the targets and epitopes and got high-affinity binders, some picomolar; Gilead now joins Roche and GSK in relying on a vendor's computed scores to decide which designs to make, with no terms disclosed.",
       "evidence": [
+        "2026-12-08-gilead-chai",
         "2026-12-01-lilly-biolojic",
         "2026-11-17-argenx-cradle-expansion",
         "2026-11-06-third-rock-funnel",
