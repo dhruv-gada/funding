@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T13:55:00+00:00",
+  "last_updated": "2026-12-08T22:10:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -242,9 +242,14 @@
           "label": "Biogen copies the METiS delivery deal",
           "amount": "~$500M milestones",
           "deal": "p-biogen-metis"
+        },
+        {
+          "label": "Joins Epana's AI immunology launch round",
+          "amount": "Part of $118M",
+          "deal": "v-epana"
         }
       ],
-      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery."
+      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery. On Dec 8 Lilly added another early stake, joining Epana's $118M launch for an AI immune model, and works with it through Catalyze360, the same equity-first route that has preceded its larger licences."
     },
     {
       "id": "c-passthrough",
@@ -4622,6 +4627,68 @@
       "url": "https://cj.sina.com.cn/articles/view/1750070171/684ff39b02001j0cq",
       "source_name": "36Kr (via Sina Finance)",
       "note": "Size only given as over RMB 100M, so not counted in totals. Virtual-cell model trained on patient-sample perturbation data."
+    },
+    {
+      "id": "v-epana",
+      "date": "2026-12-08",
+      "type": "Venture",
+      "company": "Epana",
+      "sector": "Targets, delivery & biology",
+      "round": "Launch round (Series A / seed, reports differ)",
+      "cash_usd": 118000000,
+      "headline_usd": 118000000,
+      "amount_label": "$118M",
+      "payers": [
+        {
+          "name": "Dimension Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Perceptive Advisors",
+          "kind": "Public markets"
+        },
+        {
+          "name": "Hummingbird Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "BVF Partners",
+          "kind": "Public markets"
+        },
+        {
+          "name": "Eli Lilly",
+          "kind": "Pharma"
+        },
+        {
+          "name": "Breakout Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "KdT Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Refactor Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Tao Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "OMX",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "South Park Commons",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://finance.yahoo.com/healthcare/articles/epana-launches-118-million-advance-110000233.html",
+      "source_name": "Business Wire",
+      "note": "Immune foundation model (GAIA) on patient samples for autoimmune drug discovery; no program named yet."
     }
   ]
 }
