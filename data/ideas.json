@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 9, 2026",
+  "last_updated": "2026-12-09T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 9, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated one idea, added none. The benchtop self-driving-lab idea gains Medra–BMS (Dec 8) as evidence, since BMS is now renting autonomous protein production and analytics, and its dataset links were re-checked (ProteinGym: 217 substitution and 74 indel assays, MIT licence; FLIP: AFL-3.0 licence, size not stated on the page, so left blank). Epana's patient-atlas angle remains a candidate for a new idea if a second deal follows.",
+  "since_last_run": "Added one idea, updated none. New: a time-split benchmark of whether an AI agent can find drug-safety signals in FDA adverse-event reports before FDA itself lists them, prompted by Valkai's more than $250M for development and pharmacovigilance agents (Dec 9) and Noah AI's trial-design work for HiFiBiO (Dec 3). Its datasets (openFDA FAERS API and data page, FDA's quarterly potential-signal tables, AACT) were each opened and checked; sizes are left blank because none of the pages states one. Ten ideas are now active.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -506,6 +506,68 @@
       ],
       "who_cares": "Vertex and Genomics, AstraZeneca and its target-discovery partners (Tempus, insitro), and any pharma deciding how much to pay for genetics-backed target lists.",
       "risks": "Open drug-phase data (from ChEMBL) is less complete than the commercial pipeline database the paper used, so failed programmes are under-counted; measure that first by checking how many of your pairs have a recorded phase below approval."
+    },
+    {
+      "id": "safety-signal-agent-test",
+      "status": "New",
+      "first_seen": "2026-12-09T21:55:00+00:00",
+      "updated": "2026-12-09T21:55:00+00:00",
+      "title": "Would an AI agent have caught it? Testing safety-signal detection against FDA's own quarterly signal lists",
+      "kind": "Benchmark",
+      "area": "Pharmacovigilance / development AI",
+      "difficulty": "Intermediate",
+      "question": "Given only adverse-event reports available before a given quarter, can an LLM agent (or a classic disproportionality method it is allowed to call) flag the drug–event pairs that FDA later posted as potential serious-risk signals, and how many false alarms does it raise along the way?",
+      "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked.",
+      "evidence": [
+        "2026-12-09-valkai-series-c",
+        "2026-12-03-noah-ai-hifibio"
+      ],
+      "datasets": [
+        {
+          "name": "openFDA drug adverse event API (FAERS)",
+          "url": "https://open.fda.gov/apis/drug/event/",
+          "what": "Adverse-event and medication-error reports from FDA's Adverse Event Reporting System, converted to JSON with extra openFDA annotation fields, updated quarterly with a lag of three months or more",
+          "access": "Open (no licence stated on the API page)",
+          "size": null
+        },
+        {
+          "name": "FAERS data overview on openFDA",
+          "url": "https://open.fda.gov/data/faers",
+          "what": "Description of the FAERS dataset (ICH E2B format, events coded to MedDRA terms) with links to the original quarterly downloads",
+          "access": "Open (Public Domain / CC0 1.0, as stated on the page)",
+          "size": null
+        },
+        {
+          "name": "FDA quarterly lists of potential signals of serious risks / new safety information",
+          "url": "https://fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+          "what": "Quarterly tables of products and potential safety signals FDA identified from its adverse-event system, with the follow-up actions taken (for example label changes); listings back to July–September 2015, with older quarters in a linked archive. A listing means FDA is evaluating a signal, not that it found a causal link",
+          "access": "Open (US government web page)",
+          "size": null
+        },
+        {
+          "name": "AACT (ClinicalTrials.gov as a relational database)",
+          "url": "https://aact.ctti-clinicaltrials.org",
+          "what": "Protocol and results data for every ClinicalTrials.gov study in 40+ linked tables, including reported adverse events, refreshed daily; useful to check whether trial safety data already hinted at a later signal",
+          "access": "Free with registration (account needed for database credentials)",
+          "size": null
+        }
+      ],
+      "approach": [
+        "Pick 30–50 drug–event pairs from FDA's quarterly signal tables (including archived quarters) and record the quarter each was posted; this is the label set.",
+        "For each, freeze the FAERS reports available two or more quarters earlier and compute standard disproportionality scores (proportional reporting ratio, reporting odds ratio) as the baseline ranking.",
+        "Give an LLM agent the same frozen data plus tools (openFDA queries, a PRR calculator, AACT trial adverse events) and ask it to rank emerging signals for each drug; log every query.",
+        "Score both by recall of the later-listed signals at fixed false-alarm budgets and by lead time, and read a sample of the agent's false alarms to see whether they are reporting artefacts (stimulated reporting, indication confounding)."
+      ],
+      "first_milestone": "A notebook that pulls FAERS counts for 10 signals from the 2023–2024 quarterly tables, computes PRR as of two quarters before each listing, and reports how many would have ranked in the top 20 for their drug.",
+      "compute": "A laptop for the statistics; API access to an LLM (or a local open model on one GPU) for the agent runs.",
+      "skills": [
+        "Pharmacoepidemiology basics (disproportionality analysis)",
+        "Python / pandas",
+        "LLM agent tooling",
+        "Careful evaluation design (time-split, leakage control)"
+      ],
+      "who_cares": "Development-agent companies such as Valkai and Noah AI, pharma safety and regulatory teams weighing whether to buy them, and regulators deciding how much agent-assisted surveillance to trust.",
+      "risks": "Leakage is the main trap: LLMs may already know of label changes from their training data, so test on signals listed after the model's cutoff or mask drug names. FDA listings are not confirmed risks, so treat them as a noisy label and report results per action type (label change versus still under review)."
     }
   ]
 }
