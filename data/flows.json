@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T22:10:00+00:00",
+  "last_updated": "2026-12-09T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -4689,6 +4689,27 @@
       "url": "https://finance.yahoo.com/healthcare/articles/epana-launches-118-million-advance-110000233.html",
       "source_name": "Business Wire",
       "note": "Immune foundation model (GAIA) on patient samples for autoimmune drug discovery; no program named yet."
+    },
+    {
+      "id": "p-bms-medra",
+      "date": "2026-12-08",
+      "type": "Partnership",
+      "company": "Medra",
+      "sector": "Lab automation & robotics",
+      "round": "Platform deployment (autonomous protein expression, purification and analytics)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Bristol Myers Squibb",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery",
+      "source_name": "Business Wire",
+      "note": "No financial terms disclosed; Medra integrates its platform with BMS's informatics and ML systems."
     }
   ]
 }

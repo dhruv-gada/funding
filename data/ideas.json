@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-08T22:10:00+00:00",
-  "run_label": "Evening brief · Dec 8, 2026",
+  "last_updated": "2026-12-09T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 9, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. Epana's $118M launch (Dec 8) builds a proprietary patient-sample immune model, an angle none of the current ideas covers; it becomes a candidate for a new autoimmune-atlas idea if a second deal follows.",
+  "since_last_run": "Updated one idea, added none. The benchtop self-driving-lab idea gains Medra–BMS (Dec 8) as evidence, since BMS is now renting autonomous protein production and analytics, and its dataset links were re-checked (ProteinGym: 217 substitution and 74 indel assays, MIT licence; FLIP: AFL-3.0 licence, size not stated on the page, so left blank). Epana's patient-atlas angle remains a candidate for a new idea if a second deal follows.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -232,13 +232,13 @@
       "id": "small-budget-self-driving-lab",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-12-03T13:55:00+00:00",
+      "updated": "2026-12-09T13:55:00+00:00",
       "title": "A self-driving loop on a benchtop robot: what works when you can only run 96 samples a round?",
       "kind": "Lab project",
       "area": "Lab automation / active learning",
       "difficulty": "Ambitious",
       "question": "Which active-learning strategies reach a target fastest when each round is small (8–96 samples) and noisy, and can a $10K-class liquid handler run the loop on its own?",
-      "why_now": "Money is flowing to the make-and-test layer: Opentrons raised a $40M Series E for AI-driven benchtop robots, Warp launched with $215M for automated chemistry, Multiply Labs raised $75M for robotic manufacturing, Danaher is building NVIDIA AI into its instruments, and Xaira introduced X-Automate. Most published closed-loop work assumes big robots and big batches; small academic labs need to know what works at their scale. On Nov 10 Mitsui Chemicals invested in iORGANBIO, which runs a closed loop of AI, single-cell readouts and robots to make human cells and organoids, and will co-develop culture conditions with it. That is exactly the small-batch optimisation problem this project tests, and it fits a benchtop robot. On Nov 19 Beijing's MegaRobo raised nearly $200M, led by Oman's sovereign fund, for robotic labs that run screening experiments around the clock as an AI data source; the money is going to large automated facilities, which makes a careful test of what works at benchtop scale more useful to the many labs that cannot buy one. Capable's $38M seed (Oct 16) is the same bet at seed stage: a startup building its own lab so each batch of AI-designed peptides is tested fast enough to steer the next, which raises the question this project asks of how small and how quick a loop can be and still learn. On Nov 27 Liying Bio raised more than RMB 100M (Series A+) on the claim that its AI design plus cell-free expression loop lifted validated sequences from about 200 to 20,000 a month, and on Nov 30 Chemistry's $500M second fund named drug discovery as part of physical AI, so investors are paying for loop throughput. On Dec 2 Novo Nordisk opened a $250M Waltham facility built around an autonomous lab running around the clock, which shows big pharma building the loop in-house at scale and leaves the small-batch, benchtop version of the question open for academic labs.",
+      "why_now": "Money is flowing to the make-and-test layer: Opentrons raised a $40M Series E for AI-driven benchtop robots, Warp launched with $215M for automated chemistry, Multiply Labs raised $75M for robotic manufacturing, Danaher is building NVIDIA AI into its instruments, and Xaira introduced X-Automate. Most published closed-loop work assumes big robots and big batches; small academic labs need to know what works at their scale. On Nov 10 Mitsui Chemicals invested in iORGANBIO, which runs a closed loop of AI, single-cell readouts and robots to make human cells and organoids, and will co-develop culture conditions with it. That is exactly the small-batch optimisation problem this project tests, and it fits a benchtop robot. On Nov 19 Beijing's MegaRobo raised nearly $200M, led by Oman's sovereign fund, for robotic labs that run screening experiments around the clock as an AI data source; the money is going to large automated facilities, which makes a careful test of what works at benchtop scale more useful to the many labs that cannot buy one. Capable's $38M seed (Oct 16) is the same bet at seed stage: a startup building its own lab so each batch of AI-designed peptides is tested fast enough to steer the next, which raises the question this project asks of how small and how quick a loop can be and still learn. On Nov 27 Liying Bio raised more than RMB 100M (Series A+) on the claim that its AI design plus cell-free expression loop lifted validated sequences from about 200 to 20,000 a month, and on Nov 30 Chemistry's $500M second fund named drug discovery as part of physical AI, so investors are paying for loop throughput. On Dec 2 Novo Nordisk opened a $250M Waltham facility built around an autonomous lab running around the clock, which shows big pharma building the loop in-house at scale and leaves the small-batch, benchtop version of the question open for academic labs. On Dec 8 Bristol Myers Squibb signed Medra to run AI-planned robotic protein expression, purification and analytics across its discovery teams, so pharma is now paying for closed-loop capacity as a service; a public result on how small a loop can be and still learn tells labs which tasks are worth renting and which a benchtop robot can handle.",
       "evidence": [
         "2026-10-29-opentrons-series-e",
         "2026-10-22-warp-sciences-launch",
@@ -249,22 +249,23 @@
         "2026-11-19-megarobo-funding",
         "2026-10-16-capable-seed",
         "2026-11-27-liying-bio-series-a-plus",
-        "2026-12-02-novo-waltham-ai-lab"
+        "2026-12-02-novo-waltham-ai-lab",
+        "2026-12-08-medra-bms"
       ],
       "datasets": [
         {
           "name": "ProteinGym",
           "url": "https://github.com/OATML-Markslab/ProteinGym",
-          "what": "More than 200 deep mutational scanning assays with measured fitness for each variant, ideal for simulating active-learning campaigns before touching the robot",
-          "access": "Open",
-          "size": "A few GB"
+          "what": "Deep mutational scanning benchmark: 217 substitution and 74 indel assays with measured fitness per variant, ideal for simulating active-learning campaigns before touching the robot",
+          "access": "Open (MIT)",
+          "size": "217 substitution + 74 indel DMS assays"
         },
         {
           "name": "FLIP (Fitness Landscape Inference for Proteins)",
           "url": "https://github.com/J-SNACKKB/FLIP",
           "what": "Protein fitness splits designed to test generalisation, as a second simulation set",
-          "access": "Open",
-          "size": "Small"
+          "access": "Open (AFL-3.0)",
+          "size": null
         }
       ],
       "approach": [

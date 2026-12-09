@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-08T22:10:00+00:00",
-  "run_label": "Evening brief · Dec 8, 2026",
+  "last_updated": "2026-12-09T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 9, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Epana launches with $118M for an immune foundation model, the largest disclosed AI-biology venture round since MegaRobo's nearly $200M on Nov 19, on the same day Gilead signed Chai, as crossover funds and Lilly back autoimmunity as the next big target for AI biology",
-    "summary": "Dec 8 brought two AI-biology deals: Epana's oversubscribed $118M launch round (Dimension, Perceptive and Hummingbird co-leading, with BVF and Eli Lilly in) for GAIA, a patient-sample immune model covering more than 120 diseases, and Gilead's undisclosed partnership to use Chai Discovery's Chai-3 antibody design across early research. Epana lifts the 7-day closed-venture count to about $238M (with BostonGene's $90M, Talus Bio's $14M, Visium's $9M and Scry Bio's $7.4M) and disclosed closed bio×AI venture in the 45-day window to about $5.51B, about 91% of it Isomorphic's $5B Series C; Crunchbase puts AI-biotech startup funding this year at about $15B. Licences stay back-loaded where terms are known: Biogen–METiS (about 3% near-term), Gilead–Genesis (about 2%), and Lilly–Biolojic and Gilead–Chai with no amounts at all.",
+    "headline": "Bristol Myers Squibb hires Medra's autonomous lab to make and test proteins, a day after Gilead licensed Chai's antibody design, as pharma starts buying robot lab capacity the same way it buys design models",
+    "summary": "The only new qualifying deal is Medra–BMS (Dec 8, terms undisclosed): BMS will run Medra's AI-planned robotic lab for high-throughput protein expression, purification and analytics, landing the same day as Gilead–Chai and Epana's $118M launch. Closed bio×AI venture in the past 7 days is now about $222M (Epana $118M, BostonGene $90M, Talus Bio $14M) as Visium and Scry Bio roll out of the week, and disclosed closed venture in the 45-day window holds at about $5.51B, about 91% of it Isomorphic's $5B Series C; Crunchbase puts AI-biotech startup funding this year at about $15B. Licences stay back-loaded where terms are known: Biogen–METiS (about 3% near-term) and Gilead–Genesis (about 2%), while Lilly–Biolojic, Gilead–Chai and Medra–BMS disclose no amounts at all.",
     "themes": [
       {
         "title": "AI labs move from vendor to drug owner, and design platforms find new kinds of buyers",
@@ -16,7 +16,7 @@
       },
       {
         "title": "Make, test and manufacture: money for the physical layer",
-        "detail": "Warp ($215M, chemistry robots), Multiply Labs ($75M, robotic biomanufacturing), Opentrons ($40M Series E for AI-driven benchtop robots already in most top-20 pharma labs), Xaira's X-Automate and Rivercell (€22M) all bet the bottleneck has moved from design to the lab. Danaher is building NVIDIA AI into its instruments for closed-loop experiments, and Anthropic's filing talks about models running lab robots. UCB's Nov 4 deal with Cradle and Roche's Nov 5 deal with Chai are the software side of the same split: pharma keeps the wet lab and licenses the design models (Cradle's retrain on each batch of UCB results; Chai-3 goes across Roche's discovery programs). The Nov 9 argenx deal puts a price on a working make-and-test loop: $550M in cash for machine learning tied to massively parallel peptide synthesis and direct-to-biology screening, bought by a partner that had watched it run for more than two years. XtalPi's Pierre Fabre deal the same day also sells AI and robotics as one package. Automation is also reaching the cell supply itself: on Nov 10 Mitsui Chemicals took a stake in iORGANBIO, which makes human cells and organoids for drug testing in a closed loop of AI, single-cell readouts and robots, and will co-develop culture conditions with it. Revenue-stage protein design is following the same playbook: Biomatter's $18M Series A (Nov 12), led by Astanor, pays for a 2,000 m² Vilnius design-and-test site to shorten enzyme design cycles for customers that include AstraZeneca and Sanofi. Chinese platforms are bundling the same way: BioMap's Nov 12 partner slate, with no terms, includes MegaStream TechBio, an automated closed-loop discovery venture with Harbour BioMed, and an AI biomanufacturing lab with Revvity. Oral macrocycles are the clearest product bet in this layer: argenx paid cash for Unnatural Products' peptide make-and-test loop on Nov 9, and four days later Hansoh hired AilsynBio's AI platform for the same drug class. The same bundle is drawing robot makers onto cap tables in China: Tourson Intelligence, which pairs an agent-driven protein design platform with its own wet lab, disclosed back-to-back Pre-A rounds (Nov 9, several hundred million yuan) with lab-automation maker MegaRobo among the backers. And the layer is now drawing sovereign money at scale: on Nov 19 MegaRobo, the same Beijing automation maker that backed Tourson, raised nearly $200M led by the Oman Investment Authority for robotic drug-screening labs (plus chip-line inspection), with a Hong Kong IPO filing still pending. Seed money is following the same logic: Capable's $38M seed (Oct 16), backed by Cathay Innovation and Abstract with Andrej Karpathy and Fidji Simo as angels, pays for a San Francisco lab that grew roughly elevenfold in weeks so AI-designed peptides can be made and tested fast enough to feed the next design, starting with a sleep program now entering preclinical safety work. The loop is being funded as a factory in China too: on Nov 27 Liying Bio closed a Series A+ of more than RMB 100M (Haohe Capital lead) to mass-build its integrated design-and-test machines and expand GMP protein production, and on Nov 30 generalist firm Chemistry raised a $500M second fund that files drug discovery under physical AI. On Dec 1 Lilly added Biolojic Design (multispecific antibody design, upfront and equity undisclosed, milestones that may pass $1B) to the list of pharma buying design capability rather than building it. Pharma is building the loop in-house as well: on Dec 2 Novo Nordisk opened a $250M Waltham R&D facility around an autonomous lab that runs experiments day and night, with its robotic core bought from Ginkgo in September, rather than renting capacity from automation startups. At the far end of the physical layer, Toronto's Scry Bio raised a $7.4M pre-seed led by Outlander VC on Dec 1 to build DNA molecules that compute inside a blood or saliva sample, starting with a rapid lung cancer test."
+        "detail": "Warp ($215M, chemistry robots), Multiply Labs ($75M, robotic biomanufacturing), Opentrons ($40M Series E for AI-driven benchtop robots already in most top-20 pharma labs), Xaira's X-Automate and Rivercell (€22M) all bet the bottleneck has moved from design to the lab. Danaher is building NVIDIA AI into its instruments for closed-loop experiments, and Anthropic's filing talks about models running lab robots. UCB's Nov 4 deal with Cradle and Roche's Nov 5 deal with Chai are the software side of the same split: pharma keeps the wet lab and licenses the design models (Cradle's retrain on each batch of UCB results; Chai-3 goes across Roche's discovery programs). The Nov 9 argenx deal puts a price on a working make-and-test loop: $550M in cash for machine learning tied to massively parallel peptide synthesis and direct-to-biology screening, bought by a partner that had watched it run for more than two years. XtalPi's Pierre Fabre deal the same day also sells AI and robotics as one package. Automation is also reaching the cell supply itself: on Nov 10 Mitsui Chemicals took a stake in iORGANBIO, which makes human cells and organoids for drug testing in a closed loop of AI, single-cell readouts and robots, and will co-develop culture conditions with it. Revenue-stage protein design is following the same playbook: Biomatter's $18M Series A (Nov 12), led by Astanor, pays for a 2,000 m² Vilnius design-and-test site to shorten enzyme design cycles for customers that include AstraZeneca and Sanofi. Chinese platforms are bundling the same way: BioMap's Nov 12 partner slate, with no terms, includes MegaStream TechBio, an automated closed-loop discovery venture with Harbour BioMed, and an AI biomanufacturing lab with Revvity. Oral macrocycles are the clearest product bet in this layer: argenx paid cash for Unnatural Products' peptide make-and-test loop on Nov 9, and four days later Hansoh hired AilsynBio's AI platform for the same drug class. The same bundle is drawing robot makers onto cap tables in China: Tourson Intelligence, which pairs an agent-driven protein design platform with its own wet lab, disclosed back-to-back Pre-A rounds (Nov 9, several hundred million yuan) with lab-automation maker MegaRobo among the backers. And the layer is now drawing sovereign money at scale: on Nov 19 MegaRobo, the same Beijing automation maker that backed Tourson, raised nearly $200M led by the Oman Investment Authority for robotic drug-screening labs (plus chip-line inspection), with a Hong Kong IPO filing still pending. Seed money is following the same logic: Capable's $38M seed (Oct 16), backed by Cathay Innovation and Abstract with Andrej Karpathy and Fidji Simo as angels, pays for a San Francisco lab that grew roughly elevenfold in weeks so AI-designed peptides can be made and tested fast enough to feed the next design, starting with a sleep program now entering preclinical safety work. The loop is being funded as a factory in China too: on Nov 27 Liying Bio closed a Series A+ of more than RMB 100M (Haohe Capital lead) to mass-build its integrated design-and-test machines and expand GMP protein production, and on Nov 30 generalist firm Chemistry raised a $500M second fund that files drug discovery under physical AI. On Dec 1 Lilly added Biolojic Design (multispecific antibody design, upfront and equity undisclosed, milestones that may pass $1B) to the list of pharma buying design capability rather than building it. Pharma is building the loop in-house as well: on Dec 2 Novo Nordisk opened a $250M Waltham R&D facility around an autonomous lab that runs experiments day and night, with its robotic core bought from Ginkgo in September, rather than renting capacity from automation startups. At the far end of the physical layer, Toronto's Scry Bio raised a $7.4M pre-seed led by Outlander VC on Dec 1 to build DNA molecules that compute inside a blood or saliva sample, starting with a rapid lung cancer test. Pharma is also renting the loop from startups: on Dec 8 Bristol Myers Squibb signed Medra, whose AI planner writes experiments and whose San Francisco robotic lab runs them, to produce and analyse purified proteins at scale inside BMS discovery, terms undisclosed, a sign that autonomous labs are being sold to pharma as a service and not only funded as venture bets."
       },
       {
         "title": "Scale of data over number of platforms: big tech and pharma pay for the data layer, and investors now fund simulated data and physics too",
@@ -54,7 +54,6 @@
         "direction": "Into clinical development through pharma partnerships, with venture money now funding patient simulation too",
         "detail": "Microsoft is testing digital patient twins and synthetic control arms with Boehringer Ingelheim, and Oracle signed a term sheet with AstraZeneca to use hospital data and AI for trial recruitment. Cloud vendors are pitching at the trial stage, while Google's Isomorphic stays in discovery. Specialists are taking the same tools to smaller sponsors: Unlearn's Nov 12 digital-twin analysis for Structure Therapeutics' oral GLP-1. Venture money is following them: BostonGene's $90M Series B-2 (Dec 2) funds a tumour-and-immune simulation engine that partners already use to plan Phase Ib and expansion cohorts. Agent makers are taking the same job to small biotechs: Noah AI (Dec 3) will pick indications and design early trials for two HiFiBiO programs.",
         "evidence": [
-          "2026-10-24-boehringer-microsoft-twins",
           "2026-11-12-unlearn-structure-twins",
           "2026-12-02-bostongene-series-b2",
           "2026-12-03-noah-ai-hifibio"
@@ -110,11 +109,12 @@
       {
         "player": "Bristol Myers Squibb",
         "kind": "Pharma",
-        "direction": "Buying equity and access in AI for neurology and trial planning",
-        "detail": "BMS led Pathos's $237M Series E, with Alzheimer's as the first focus, and is using Anthropic's Claude to assess early trial plans, with wider work planned for 2027.",
+        "direction": "Buying equity and access in AI for neurology and trial planning, and now renting autonomous lab capacity",
+        "detail": "BMS led Pathos's $237M Series E, with Alzheimer's as the first focus, and is using Anthropic's Claude to assess early trial plans, with wider work planned for 2027. On Dec 8 it signed Medra to run AI-planned robotic protein production and analytics across its discovery teams, terms undisclosed, adding a make-and-test layer to its design and compute deals.",
         "evidence": [
           "2026-10-23-pathos-series-e",
-          "2026-10-27-anthropic-mithril"
+          "2026-10-27-anthropic-mithril",
+          "2026-12-08-medra-bms"
         ]
       },
       {
@@ -159,7 +159,6 @@
           "2026-11-09-pierre-fabre-xtalpi",
           "2026-11-05-roche-chai",
           "2026-11-04-ucb-cradle",
-          "2026-10-24-boehringer-microsoft-twins",
           "2026-10-29-parse-nomic-cascade"
         ]
       },
@@ -300,7 +299,7 @@
         "call": "Pharma–AI discovery licensing deals (not outright acquisitions) keep upfronts below ~5% of headline value",
         "timeframe": "Ongoing",
         "confidence": "High",
-        "based_on": "AZ–insitro (~3%), and before they aged out of the window, Zealand–Generate (~2.5%) and Lilly–METiS (Oct 19, low double-digit millions of $1.1B); argenx–Unnatural Products (~48% upfront) is an acquisition after two years of collaboration, so it sits outside this call; Third Rock–Funnel (up to ~$2.16B, upfront undisclosed) neither confirms nor breaks it; Fauna–Lilly's second target milestone (Nov 11) shows how slowly those back-loaded totals are drawn down; Hansoh–AilsynBio (Nov 13, up to RMB317M, upfront not split out) neither confirms nor breaks it; Iambic disclosed on Nov 16 that AbbVie paid about $47M upfront for its September deal, but with no headline total it cannot be scored; Recursion's Nov 2 update shows Sanofi has paid $144M to date against more than $300M still in milestones; argenx's wider Cradle licence (Nov 17) is software access with no disclosed terms, so it cannot be scored; Merck–Isomorphic (Nov 19) has an upfront but no disclosed amounts, so it cannot be scored; Vertex–Genomics (Nov 18, up to more than $220M) disclosed no upfront and AstraZeneca–Tempus (Nov 18, $200M) is a fee-for-data contract rather than a milestone licence, so neither can be scored; Insilico–Luoxin (filed Nov 13) is a non-binding cooperation with no figures, so it cannot be scored; Lilly–Biolojic (Dec 1) discloses an upfront and an equity investment but no amounts against milestones that may pass $1B, so it cannot be scored; Biogen–METiS (Nov 30) fits it: near-term cash of up to the mid-teens of millions against about $500M in milestones, roughly 3%; Gilead–Genesis (Dec 2) fits it: $25M upfront against up to $1.3B in milestones, about 2%; BullFrog AI's pilot with an unnamed top-15 pharma (Dec 2) discloses no terms, so it cannot be scored; Insilico–Hansa (Dec 3) discloses no terms, so it cannot be scored; Gilead–Chai (Dec 8) discloses no terms at all, so it cannot be scored"
+        "based_on": "AZ–insitro (~3%), and before they aged out of the window, Zealand–Generate (~2.5%) and Lilly–METiS (Oct 19, low double-digit millions of $1.1B); argenx–Unnatural Products (~48% upfront) is an acquisition after two years of collaboration, so it sits outside this call; Third Rock–Funnel (up to ~$2.16B, upfront undisclosed) neither confirms nor breaks it; Fauna–Lilly's second target milestone (Nov 11) shows how slowly those back-loaded totals are drawn down; Hansoh–AilsynBio (Nov 13, up to RMB317M, upfront not split out) neither confirms nor breaks it; Iambic disclosed on Nov 16 that AbbVie paid about $47M upfront for its September deal, but with no headline total it cannot be scored; Recursion's Nov 2 update shows Sanofi has paid $144M to date against more than $300M still in milestones; argenx's wider Cradle licence (Nov 17) is software access with no disclosed terms, so it cannot be scored; Merck–Isomorphic (Nov 19) has an upfront but no disclosed amounts, so it cannot be scored; Vertex–Genomics (Nov 18, up to more than $220M) disclosed no upfront and AstraZeneca–Tempus (Nov 18, $200M) is a fee-for-data contract rather than a milestone licence, so neither can be scored; Insilico–Luoxin (filed Nov 13) is a non-binding cooperation with no figures, so it cannot be scored; Lilly–Biolojic (Dec 1) discloses an upfront and an equity investment but no amounts against milestones that may pass $1B, so it cannot be scored; Biogen–METiS (Nov 30) fits it: near-term cash of up to the mid-teens of millions against about $500M in milestones, roughly 3%; Gilead–Genesis (Dec 2) fits it: $25M upfront against up to $1.3B in milestones, about 2%; BullFrog AI's pilot with an unnamed top-15 pharma (Dec 2) discloses no terms, so it cannot be scored; Insilico–Hansa (Dec 3) discloses no terms, so it cannot be scored; Gilead–Chai (Dec 8) discloses no terms at all, so it cannot be scored; Medra–BMS (Dec 8) is a lab-capacity deployment with no disclosed terms, so it cannot be scored"
       },
       {
         "call": "A third top-20 pharma announces an AI digital-twin, synthetic-control-arm or trial-recruitment partnership with a tech company, or a startup raises $50M+ for it",
@@ -323,6 +322,7 @@
     ],
     "watchlist": [
       "Gilead's AI shopping: whether Gilead discloses terms or names the first program from its new Chai deal (Dec 8) or a development candidate from its five-target Genesis deal (Dec 2), whether a third AI design partner follows, and whether Chai, now with eight big partners (Lilly, Pfizer, Novartis, argenx, BMS, GSK, Roche, Gilead), raises again above its reported $3.8B valuation or names a first in-house program",
+      "Autonomous labs as a pharma service: whether BMS discloses volumes or terms for its Medra deal (Dec 8) or widens it from protein production into screening, whether Medra names more pharma users after Genentech and BMS or raises again, and whether rivals (Lila, Opentrons, Automata) sign comparable pharma deployment deals rather than only raising venture money",
       "Epana after its $118M launch (Dec 8): its first named targets and modalities (T cell engagers are among those mentioned), any published GAIA benchmarks against open immune atlases, whether the Lilly Catalyze360 link becomes a licence or option deal, and whether other AI immunology startups raise on the patient-atlas pitch",
       "Big players building rather than buying: what capital and terms Novo Horizon offers when Waltham applications open in Q1 2027, which non-US incubator sites Novo names, and whether its AI partners (NVIDIA, OpenAI, Anthropic, Amazon) are tied into the Waltham autonomous lab; and for Google DeepMind's open CellGemma, the first independent benchmarks against mean-shift baselines and Virtual Cell Challenge entries, the research teams it partners with, and whether paid virtual-cell startups (YuanShi, INFevo, OneX, Rivercell, DeepLife) answer with published head-to-head results; also whether Mavatar, after Sobi and now Oncopeptides (Dec 3), names a third pharma partner or raises, and whether Oncopeptides credits a next-generation glioblastoma PDC candidate to its models; and whether Scry Bio publishes first performance data for its DNA-computer lung cancer test; and whether NVIDIA's open CodonFM-5B RNA models (Dec 2) are picked up by mRNA or gene-medicine designers in a named partnership",
       "Clinical-development AI after BostonGene's $90M (Dec 2): whether BostonGene names a pharma user of its simulation engine or publishes trial-level evidence, who GKCC is, and whether a digital-twin or synthetic-control company raises $50M+ to settle the open trial-tech prediction; also whether BullFrog AI's top-15 pharma pilot converts to a milestone deal and whether LinkGevity discloses its Series A size and co-investors; and whether Noah AI's indication picks for HiFiBiO's two programs are disclosed or lead to an IND, and whether Noah signs more biotechs or discloses fees; also whether GeneSight (Nov 26 angel, more than RMB 100M) names the Phase II partner whose patient selection it is modelling or publishes its patient-sample-versus-cell-line comparison on open data",
@@ -338,7 +338,7 @@
       "Lab automation money from the Gulf: whether MegaRobo's Hong Kong IPO moves after its Oman-led round of nearly $200M, whether Oman or other Gulf funds pair it with a local lab build-out, and whether US automation players (Opentrons, Multiply Labs, Automata) answer with raises of their own",
       "Data and genetics contracts: whether Tempus's filing or Q4 call adds detail on the AstraZeneca renewal (and whether other pharma customers sign multi-year minimums), whether Vertex credits a clinical program to Genomics or Genomics signs a second pharma for Mystra AI, and whether Bionsight and Astellas reach a preclinical candidate or convert the project into a licence with disclosed terms"
     ],
-    "since_last_run": "One new deal since this morning. Added: Epana's $118M launch round (Dec 8, Business Wire), co-led by Dimension Capital, Perceptive Advisors and Hummingbird Ventures with BVF Partners and Eli Lilly among the backers, for GAIA, a multimodal immune foundation model trained on patient samples across more than 120 autoimmune diseases; no program is named yet. It joins the data theme, the Eli Lilly, crossover-fund and European early-stage movers, and the watchlist, and lifts the 7-day closed-venture count from about $120M to about $238M and the 45-day total from about $5.39B to about $5.51B. Outlets disagree on the round label (BioPharma Dive calls it a Series A, BioXconomy a seed), so it is recorded as a launch round. Screened out: Actyon Discovery's research agreement with NIH's NCATS on 5-HT2C modulators (Dec 8, computational and ML-led, but a government research pact with no money attached); ArcaScience's €3.1M Bpifrance grant toward a nearly €7M AI drug-safety program (Dec 3, public grant, not a venture round); and Discovery Loop's $1.2B seed (Dec 2), a general self-improving AI research lab with no biology focus. No item aged out and no prediction resolved; Epana's round does not meet the alumni-launch or $500M-growth-round calls."
+    "since_last_run": "One new deal since last night. Added: Bristol Myers Squibb's collaboration with Medra (Dec 8, Business Wire, terms undisclosed) to deploy Medra's AI-planned robotic lab for high-throughput protein expression, purification and analytics, integrated with BMS's own ML stack. It joins the make-and-test theme, the BMS mover and the watchlist, and does not affect any prediction (no terms, so the licensing-upfront call cannot score it). The 7-day closed-venture count falls from about $238M to about $222M as Visium ($9M) and Scry Bio ($7.4M) roll out of the week; the 45-day total stays about $5.51B. Aged out: Boehringer–Microsoft digital twins (Oct 24). Screened out: PinkDx's $45M Series B (Dec 8, a sequencing-plus-ML endometrial cancer swab test, diagnostic with ML as a classifier rather than core AI biology), AilsynBio's Dec 8 disclosure that it has raised tens of millions of dollars in total (no new round, amount or lead named; its Hansoh deal is already tracked), TeraVax's academic AI immunology collaboration with UNC (no money attached), and PathnSitu's ₹105 crore round (Dec 7, cancer diagnostics where AI scanners are still in beta). No prediction resolved."
   },
   "items": [
     {
@@ -422,6 +422,45 @@
       "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-chai-discovery-announces-partnership-with-gilead-to-bring-ai-enabled-drug-design-across-its-research-portfolio",
       "source_name": "Business Wire",
       "first_seen": "2026-12-08T13:55:00+00:00"
+    },
+    {
+      "id": "2026-12-08-medra-bms",
+      "date": "2026-12-08",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "Medra",
+      "counterparty": "Bristol Myers Squibb",
+      "amount_usd": null,
+      "amount_label": "Undisclosed",
+      "round": null,
+      "valuation_label": null,
+      "investors": [],
+      "area": "Lab automation / physical AI",
+      "summary": "Bristol Myers Squibb will put Medra's Physical AI Scientist, an AI planner that turns research goals into experiment protocols plus a robotic wet lab that runs them, to work on high-throughput protein expression, purification and analytics for its discovery teams. Medra will wire the system into BMS's own informatics and machine-learning stack. No financial terms were disclosed.",
+      "why_invested": "BMS's stated aim is more experimental capacity: its discovery groups need more purified protein than scientists can make by hand, and the deal is meant to cut manual work and turnaround time. It also fits BMS's push to build a discovery system that keeps learning from its own data, alongside its NVIDIA compute build-out and its Chai and Anthropic deals.",
+      "whats_next": "Watch for disclosed terms or volumes, whether BMS extends Medra beyond protein production into assay or screening work, whether Medra names other pharma users (it signed Genentech when it raised $52M in December 2025), and whether it raises again on the back of a second big-pharma customer.",
+      "why_it_matters": "Pharma is now licensing autonomous lab capacity the way it licenses design models: a day after Gilead signed Chai for antibody design, BMS signed for the robots that make and measure the proteins, so the make-and-test layer is becoming a purchased service rather than only a venture bet.",
+      "links": [
+        {
+          "title": "Business Wire (via FinancialContent): Medra announces BMS collaboration",
+          "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery"
+        },
+        {
+          "title": "BioSpace: Medra–BMS press release",
+          "url": "https://www.biospace.com/press-releases/medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery"
+        },
+        {
+          "title": "PharmaShots: BMS to deploy Medra's Physical AI Scientist",
+          "url": "https://pharmashots.com/38779/medra-bms-physical-ai-collaboration"
+        },
+        {
+          "title": "Bloomberg Government: Medra raises $52M (Dec 2025)",
+          "url": "https://news.bgov.com/private-equity/medra-raises-52-million-to-speed-drug-discovery-with-ai-robots"
+        }
+      ],
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery",
+      "source_name": "Business Wire",
+      "first_seen": "2026-12-09T13:55:00+00:00"
     },
     {
       "id": "2026-12-03-noah-ai-hifibio",
@@ -3358,41 +3397,6 @@
       "url": "https://tech.eu/2026/10/26/leeds-ai-spinout-adsilico-raises-ps10m-to-test-medical-devices-on-virtual-patients/",
       "source_name": "Tech.eu",
       "first_seen": "2026-11-01T13:55:00+00:00"
-    },
-    {
-      "id": "2026-10-24-boehringer-microsoft-twins",
-      "date": "2026-10-24",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Boehringer Ingelheim",
-      "counterparty": "Microsoft",
-      "amount_usd": null,
-      "amount_label": "Undisclosed",
-      "round": null,
-      "valuation_label": null,
-      "investors": [],
-      "area": "Digital patient twins / trial design",
-      "summary": "Boehringer Ingelheim and Microsoft agreed a strategic collaboration to test whether AI-built digital patient twins can model disease progression, simulate trials and support synthetic or hybrid control arms. Work starts in lung health; no financial terms were given.",
-      "why_invested": "Boehringer says the aim is fewer patients on placebo, faster evidence and better-designed trials, while keeping regulatory and safety standards intact. Likely: Microsoft gains a flagship pharma use case for its cloud and AI stack, building on Boehringer's large Copilot rollout.",
-      "whats_next": "A feasibility phase of modelling and prototyping in lung disease, then possible expansion to other therapy areas, animal health and infrastructure work. No timeline was disclosed; watch for a first hybrid control arm and any regulator engagement.",
-      "why_it_matters": "Big pharma and big tech are taking AI past discovery and into the design of the trials themselves, where most of the money is spent.",
-      "links": [
-        {
-          "title": "AI Weekly: Boehringer and Microsoft partner on digital patient twins",
-          "url": "https://aiweekly.co/alerts/boehringer-and-microsoft-partner-on-ai-digital-patient-twins"
-        },
-        {
-          "title": "Indian Pharma Post: scope, lung-health start and next steps",
-          "url": "https://www.indianpharmapost.com/news/boehringer-ingelheim-microsoft-join-forces-to-explore-ai-powered-digital-patient-twins-22225"
-        },
-        {
-          "title": "Fierce Biotech: AI and machine learning coverage",
-          "url": "https://www.fiercebiotech.com/ai-and-machine-learning"
-        }
-      ],
-      "url": "https://aiweekly.co/alerts/boehringer-and-microsoft-partner-on-ai-digital-patient-twins",
-      "source_name": "AI Weekly",
-      "first_seen": "2026-10-27T20:55:00+00:00"
     }
   ]
 }
