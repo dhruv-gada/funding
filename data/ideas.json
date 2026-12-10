@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10T14:05:00+00:00",
-  "run_label": "Morning brief · Dec 10, 2026",
+  "last_updated": "2026-12-10T21:52:00+00:00",
+  "run_label": "Evening brief · Dec 10, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No new ideas and none retired. Updated one: the FDA safety-signal agent benchmark now cites Tacit Labs' $48M Series A (Dec 10), a company built around testing where frontier models fail at drug work; its four dataset links (openFDA adverse-event API, FAERS data page, FDA quarterly signal tables, AACT) were re-opened and still resolve. Tacit's raise alone did not open an angle the current ten ideas miss.",
+  "since_last_run": "No new ideas and none retired. Updated one: the designed-binder score audit now cites AbbVie–Latent Labs (Dec 10, undisclosed terms), a third big generative-antibody deal in ten days, and notes the shift toward selectivity; its three dataset links (Adaptyv EGFR competition rounds 1 and 2, and the organisers' bioRxiv write-up) were re-opened and still resolve, and round 1's licence (data ODbL, code Apache 2.0) is now filled in from its README. One undisclosed deal did not open an angle the current ten ideas miss.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -171,14 +171,15 @@
       "id": "binder-metrics-audit",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-12-08T13:55:00+00:00",
+      "updated": "2026-12-10T21:52:00+00:00",
       "title": "Do in-silico confidence scores predict which designed binders actually bind?",
       "kind": "Analysis",
       "area": "Protein and antibody design",
       "difficulty": "Starter",
       "question": "Across hundreds of community-designed binders that were tested in a lab, which computed scores (interface confidence, pLDDT, energy terms, sequence novelty) predict binding and expression, and how much do they add over each other?",
-      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more. On Dec 8 Gilead signed Chai Discovery to use its Chai-3 antibody models across early research, after a lab test in which Gilead chose the targets and epitopes and got high-affinity binders, some picomolar; Gilead now joins Roche and GSK in relying on a vendor's computed scores to decide which designs to make, with no terms disclosed.",
+      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more. On Dec 8 Gilead signed Chai Discovery to use its Chai-3 antibody models across early research, after a lab test in which Gilead chose the targets and epitopes and got high-affinity binders, some picomolar; Gilead now joins Roche and GSK in relying on a vendor's computed scores to decide which designs to make, with no terms disclosed. On Dec 10 AbbVie signed Latent Labs for its antibody design models plus AbbVie-only versions, terms undisclosed, after testing earlier Latent designs in its own lab; Latent's new Latent-X3 is pitched on designing selectivity in from the start, so the question now extends from which scores predict binding to which predict binding one target and not its near-identical neighbour.",
       "evidence": [
+        "2026-12-10-abbvie-latent-labs",
         "2026-12-08-gilead-chai",
         "2026-12-01-lilly-biolojic",
         "2026-11-17-argenx-cradle-expansion",
@@ -201,7 +202,7 @@
           "name": "Adaptyv EGFR binder competition, round 1",
           "url": "https://github.com/adaptyvbio/egfr_competition_1",
           "what": "The first round of the same competition, a second independent test set if its lab results line up with round 2",
-          "access": "Open",
+          "access": "Open (data ODbL, code Apache 2.0)",
           "size": "See repo"
         },
         {

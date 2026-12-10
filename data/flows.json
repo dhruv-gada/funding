@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T14:05:00+00:00",
+  "last_updated": "2026-12-10T21:52:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -78,9 +78,14 @@
           "label": "Pharma answers with its own closed dataset: GSK, Pfizer, Sanofi join Cascade",
           "amount": "Undisclosed",
           "deal": "p-parse-nomic-cascade"
+        },
+        {
+          "label": "AlphaFold 2 co-developer's Latent Labs signs AbbVie for exclusive antibody models",
+          "amount": "Undisclosed",
+          "deal": "p-abbvie-latent"
         }
       ],
-      "insight": "Isomorphic has now raised $7.1B in six months ($2.1B in May, $5B on Nov 17) without human data, and the buyers have widened from Alphabet, Thrive and sovereign funds (MGX, Temasek, UK Sovereign AI Fund) to generalist growth firms (Greenoaks, Sequoia, a16z). Pharma pays for access, Gulf states offer data, and Alphabet also funds shared cell data with an early-access window, while GSK, Pfizer and Sanofi joined a licensed rival dataset (Cascade). The next step to watch is the first clinical candidate, which is what this price has to be earned against. The open-model alternative is getting funded too: Boltz, whose open structure models compete with AlphaFold-family tools, raised a $110M Series A (Nov 18) led by Bessemer with a16z, also an Isomorphic investor, backing both. Two days after the close, Merck became the fourth big-pharma partner (Nov 19), and the deal lets Isomorphic co-fund development for higher royalties: the first sign the new money may go into sharing clinical risk on partnered drugs, not just its own pipeline."
+      "insight": "Isomorphic has now raised $7.1B in six months ($2.1B in May, $5B on Nov 17) without human data, and the buyers have widened from Alphabet, Thrive and sovereign funds (MGX, Temasek, UK Sovereign AI Fund) to generalist growth firms (Greenoaks, Sequoia, a16z). Pharma pays for access, Gulf states offer data, and Alphabet also funds shared cell data with an early-access window, while GSK, Pfizer and Sanofi joined a licensed rival dataset (Cascade). The next step to watch is the first clinical candidate, which is what this price has to be earned against. The open-model alternative is getting funded too: Boltz, whose open structure models compete with AlphaFold-family tools, raised a $110M Series A (Nov 18) led by Bessemer with a16z, also an Isomorphic investor, backing both. Two days after the close, Merck became the fourth big-pharma partner (Nov 19), and the deal lets Isomorphic co-fund development for higher royalties: the first sign the new money may go into sharing clinical risk on partnered drugs, not just its own pipeline. The AlphaFold lineage is also paying off outside Alphabet: Latent Labs, founded by AlphaFold 2 co-developer Simon Kohl and backed by Jeff Dean and Dario Amodei personally, signed AbbVie on Dec 10 for custom models only AbbVie can use, on $75M raised, a fraction of Isomorphic's capital for a similar pharma customer."
     },
     {
       "id": "c-ailabs",
@@ -4797,6 +4802,27 @@
       "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
       "source_name": "Fortune",
       "note": "Adapts frontier models (OpenAI, Anthropic) to drug discovery and development rather than training its own; co-authored OpenAI's LifeSciBench. Valuation not disclosed."
+    },
+    {
+      "id": "p-abbvie-latent",
+      "date": "2026-12-10",
+      "type": "Partnership",
+      "company": "Latent Labs",
+      "sector": "Protein & antibody design",
+      "round": "Model and agent access plus AbbVie-exclusive model versions (immunology, neuroscience, oncology)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "AbbVie",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "source_name": "AbbVie",
+      "note": "No financial terms disclosed. Latent separately disclosed $25M of earlier unreported funding (total $75M), not dated, so not added as a venture deal."
     }
   ]
 }
