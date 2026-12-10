@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 9, 2026",
+  "last_updated": "2026-12-10T14:05:00+00:00",
+  "run_label": "Morning brief · Dec 10, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Added one idea, updated none. New: a time-split benchmark of whether an AI agent can find drug-safety signals in FDA adverse-event reports before FDA itself lists them, prompted by Valkai's more than $250M for development and pharmacovigilance agents (Dec 9) and Noah AI's trial-design work for HiFiBiO (Dec 3). Its datasets (openFDA FAERS API and data page, FDA's quarterly potential-signal tables, AACT) were each opened and checked; sizes are left blank because none of the pages states one. Ten ideas are now active.",
+  "since_last_run": "No new ideas and none retired. Updated one: the FDA safety-signal agent benchmark now cites Tacit Labs' $48M Series A (Dec 10), a company built around testing where frontier models fail at drug work; its four dataset links (openFDA adverse-event API, FAERS data page, FDA quarterly signal tables, AACT) were re-opened and still resolve. Tacit's raise alone did not open an angle the current ten ideas miss.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -511,15 +511,16 @@
       "id": "safety-signal-agent-test",
       "status": "New",
       "first_seen": "2026-12-09T21:55:00+00:00",
-      "updated": "2026-12-09T21:55:00+00:00",
+      "updated": "2026-12-10T14:05:00+00:00",
       "title": "Would an AI agent have caught it? Testing safety-signal detection against FDA's own quarterly signal lists",
       "kind": "Benchmark",
       "area": "Pharmacovigilance / development AI",
       "difficulty": "Intermediate",
       "question": "Given only adverse-event reports available before a given quarter, can an LLM agent (or a classic disproportionality method it is allowed to call) flag the drug–event pairs that FDA later posted as potential serious-risk signals, and how many false alarms does it raise along the way?",
-      "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked.",
+      "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked. On Dec 10 Sequoia and a16z added a $48M Series A for Tacit Labs, whose whole business is finding where general frontier models fail at drug-development steps, which makes open, leakage-controlled tests like this one more valuable, not less.",
       "evidence": [
         "2026-12-09-valkai-series-c",
+        "2026-12-10-tacit-labs-series-a",
         "2026-12-03-noah-ai-hifibio"
       ],
       "datasets": [
@@ -566,7 +567,7 @@
         "LLM agent tooling",
         "Careful evaluation design (time-split, leakage control)"
       ],
-      "who_cares": "Development-agent companies such as Valkai and Noah AI, pharma safety and regulatory teams weighing whether to buy them, and regulators deciding how much agent-assisted surveillance to trust.",
+      "who_cares": "Development-agent and model-evaluation companies such as Valkai, Noah AI and Tacit Labs, pharma safety and regulatory teams weighing whether to buy them, and regulators deciding how much agent-assisted surveillance to trust.",
       "risks": "Leakage is the main trap: LLMs may already know of label changes from their training data, so test on signals listed after the model's cutoff or mask drug names. FDA listings are not confirmed risks, so treat them as a noisy label and report results per action type (label change versus still under review)."
     }
   ]
