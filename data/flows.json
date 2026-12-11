@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T13:50:00+00:00",
+  "last_updated": "2026-12-11T22:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -4887,6 +4887,65 @@
       "url": "https://flcube.com/vitaura-and-mgi-tech-form-strategic-partnership-to-build-multi-omics-data-platform-industrializing-ai-virtual-cell-foundation-models-for-drug-discovery-and-precision-medicine/",
       "source_name": "Insight (flcube)",
       "note": "Data-production partnership with a sequencing-instrument maker; no money disclosed and direction of payment unclear."
+    },
+    {
+      "id": "p-lundbeck-converge",
+      "date": "2026-12-10",
+      "type": "Partnership",
+      "company": "Converge Bio",
+      "sector": "Protein & antibody design",
+      "round": "AI antibody lead optimization across Lundbeck's biologics pipeline",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Lundbeck",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.prnewswire.com/news-releases/converge-bio-and-lundbeck-partner-to-accelerate-antibody-discovery-with-ai-302962999.html",
+      "source_name": "PR Newswire",
+      "note": "No financial terms disclosed. Follows Converge's $25M Bessemer-led Series A (Jan 13)."
+    },
+    {
+      "id": "v-delightful-ai",
+      "date": "2026-12-11",
+      "type": "Venture",
+      "company": "Delightful AI",
+      "sector": "Foundation models & platforms",
+      "round": "Seed",
+      "cash_usd": 12500000,
+      "headline_usd": 12500000,
+      "amount_label": "$12.5M",
+      "payers": [
+        {
+          "name": "Nava Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Andreessen Horowitz",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Monta Vista Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Juniper Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Innospark Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/",
+      "source_name": "Unite.AI",
+      "note": "a16z participated through its speedrun programme. Builds RL environments from unpublished lab and clinical records for frontier AI labs."
     }
   ]
 }
