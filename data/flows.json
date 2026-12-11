@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T21:52:00+00:00",
+  "last_updated": "2026-12-11T13:50:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -161,9 +161,14 @@
           "label": "OpenAI's LifeSciBench co-author Tacit Labs raises from Sequoia and a16z",
           "amount": "$48M",
           "deal": "v-tacit-labs"
+        },
+        {
+          "label": "OpenAI's Fidji Simo angels Gamow Labs' agent-run genome lab",
+          "amount": "$13.5M (round)",
+          "deal": "v-gamow-labs"
         }
       ],
-      "insight": "AI labs reach bio four ways: buying small teams, investing in model companies that sell to pharma, alumni who found companies, and owning drug programs outright (Anthropic–Mithril), now also via portfolio companies like Biossil that buy shelved clinical drugs. Anthropic's S-1 now pitches that bio push to public investors. Most terms stay undisclosed. Chai's Gilead deal (Dec 8), after Roche on Nov 5, makes eight pharma or biotech partners this year for one OpenAI-backed model company, all on undisclosed terms. Anthropic's collaboration with Generate, a public AI biotech, shows a lab working inside someone else's pipeline as well as building its own. Alumni companies are now earning pharma money too: ChronicleBio's Nov 12 Prolong deal is its first. On Dec 10 the circle widened to the labs' research partners: Tacit Labs, which built a drug-work benchmark with OpenAI, raised $48M to make frontier models usable for drug programs."
+      "insight": "AI labs reach bio four ways: buying small teams, investing in model companies that sell to pharma, alumni who found companies, and owning drug programs outright (Anthropic–Mithril), now also via portfolio companies like Biossil that buy shelved clinical drugs. Anthropic's S-1 now pitches that bio push to public investors. Most terms stay undisclosed. Chai's Gilead deal (Dec 8), after Roche on Nov 5, makes eight pharma or biotech partners this year for one OpenAI-backed model company, all on undisclosed terms. Anthropic's collaboration with Generate, a public AI biotech, shows a lab working inside someone else's pipeline as well as building its own. Alumni companies are now earning pharma money too: ChronicleBio's Nov 12 Prolong deal is its first. On Dec 10 the circle widened to the labs' research partners: Tacit Labs, which built a drug-work benchmark with OpenAI, raised $48M to make frontier models usable for drug programs. Lab executives also invest personally: Fidji Simo is an angel in Gamow Labs' $13.5M pre-seed (Dec 9), a company whose genome-reading prototype ran on an OpenAI model."
     },
     {
       "id": "c-nvidia",
@@ -4823,6 +4828,65 @@
       "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
       "source_name": "AbbVie",
       "note": "No financial terms disclosed. Latent separately disclosed $25M of earlier unreported funding (total $75M), not dated, so not added as a venture deal."
+    },
+    {
+      "id": "v-gamow-labs",
+      "date": "2026-12-09",
+      "type": "Venture",
+      "company": "Gamow Labs",
+      "sector": "Diagnostics & pathology AI",
+      "round": "Pre-seed",
+      "cash_usd": 13500000,
+      "headline_usd": 13500000,
+      "amount_label": "$13.5M",
+      "payers": [
+        {
+          "name": "Gradient",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Matchstick Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Operator Collective",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Variant",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Drive Capital",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://bizwest.com/2026/12/09/gamow-labs-using-ai-to-spot-rare-diseases/",
+      "source_name": "BizWest",
+      "note": "Total pre-seed: about $3.5M at founding plus $10M closed in November 2026, disclosed Dec 9. Angels include Fidji Simo (OpenAI) and Meta AI leaders. Lead per founder's post as reported by AGI Hunt."
+    },
+    {
+      "id": "p-mgi-vitaura",
+      "date": "2026-12-09",
+      "type": "Partnership",
+      "company": "Vitaura",
+      "sector": "Targets, delivery & biology",
+      "round": "Joint single-cell and spatial perturbation-data platform for virtual-cell models",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "MGI Tech",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [],
+      "url": "https://flcube.com/vitaura-and-mgi-tech-form-strategic-partnership-to-build-multi-omics-data-platform-industrializing-ai-virtual-cell-foundation-models-for-drug-discovery-and-precision-medicine/",
+      "source_name": "Insight (flcube)",
+      "note": "Data-production partnership with a sequencing-instrument maker; no money disclosed and direction of payment unclear."
     }
   ]
 }
