@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T14:20:00+00:00",
-  "run_label": "Morning brief · Dec 12, 2026",
+  "last_updated": "2026-12-12T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 12, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. The one new deal (ABL Bio joining Lilly TuneLab, Dec 9, no fee disclosed) was checked against the active ideas and did not change any of them.",
+  "since_last_run": "No changes to the ideas this run. The one new deal (Resverlogix's $3.3M AI-biomarker study with an unnamed biotech, Dec 10) was checked against the active ideas; it uses private trial samples, so it adds no open dataset or new angle to any of them.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",

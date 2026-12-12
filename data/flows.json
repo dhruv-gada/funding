@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T14:20:00+00:00",
+  "last_updated": "2026-12-12T21:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -514,9 +514,14 @@
           "label": "Sequoia and a16z back Tacit Labs' agent pipelines on frontier models",
           "amount": "$48M",
           "deal": "v-tacit-labs"
+        },
+        {
+          "label": "An unnamed biotech pays to mine Resverlogix's Phase 3 samples with AI, for rights to train on the data",
+          "amount": "$3.3M",
+          "deal": "p-unnamed-resverlogix"
         }
       ],
-      "insight": "In October, money moved past molecule design toward delivery, lab robots (Warp, Multiply Labs, Opentrons) and manufacturing, and now trial design, recruitment and clinical assets. Microsoft and Oracle are entering at the trial stage, and Formation Bio's $600M fund brings endowment and hospital money in to buy drugs that are already in the clinic. argenx's Nov 9 deal shows the exit route: a pharma partner that has seen the design-and-make loop work pays mostly in cash to own it. The loop now reaches the cells the drugs are tested on: Mitsui Chemicals' Nov 10 stake puts a materials supplier inside iORGANBIO's automated cell factory. On Nov 12 digital twins reached a mid-size obesity developer, Structure Therapeutics, through Unlearn. Europe's early-stage funds are joining at the trial stage too: Orakl's $34M (Nov 12) pays to predict cancer-trial outcomes from patient tumour organoids before pharma commits to a Phase 2. On Nov 12 the money reached patient selection itself: Prolong is paying ChronicleBio to pick which ME/CFS patients get an existing drug in a Phase 2a. The model is now being copied in China: CataX AI's Nov 16 seed funds a lean team that licenses early assets and runs them through the clinic with AI agents. Leash (Nov 24) adds a twist: the lab's output is sold to AI agent builders as training data, not to pharma as drug candidates. BostonGene's $90M (Dec 2) is the largest step yet at the trial-design end: investors are paying for software that simulates how patients' tumours and immune systems respond, to decide who enters a Phase Ib and on which combination. On Dec 3 the same idea reached a small biotech as an agent service: HiFiBiO is letting Noah AI's agents choose indications and draft Phase 1/2 designs for two programs. On Dec 9 software growth funds followed the money all the way to the paperwork: Sequoia, Index and a16z have put more than $250M into Valkai, whose agents draft regulatory dossiers, run safety monitoring and help design trials for AbbVie and other drugmakers. A day later, on Dec 10, Sequoia and a16z put $48M into Tacit Labs, which hardens general frontier models for discovery and development tasks: the same funds are now backing agents at both ends of the pipeline."
+      "insight": "In October, money moved past molecule design toward delivery, lab robots (Warp, Multiply Labs, Opentrons) and manufacturing, and now trial design, recruitment and clinical assets. Microsoft and Oracle are entering at the trial stage, and Formation Bio's $600M fund brings endowment and hospital money in to buy drugs that are already in the clinic. argenx's Nov 9 deal shows the exit route: a pharma partner that has seen the design-and-make loop work pays mostly in cash to own it. The loop now reaches the cells the drugs are tested on: Mitsui Chemicals' Nov 10 stake puts a materials supplier inside iORGANBIO's automated cell factory. On Nov 12 digital twins reached a mid-size obesity developer, Structure Therapeutics, through Unlearn. Europe's early-stage funds are joining at the trial stage too: Orakl's $34M (Nov 12) pays to predict cancer-trial outcomes from patient tumour organoids before pharma commits to a Phase 2. On Nov 12 the money reached patient selection itself: Prolong is paying ChronicleBio to pick which ME/CFS patients get an existing drug in a Phase 2a. The model is now being copied in China: CataX AI's Nov 16 seed funds a lean team that licenses early assets and runs them through the clinic with AI agents. Leash (Nov 24) adds a twist: the lab's output is sold to AI agent builders as training data, not to pharma as drug candidates. BostonGene's $90M (Dec 2) is the largest step yet at the trial-design end: investors are paying for software that simulates how patients' tumours and immune systems respond, to decide who enters a Phase Ib and on which combination. On Dec 3 the same idea reached a small biotech as an agent service: HiFiBiO is letting Noah AI's agents choose indications and draft Phase 1/2 designs for two programs. On Dec 9 software growth funds followed the money all the way to the paperwork: Sequoia, Index and a16z have put more than $250M into Valkai, whose agents draft regulatory dossiers, run safety monitoring and help design trials for AbbVie and other drugmakers. A day later, on Dec 10, Sequoia and a16z put $48M into Tacit Labs, which hardens general frontier models for discovery and development tasks: the same funds are now backing agents at both ends of the pipeline. On Dec 10 the trade ran the other way: an unnamed biotech is paying $3.3M to analyse Resverlogix's banked Phase 3 samples with proteomics and AI, taking the right to train its models on that trial data as part of the price."
     }
   ],
   "deals": [
@@ -4972,6 +4977,27 @@
       "url": "https://en.sedaily.com/market/2026/12/09/abl-bio-joins-eli-lillys-ai-platform-tunelab-to-speed-drug",
       "source_name": "Seoul Economic Daily",
       "note": "Data-for-access deal: no cash is reported to flow either way. ABL Bio contributes its antibody data to Lilly's shared models and keeps rights to its candidates."
+    },
+    {
+      "id": "p-unnamed-resverlogix",
+      "date": "2026-12-10",
+      "type": "Partnership",
+      "company": "Resverlogix",
+      "sector": "Clinical & development AI",
+      "round": "Funded proteomics + AI biomarker study of BETonMACE samples; partner gets AI-training rights to the trial data",
+      "cash_usd": 3300000,
+      "headline_usd": 3300000,
+      "amount_label": "$3.3M initial analysis (budget may grow)",
+      "payers": [
+        {
+          "name": "Unnamed biotechnology company",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.resverlogix.com/investors/news?article=746",
+      "source_name": "Resverlogix",
+      "note": "The partner pays for the work rather than a licence fee; it receives a licence to use BETonMACE data to train its AI models, and a licence to the biomarker technology if no new pivotal apabetalone study is dosed within three years."
     }
   ]
 }
