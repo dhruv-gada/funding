@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11T22:05:00+00:00",
-  "run_label": "Evening brief · Dec 11, 2026",
+  "last_updated": "2026-12-12T14:20:00+00:00",
+  "run_label": "Morning brief · Dec 12, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No new ideas and none retired. Updated two: the binder-metrics audit now cites Lundbeck–Converge Bio (Dec 10, undisclosed), extending its question from de novo design to lead optimization; and the safety-signal agent test cites Delightful AI's $12.5M seed (Dec 11) for training environments built from failed drug programs and clinical records. Their dataset links were re-checked: the Adaptyv EGFR round 2 repository (data ODbL, code Apache 2.0, 400 selected designs), openFDA's adverse-event API, FDA's quarterly potential-signal page (now under the AEMS name, latest quarter April–June 2026) and AACT (account needed for database access) all still resolve.",
+  "since_last_run": "No changes to the ideas this run. The one new deal (ABL Bio joining Lilly TuneLab, Dec 9, no fee disclosed) was checked against the active ideas and did not change any of them.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",

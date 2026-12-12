@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T22:05:00+00:00",
+  "last_updated": "2026-12-12T14:20:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -262,9 +262,14 @@
           "label": "Joins Epana's AI immunology launch round",
           "amount": "Part of $118M",
           "deal": "v-epana"
+        },
+        {
+          "label": "Signs ABL Bio to TuneLab: free models in exchange for antibody data",
+          "amount": "No fee",
+          "deal": "p-lilly-ablbio"
         }
       ],
-      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery. On Dec 8 Lilly added another early stake, joining Epana's $118M launch for an AI immune model, and works with it through Catalyze360, the same equity-first route that has preceded its larger licences."
+      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery. On Dec 8 Lilly added another early stake, joining Epana's $118M launch for an AI immune model, and works with it through Catalyze360, the same equity-first route that has preceded its larger licences. On Dec 9 it added a cheaper route still: ABL Bio, a biotech Lilly already licenses from, joined TuneLab, giving Lilly's shared models its bispecific and brain-shuttle antibody data in return for access, with no money changing hands."
     },
     {
       "id": "c-passthrough",
@@ -4946,6 +4951,27 @@
       "url": "https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/",
       "source_name": "Unite.AI",
       "note": "a16z participated through its speedrun programme. Builds RL environments from unpublished lab and clinical records for frontier AI labs."
+    },
+    {
+      "id": "p-lilly-ablbio",
+      "date": "2026-12-09",
+      "type": "Partnership",
+      "company": "ABL Bio",
+      "sector": "Protein & antibody design",
+      "round": "Joins Lilly TuneLab: federated access to Lilly antibody developability models",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "No fees disclosed (reported non-exclusive, no upfront or milestones)",
+      "payers": [
+        {
+          "name": "Eli Lilly",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://en.sedaily.com/market/2026/12/09/abl-bio-joins-eli-lillys-ai-platform-tunelab-to-speed-drug",
+      "source_name": "Seoul Economic Daily",
+      "note": "Data-for-access deal: no cash is reported to flow either way. ABL Bio contributes its antibody data to Lilly's shared models and keeps rights to its candidates."
     }
   ]
 }
