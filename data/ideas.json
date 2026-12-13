@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T13:46:00+00:00",
-  "run_label": "Morning brief · Dec 13, 2026",
+  "last_updated": "2026-12-13T21:50:00+00:00",
+  "run_label": "Evening brief · Dec 13, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Retired 'rat-toxpath-benchmark': its only supporting deal, AstraZeneca–Tremont AI (Oct 28), aged out of the window with no follow-on toxicology-pathology AI deal, leaving nine active ideas. No new deals this run, so no other idea changed; the Valkai round-label correction does not affect the safety-signal agent idea's evidence.",
+  "since_last_run": "No changes to the ideas this run: no new qualifying deal landed since the morning brief, so no evidence or why-now text changed, and the nine active ideas stay as they are.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
