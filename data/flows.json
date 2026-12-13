@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T21:55:00+00:00",
+  "last_updated": "2026-12-13T13:46:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -4752,29 +4752,29 @@
       "type": "Venture",
       "company": "Valkai",
       "sector": "Clinical & development AI",
-      "round": "Series C (cumulative total disclosed)",
+      "round": "Latest round (reported as Index-led Series B; a16z describes a Series C it led)",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "More than $250M raised to date",
       "payers": [
         {
-          "name": "Andreessen Horowitz",
+          "name": "Index Ventures",
           "kind": "Venture capital"
         }
       ],
       "participants": [
         {
-          "name": "Sequoia Capital",
+          "name": "Andreessen Horowitz",
           "kind": "Venture capital"
         },
         {
-          "name": "Index Ventures",
+          "name": "Sequoia Capital",
           "kind": "Venture capital"
         }
       ],
       "url": "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html",
       "source_name": "Business Wire",
-      "note": "Release gives only a cumulative total across rounds led by Sequoia, Index and a16z (a16z says it led the Series C), so not counted in totals. Reported $1.5B valuation. AI agents for clinical, regulatory, safety and commercial work; customers include AbbVie."
+      "note": "Release gives only a cumulative total of more than $250M across rounds, so not counted in totals. Follow-up coverage citing TechCrunch calls the latest round an Index-led Series B (size undisclosed); a16z describes it as a Series C it led. Reported $1.5B valuation. AI agents for clinical, regulatory, safety and commercial work; customers include AbbVie."
     },
     {
       "id": "v-tacit-labs",

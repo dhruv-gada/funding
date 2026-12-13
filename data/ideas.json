@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-12T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 12, 2026",
+  "last_updated": "2026-12-13T13:46:00+00:00",
+  "run_label": "Morning brief · Dec 13, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. The one new deal (Resverlogix's $3.3M AI-biomarker study with an unnamed biotech, Dec 10) was checked against the active ideas; it uses private trial samples, so it adds no open dataset or new angle to any of them.",
+  "since_last_run": "Retired 'rat-toxpath-benchmark': its only supporting deal, AstraZeneca–Tremont AI (Oct 28), aged out of the window with no follow-on toxicology-pathology AI deal, leaving nine active ideas. No new deals this run, so no other idea changed; the Valkai round-label correction does not affect the safety-signal agent idea's evidence.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -70,9 +70,9 @@
     },
     {
       "id": "rat-toxpath-benchmark",
-      "status": "Active",
+      "status": "Retired",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-13T13:46:00+00:00",
       "title": "Can AI read preclinical tox slides? An open rat liver and kidney benchmark",
       "kind": "Benchmark",
       "area": "Preclinical safety / digital pathology",
@@ -114,7 +114,8 @@
         "Some pathology input"
       ],
       "who_cares": "AstraZeneca and Tremont AI, CROs that run GLP tox studies, and AI drug developers moving assets into the clinic (Formation Bio, Biossil).",
-      "risks": "Findings were recorded by different pathologists over many years; check label consistency on a sample before trusting the numbers."
+      "risks": "Findings were recorded by different pathologists over many years; check label consistency on a sample before trusting the numbers.",
+      "retired_reason": "Its only supporting deal (AstraZeneca–Tremont AI, Oct 28) aged out of the 45-day window and no preclinical toxicology-pathology AI deal has followed in over five weeks."
     },
     {
       "id": "als-digital-twin-control-arm",
