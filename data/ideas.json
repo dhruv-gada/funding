@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-14T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 14, 2026",
+  "last_updated": "2026-12-14T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 14, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run: no new qualifying deal landed since the evening brief, so no evidence or why-now text changed. Five Oct 29 deals aged out of the news window (including Opentrons' $40M and the Cascade consortium); they stay listed as background evidence on the virtual-cell and self-driving-lab ideas, which remain active on newer deals. The nine active ideas stay as they are.",
+  "since_last_run": "One idea added and one updated. New: a benchmark asking how well cysteine ligandability can be predicted from public chemoproteomics, prompted by Chugai's $20M-upfront, up-to-$1.026B licence of Frontier Medicines' covalent platform on Dec 14, which is a pharma buying proteome-scale reactivity data as much as a model; it pairs with Astellas-Bionsight (Nov 19) and uses CysDB, CovPDB and CovalentInDB. Updated: the virtual-cell scaling test now cites Baiyao Technology's two undisclosed rounds (Dec 14), whose stated goal of zero-shot prediction in unseen cell types is exactly what that benchmark measures. Nothing retired; ten ideas are active.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-12-11T13:50:00+00:00",
+      "updated": "2026-12-14T21:55:00+00:00",
       "title": "Does more perturbation data actually help? A scaling test for virtual-cell models",
       "kind": "Benchmark",
       "area": "Virtual cell / perturbation prediction",
       "difficulty": "Intermediate",
       "question": "As training data grows from thousands to millions of perturbed cells, do perturbation-response models beat a simple mean-shift baseline on genes and cell lines they have not seen, and where does the curve flatten?",
-      "why_now": "Big tech and pharma are paying for perturbation data at scale: Google DeepMind, Isomorphic and Meta put $300M into Biohub's open virtual-cell coalition, GSK, Pfizer and Sanofi joined Parse and Nomic's 100M-cell Cascade dataset, and Flagship rebuilt Etcelera around a 150M-cell model. Several published evaluations have found that simple baselines are hard to beat, so a clean scaling curve on open data would tell everyone whether the money is buying accuracy. Arc's 2026 Virtual Cell Challenge (zero-shot prediction in unseen cell lines) closed on Nov 5 and names winners in mid-to-late November, which gives you fresh methods to compare against. Smaller players are betting on these models too: on Nov 9 DeepLife, whose TwinCell virtual-cell model its partner describes as built on more than 100 million single-cell data points, signed 3billion to pick drug targets with it. The race now includes China: on Nov 16 XtalPi-incubated INFevo raised more than RMB 100M for OCOO, a multi-omics virtual-cell model it validates in its own automated lab, so an open scaling test would also show whether in-house perturbation data beats public atlases. Three days later YuanShi Tech raised a Pre-A of nearly RMB 300M, led by Legend Capital, for virtual-cell models plus an automation platform, the second Chinese round in the space in a week; neither company has published benchmarks, so an open scaling curve is still missing. A third Chinese round followed on Nov 18: IDG Capital led OneX Intelligence's first round of several hundred million yuan; its MAP perturbation model has been published in Nature Machine Intelligence, so it is a ready, citable baseline to include in the comparison. On Dec 1 Google DeepMind released CellGemma, an open Apache 2.0 cell-response model trained on more than 564M single-cell profiles that runs on one workstation GPU; it is a free, strong learned model to put on the scaling curve, and it sharpens the question for the paid startups above, which now have to beat an open model as well as the mean baseline. A fourth Chinese round surfaced on Dec 7: Beijing's GeneSight closed an angel round of more than RMB 100M (Nov 26, Huagai Capital lead) for a model trained on perturbations of patient-derived clinical samples, and claims a 190–240% gain over cell-line data in internal tests; that claim is exactly what a public scaling test across cell-line atlases like Tahoe-100M and Replogle could check. Data production is now being industrialised in China too: on Dec 9 Beijing's Vitaura signed sequencer maker MGI Tech (terms undisclosed) to run a joint single-cell and spatial perturbation-data platform for its virtual-cell models, so whether more in-house perturbation data buys accuracy over open atlases is a question companies are now paying to settle privately.",
+      "why_now": "Big tech and pharma are paying for perturbation data at scale: Google DeepMind, Isomorphic and Meta put $300M into Biohub's open virtual-cell coalition, GSK, Pfizer and Sanofi joined Parse and Nomic's 100M-cell Cascade dataset, and Flagship rebuilt Etcelera around a 150M-cell model. Several published evaluations have found that simple baselines are hard to beat, so a clean scaling curve on open data would tell everyone whether the money is buying accuracy. Arc's 2026 Virtual Cell Challenge (zero-shot prediction in unseen cell lines) closed on Nov 5 and names winners in mid-to-late November, which gives you fresh methods to compare against. Smaller players are betting on these models too: on Nov 9 DeepLife, whose TwinCell virtual-cell model its partner describes as built on more than 100 million single-cell data points, signed 3billion to pick drug targets with it. The race now includes China: on Nov 16 XtalPi-incubated INFevo raised more than RMB 100M for OCOO, a multi-omics virtual-cell model it validates in its own automated lab, so an open scaling test would also show whether in-house perturbation data beats public atlases. Three days later YuanShi Tech raised a Pre-A of nearly RMB 300M, led by Legend Capital, for virtual-cell models plus an automation platform, the second Chinese round in the space in a week; neither company has published benchmarks, so an open scaling curve is still missing. A third Chinese round followed on Nov 18: IDG Capital led OneX Intelligence's first round of several hundred million yuan; its MAP perturbation model has been published in Nature Machine Intelligence, so it is a ready, citable baseline to include in the comparison. On Dec 1 Google DeepMind released CellGemma, an open Apache 2.0 cell-response model trained on more than 564M single-cell profiles that runs on one workstation GPU; it is a free, strong learned model to put on the scaling curve, and it sharpens the question for the paid startups above, which now have to beat an open model as well as the mean baseline. A fourth Chinese round surfaced on Dec 7: Beijing's GeneSight closed an angel round of more than RMB 100M (Nov 26, Huagai Capital lead) for a model trained on perturbations of patient-derived clinical samples, and claims a 190–240% gain over cell-line data in internal tests; that claim is exactly what a public scaling test across cell-line atlases like Tahoe-100M and Replogle could check. Data production is now being industrialised in China too: on Dec 9 Beijing's Vitaura signed sequencer maker MGI Tech (terms undisclosed) to run a joint single-cell and spatial perturbation-data platform for its virtual-cell models, so whether more in-house perturbation data buys accuracy over open atlases is a question companies are now paying to settle privately. On Dec 14 Beijing's Baiyao Technology announced two more rounds of undisclosed size, its fourth closing in six months, for CellOS, a 12B-parameter single-cell model trained on about 390.5M transcriptomes and fed by two proprietary data lines, with a stated goal of zero-shot prediction in cell types it has not seen; that is precisely the claim a held-out-cell-line scaling curve on open atlases would test.",
       "evidence": [
         "2026-10-07-biohub-virtual-biology-1-8b",
         "2026-10-29-parse-nomic-cascade",
@@ -26,7 +26,8 @@
         "2026-11-18-onex-intelligence-first-round",
         "2026-12-01-deepmind-cellgemma",
         "2026-11-26-genesight-angel",
-        "2026-12-09-vitaura-mgi"
+        "2026-12-09-vitaura-mgi",
+        "2026-12-14-baiyao-two-rounds"
       ],
       "datasets": [
         {
@@ -574,6 +575,63 @@
       ],
       "who_cares": "Development-agent and model-evaluation companies such as Valkai, Noah AI and Tacit Labs, pharma safety and regulatory teams weighing whether to buy them, and regulators deciding how much agent-assisted surveillance to trust.",
       "risks": "Leakage is the main trap: LLMs may already know of label changes from their training data, so test on signals listed after the model's cutoff or mask drug names. FDA listings are not confirmed risks, so treat them as a noisy label and report results per action type (label change versus still under review)."
+    },
+    {
+      "id": "covalent-ligandability-prediction",
+      "status": "New",
+      "first_seen": "2026-12-14T21:55:00+00:00",
+      "updated": "2026-12-14T21:55:00+00:00",
+      "title": "Can a model predict which cysteines a covalent drug can actually reach, from public chemoproteomics alone?",
+      "kind": "Benchmark",
+      "area": "Covalent chemistry / ligandability prediction",
+      "difficulty": "Intermediate",
+      "question": "Given a protein's sequence and structure, how well can a model rank its cysteines by whether a covalent fragment engages them in cells, and does structure add anything over sequence and local environment once proteins in the test set are held out entirely?",
+      "why_now": "Pharma is paying serious money for proteome-scale maps of reactive pockets rather than for design models alone. On Dec 14 Chugai licensed covalent oncology small molecules from Frontier Medicines for $20M upfront and up to $1.026B with milestones, a platform built on about seven years of chemoproteomic screening that the company has described as roughly 300M compound-protein interactions; Frontier had already licensed to AbbVie and sold FMC-220's ex-China rights to LG Chem. Bionsight's Astellas deal (Nov 19) pairs AI design with proteome-wide chemoproteomics on the same logic. The private datasets are what is being bought, so the open question is how much of that ranking is reachable from public data: CysDB collects nine published human cysteine chemoproteomics studies, and CovPDB and CovalentInDB give the structural and inhibitor side, but no public leakage-controlled benchmark says how well ligandability can be predicted from them.",
+      "evidence": [
+        "2026-12-14-chugai-frontier-medicines",
+        "2026-11-19-astellas-bionsight"
+      ],
+      "datasets": [
+        {
+          "name": "CysDB",
+          "url": "https://backuslab.shinyapps.io/cysdb",
+          "what": "Curated human cysteine chemoproteomics from nine high-coverage studies: 62,888 cysteines on 11,621 proteins, of which 9,246 on 4,404 proteins are annotated ligandable and 489 hyperreactive, with druggability, disease and structural annotations",
+          "access": "Open (no licence stated on the resource page; query results export as CSV, and the underlying supplementary tables come with the Cell Chemical Biology paper)",
+          "size": "62,888 cysteines"
+        },
+        {
+          "name": "CovPDB",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8728183",
+          "what": "Curated covalent protein-ligand complexes: 2,294 complexes from 2,261 PDB structures, 733 target proteins, 1,501 ligands, 93 warheads and 21 covalent mechanisms, downloadable as SDF, FASTA and PDB files",
+          "access": "Open (paper CC BY 4.0; the database is described as freely accessible and downloadable, with no separate data licence stated)",
+          "size": "2,294 complexes"
+        },
+        {
+          "name": "CovalentInDB 2.0",
+          "url": "http://cadd.zju.edu.cn/cidb/",
+          "what": "Covalent inhibitor database: 8,303 inhibitors against 368 targets, 3,445 cocrystal structures and 111 warhead types, with download functions on the compound pages",
+          "access": "Open (described as freely accessible; no licence stated)",
+          "size": "8,303 inhibitors"
+        }
+      ],
+      "approach": [
+        "Export CysDB's cysteine table and split it by protein, not by residue, so no protein appears in both train and test; keep the ligandable and non-ligandable labels as published and record which study each came from.",
+        "Build two baselines: amino-acid composition in a short sequence window around the cysteine, and a protein-language-model embedding of that window with a logistic head.",
+        "Add structural features from AlphaFold or PDB models (relative solvent accessibility, pocket detection, pKa estimate, local flexibility) and test whether they beat the sequence-only arm on the held-out proteins.",
+        "Check the obvious confounder: whether the model is really predicting abundance and detectability rather than reactivity, by scoring against the per-study detection counts CysDB carries.",
+        "Validate on an independent axis by asking whether predicted-ligandable cysteines are enriched among the covalent binding sites in CovPDB and CovalentInDB."
+      ],
+      "first_milestone": "Two weeks: a protein-level split of the CysDB cysteines with the sequence-window baseline scored on held-out proteins, and the abundance confounder quantified.",
+      "compute": "One mid-range GPU for the language-model embeddings; the tabular work runs on a laptop.",
+      "skills": [
+        "Python",
+        "scikit-learn / PyTorch",
+        "Protein language models",
+        "Proteomics basics",
+        "Structural bioinformatics"
+      ],
+      "who_cares": "Frontier Medicines and its licensees (Chugai, AbbVie, LG Chem), Bionsight and Astellas, and anyone deciding whether to buy proprietary chemoproteomic screening or predict from public data. A weak public ceiling is itself the argument for the private datasets.",
+      "risks": "The labels come from different screens with different probes and depths, so ligandability is partly an artifact of which study saw a cysteine at all; if the abundance check explains most of the signal, the honest result is a negative one, and it is still worth publishing."
     }
   ]
 }

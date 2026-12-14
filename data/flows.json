@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T13:55:00+00:00",
+  "last_updated": "2026-12-14T21:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -519,9 +519,14 @@
           "label": "An unnamed biotech pays to mine Resverlogix's Phase 3 samples with AI, for rights to train on the data",
           "amount": "$3.3M",
           "deal": "p-unnamed-resverlogix"
+        },
+        {
+          "label": "Chugai licenses Frontier Medicines' covalent oncology leads",
+          "amount": "$20M upfront · up to $1.026B",
+          "deal": "p-chugai-frontier"
         }
       ],
-      "insight": "In October, money moved past molecule design toward delivery, lab robots (Warp, Multiply Labs, Opentrons) and manufacturing, and now trial design, recruitment and clinical assets. Microsoft and Oracle are entering at the trial stage, and Formation Bio's $600M fund brings endowment and hospital money in to buy drugs that are already in the clinic. argenx's Nov 9 deal shows the exit route: a pharma partner that has seen the design-and-make loop work pays mostly in cash to own it. The loop now reaches the cells the drugs are tested on: Mitsui Chemicals' Nov 10 stake puts a materials supplier inside iORGANBIO's automated cell factory. On Nov 12 digital twins reached a mid-size obesity developer, Structure Therapeutics, through Unlearn. Europe's early-stage funds are joining at the trial stage too: Orakl's $34M (Nov 12) pays to predict cancer-trial outcomes from patient tumour organoids before pharma commits to a Phase 2. On Nov 12 the money reached patient selection itself: Prolong is paying ChronicleBio to pick which ME/CFS patients get an existing drug in a Phase 2a. The model is now being copied in China: CataX AI's Nov 16 seed funds a lean team that licenses early assets and runs them through the clinic with AI agents. Leash (Nov 24) adds a twist: the lab's output is sold to AI agent builders as training data, not to pharma as drug candidates. BostonGene's $90M (Dec 2) is the largest step yet at the trial-design end: investors are paying for software that simulates how patients' tumours and immune systems respond, to decide who enters a Phase Ib and on which combination. On Dec 3 the same idea reached a small biotech as an agent service: HiFiBiO is letting Noah AI's agents choose indications and draft Phase 1/2 designs for two programs. On Dec 9 software growth funds followed the money all the way to the paperwork: Sequoia, Index and a16z have put more than $250M into Valkai, whose agents draft regulatory dossiers, run safety monitoring and help design trials for AbbVie and other drugmakers. A day later, on Dec 10, Sequoia and a16z put $48M into Tacit Labs, which hardens general frontier models for discovery and development tasks: the same funds are now backing agents at both ends of the pipeline. On Dec 10 the trade ran the other way: an unnamed biotech is paying $3.3M to analyse Resverlogix's banked Phase 3 samples with proteomics and AI, taking the right to train its models on that trial data as part of the price."
+      "insight": "In October, money moved past molecule design toward delivery, lab robots (Warp, Multiply Labs, Opentrons) and manufacturing, and now trial design, recruitment and clinical assets. Microsoft and Oracle are entering at the trial stage, and Formation Bio's $600M fund brings endowment and hospital money in to buy drugs that are already in the clinic. argenx's Nov 9 deal shows the exit route: a pharma partner that has seen the design-and-make loop work pays mostly in cash to own it. The loop now reaches the cells the drugs are tested on: Mitsui Chemicals' Nov 10 stake puts a materials supplier inside iORGANBIO's automated cell factory. On Nov 12 digital twins reached a mid-size obesity developer, Structure Therapeutics, through Unlearn. Europe's early-stage funds are joining at the trial stage too: Orakl's $34M (Nov 12) pays to predict cancer-trial outcomes from patient tumour organoids before pharma commits to a Phase 2. On Nov 12 the money reached patient selection itself: Prolong is paying ChronicleBio to pick which ME/CFS patients get an existing drug in a Phase 2a. The model is now being copied in China: CataX AI's Nov 16 seed funds a lean team that licenses early assets and runs them through the clinic with AI agents. Leash (Nov 24) adds a twist: the lab's output is sold to AI agent builders as training data, not to pharma as drug candidates. BostonGene's $90M (Dec 2) is the largest step yet at the trial-design end: investors are paying for software that simulates how patients' tumours and immune systems respond, to decide who enters a Phase Ib and on which combination. On Dec 3 the same idea reached a small biotech as an agent service: HiFiBiO is letting Noah AI's agents choose indications and draft Phase 1/2 designs for two programs. On Dec 9 software growth funds followed the money all the way to the paperwork: Sequoia, Index and a16z have put more than $250M into Valkai, whose agents draft regulatory dossiers, run safety monitoring and help design trials for AbbVie and other drugmakers. A day later, on Dec 10, Sequoia and a16z put $48M into Tacit Labs, which hardens general frontier models for discovery and development tasks: the same funds are now backing agents at both ends of the pipeline. On Dec 10 the trade ran the other way: an unnamed biotech is paying $3.3M to analyse Resverlogix's banked Phase 3 samples with proteomics and AI, taking the right to train its models on that trial data as part of the price. The newest step runs the other way round from a pure model licence: Chugai is paying for lead compounds that Frontier's chemoproteomics-plus-AI platform finds (Dec 14, $20M upfront against up to $1.026B), then doing the optimisation and development itself, so the AI company is paid for discovery output rather than for software access."
     }
   ],
   "deals": [
@@ -4998,6 +5003,69 @@
       "url": "https://www.resverlogix.com/investors/news?article=746",
       "source_name": "Resverlogix",
       "note": "The partner pays for the work rather than a licence fee; it receives a licence to use BETonMACE data to train its AI models, and a licence to the biomarker technology if no new pivotal apabetalone study is dosed within three years."
+    },
+    {
+      "id": "p-chugai-frontier",
+      "date": "2026-12-14",
+      "type": "Partnership",
+      "company": "Frontier Medicines",
+      "sector": "Small molecule & peptide design",
+      "round": "Exclusive multi-target licence, covalent oncology small molecules",
+      "cash_usd": 20000000,
+      "headline_usd": 1026000000,
+      "amount_label": "$20M upfront · up to $1.026B including milestones · royalties",
+      "payers": [
+        {
+          "name": "Chugai Pharmaceutical",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-14-chugai-and-frontier-medicines-enter-into-a-license-agreement-for-covalent-drug-discovery-in-oncology",
+      "source_name": "Business Wire",
+      "note": "Chugai also bears R&D costs from lead optimisation onward; targets undisclosed. Frontier's third pharma licensee after AbbVie and LG Chem."
+    },
+    {
+      "id": "v-baiyao",
+      "date": "2026-12-14",
+      "type": "Venture",
+      "company": "Baiyao Technology",
+      "sector": "Foundation models & platforms",
+      "round": "Two consecutive rounds (names not given)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Lead not named",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Huakong Fund",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Kangjun Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Zero One Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Kaitai Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Qiji Investment",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://news.qq.com/rain/a/20261214A09SUZ00",
+      "source_name": "Tencent News",
+      "note": "Amounts undisclosed, so not counted in totals. Fourth closing in six months; state-owned Guoxin Venture led its June Series A."
     }
   ]
 }
