@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13T21:50:00+00:00",
-  "run_label": "Evening brief · Dec 13, 2026",
+  "last_updated": "2026-12-14T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 14, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run: no new qualifying deal landed since the morning brief, so no evidence or why-now text changed, and the nine active ideas stay as they are.",
+  "since_last_run": "No changes to the ideas this run: no new qualifying deal landed since the evening brief, so no evidence or why-now text changed. Five Oct 29 deals aged out of the news window (including Opentrons' $40M and the Cascade consortium); they stay listed as background evidence on the virtual-cell and self-driving-lab ideas, which remain active on newer deals. The nine active ideas stay as they are.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
