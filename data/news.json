@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-14T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 14, 2026",
+  "last_updated": "2026-12-15T14:05:00+00:00",
+  "run_label": "Morning brief · Dec 15, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Chugai pays $20M upfront in a deal worth up to $1.026B for Frontier Medicines' AI-guided covalent cancer drugs, and Beijing's Baiyao closes two more virtual-cell rounds, adding a pharma licence and a Chinese model bet to a week already full of both",
-    "summary": "Two qualifying deals landed on Dec 14: Chugai's oncology licence with Frontier Medicines ($20M upfront, up to $1.026B with milestones, about 2% upfront) and two undisclosed rounds for Baiyao Technology's virtual-cell models. Closed bio×AI venture in the past 7 days holds at about $192M (Epana $118M, Tacit Labs $48M, Gamow $13.5M, Delightful $12.5M), and disclosed closed venture in the 45-day window stays about $5.52B, roughly 90% of it Isomorphic's $5B Series C.",
+    "headline": "A quiet Monday for bio x AI dealmaking: no new funding, licensing or M&A since Sunday evening, and the notable item of the past few days is Alphabet's free-but-non-commercial AlphaFold Kinome, which claims the cell-signalling layer between structure and cell response",
+    "summary": "No qualifying deal has been announced since Chugai's Frontier Medicines licence and Baiyao Technology's two rounds on Dec 14. Backfilled this run: Google DeepMind and EMBL-EBI released AlphaFold Kinome on Dec 10, more than 154.6 million kinase-substrate predictions in the AlphaFold Database under a non-commercial licence and with the weights withheld. Closed bio x AI venture in the past 7 days holds at about $192M (Epana $118M, Tacit Labs $48M, Gamow $13.5M, Delightful AI $12.5M), and disclosed closed venture in the 45-day window holds at about $5.52B, roughly 90% of it Isomorphic's $5B Series C.",
     "themes": [
       {
         "title": "AI labs move from vendor to drug owner, and design platforms find new kinds of buyers",
@@ -63,9 +63,10 @@
       {
         "player": "Alphabet / Isomorphic Labs (and Meta)",
         "kind": "Big tech",
-        "direction": "Converting the AlphaFold lead into $5B of fresh capital and a fourth big-pharma partner, while giving away an open virtual-cell model",
-        "detail": "Isomorphic closed a $5B Series C on Nov 17 (Greenoaks and Sequoia co-led; Alphabet kept investing), six months after $2.1B, with the money earmarked for its IsoDDE engine, biologics, partner research and its own clinical development. It also has a data-access roadmap with Abu Dhabi's health department, and with Google DeepMind and Meta put $300M into Biohub's $1.8B open cell-data coalition, reportedly with a one-year head start on the data. On Nov 19 Merck signed it for one oncology small-molecule target using Merck's proprietary data, with an upfront, milestones and royalties (amounts undisclosed) and an option for Isomorphic to co-fund development for higher royalties, its first new partner since the raise. On Dec 1 Google DeepMind released CellGemma, an open-weights (Apache 2.0) model that predicts how cells respond to gene knockouts and drugs, so Alphabet now funds the data coalition, sells drug design through Isomorphic and gives away the cell-response layer.",
+        "direction": "Converting the AlphaFold lead into $5B of fresh capital and a fourth big-pharma partner, while giving away the cell layer free and the signalling layer on non-commercial terms",
+        "detail": "Isomorphic closed a $5B Series C on Nov 17 (Greenoaks and Sequoia co-led; Alphabet kept investing), six months after $2.1B, with the money earmarked for its IsoDDE engine, biologics, partner research and its own clinical development. It also has a data-access roadmap with Abu Dhabi's health department, and with Google DeepMind and Meta put $300M into Biohub's $1.8B open cell-data coalition, reportedly with a one-year head start on the data. On Nov 19 Merck signed it for one oncology small-molecule target using Merck's proprietary data, with an upfront, milestones and royalties (amounts undisclosed) and an option for Isomorphic to co-fund development for higher royalties, its first new partner since the raise. On Dec 1 Google DeepMind released CellGemma, an open-weights (Apache 2.0) model that predicts how cells respond to gene knockouts and drugs, so Alphabet now funds the data coalition, sells drug design through Isomorphic and gives away the cell-response layer. On Dec 10 it went a layer deeper with AlphaFold Kinome, built with EMBL-EBI and the Francis Crick Institute: more than 154.6 million predictions of which kinase modifies which protein site, free to academics but licensed for non-commercial use only, with the weights held back until the peer-reviewed paper. Read together with CellGemma's Apache 2.0 release nine days earlier, Alphabet is giving the open layer away where it builds goodwill and fencing it where it bears directly on drug targets.",
         "evidence": [
+          "2026-12-10-deepmind-alphafold-kinome",
           "2026-12-01-deepmind-cellgemma",
           "2026-11-19-merck-isomorphic",
           "2026-10-08-isomorphic-series-c-talks"
@@ -304,10 +305,11 @@
         "call": "At least one more pharma-funded or big tech-funded biological data consortium of 10M+ cells (or a comparable perturbation atlas) is announced",
         "timeframe": "Next 3 months",
         "confidence": "Medium",
-        "based_on": "Biohub's $1.8B open coalition (Oct 7) and the Cascade consortium with GSK, Pfizer and Sanofi (Oct 29) landing three weeks apart (both now outside the 45-day window, but still the base rate); adjacent: Potential Sciences' seed for physics-simulated chemistry data (Nov 5); adjacent: INFevo's Pre-A (Nov 16) funds a company-owned automated perturbation lab, not a consortium, so it does not count; adjacent: OneX Intelligence's IDG-led first round (Nov 18) funds one company's wet lab, not a consortium, so it does not count; adjacent: Google DeepMind's open CellGemma model (Dec 1) is trained on existing public cell data, a model release rather than a new consortium, so it does not count; adjacent: GeneSight's angel round (Nov 26) funds one company's hospital joint labs for patient-sample perturbation data, not a consortium, so it does not count; adjacent: Vitaura–MGI Tech (Dec 9) is a two-party data-production partnership between a startup and an instrument maker with no stated cell count and no pharma or big-tech funder, so it does not count"
+        "based_on": "Biohub's $1.8B open coalition (Oct 7) and the Cascade consortium with GSK, Pfizer and Sanofi (Oct 29) landing three weeks apart (both now outside the 45-day window, but still the base rate); adjacent: Potential Sciences' seed for physics-simulated chemistry data (Nov 5); adjacent: INFevo's Pre-A (Nov 16) funds a company-owned automated perturbation lab, not a consortium, so it does not count; adjacent: OneX Intelligence's IDG-led first round (Nov 18) funds one company's wet lab, not a consortium, so it does not count; adjacent: Google DeepMind's open CellGemma model (Dec 1) is trained on existing public cell data, a model release rather than a new consortium, so it does not count; adjacent: GeneSight's angel round (Nov 26) funds one company's hospital joint labs for patient-sample perturbation data, not a consortium, so it does not count; adjacent: Vitaura–MGI Tech (Dec 9) is a two-party data-production partnership between a startup and an instrument maker with no stated cell count and no pharma or big-tech funder, so it does not count; adjacent: Alphabet's AlphaFold Kinome release (Dec 10) adds more than 154.6 million predicted kinase-substrate links to the AlphaFold Database, but it is model output rather than new measured biology and no consortium or funder is attached, so it does not count"
       }
     ],
     "watchlist": [
+      "AlphaFold Kinome (Dec 10): whether DeepMind publishes the peer-reviewed paper and, with it, the weights and code it says will follow; whether the predictions are tested against wet-lab phosphoproteomics rather than other computational scores; whether coverage extends from serine and threonine to tyrosine kinases, where most approved kinase drugs act; and whether the non-commercial licence pushes any drug developer into a paid arrangement with Alphabet or Isomorphic",
       "Monday's two deals: whether Chugai or Frontier name the first targets or a development candidate from the covalent oncology licence, whether Frontier raises again or adds a fourth pharma licensee, and whether Roche or other Japanese drugmakers sign comparable covalent-AI deals; and for Baiyao Technology, a disclosed round size, a first pharma customer and any public benchmark of CellOS against open models such as CellGemma or a mean-shift baseline",
       "Antibody AI after five pharma deals in ten days: whether Lundbeck credits a first optimized lead to Converge Bio, whether ABL Bio credits a TuneLab-screened antibody to its pipeline or more Asian biotechs join TuneLab (reported at over 125 participants), whether Lilly ever charges for TuneLab or takes options on what partners find, and for Delightful AI (Dec 11, $12.5M seed) its first benchmarks and any named frontier-lab customer or pharma data partner",
       "New small bets from Dec 9: whether Gamow Labs names a hospital or diagnostic-lab partner, publishes an accuracy comparison for its genome-interpretation agent or reports first hits from its drug-repurposing RNA screen; and whether Vitaura and MGI Tech disclose the size of their first perturbation dataset, release any of it openly, name a pharma or cell-therapy customer, or whether Vitaura prices a round",
@@ -329,7 +331,7 @@
       "Open-model platforms: whether Boltz turns its $110M into a named pharma deal larger than a software licence or the first custom model on partner data, whether other open-model groups raise on its terms, whether Tesorai signs a named pharma customer, and what Novo Nordisk–nference's venture framework produces first; plus the merged Valo's MTAI-1025 Phase 1 and whether it raises fresh capital",
       "Lab automation money from the Gulf: whether MegaRobo's Hong Kong IPO moves after its Oman-led round of nearly $200M, whether Oman or other Gulf funds pair it with a local lab build-out, and whether US automation players (Opentrons, Multiply Labs, Automata) answer with raises of their own"
     ],
-    "since_last_run": "Two new deals since the Dec 14 morning brief, both dated Dec 14. Chugai licensed covalent oncology small molecules from Frontier Medicines' CovalentAI platform for $20M upfront and up to $1.026B including milestones, plus royalties, with Chugai carrying R&D from lead optimisation on; and Beijing's Baiyao Technology announced two more rounds of undisclosed size (its fourth closing in six months) for the CellOS virtual-cell model, backed by Huakong Fund, Kangjun Capital, Zero One Capital, Kaitai Capital and Qiji Investment. Movers: Chugai is added to the big and mid-size pharma entry, Baiyao to the Chinese venture firms entry. The call that pharma-AI licence upfronts stay below about 5% of headline value gains another fitting deal at roughly 2%, but remains an open ongoing call; nothing else resolved. Totals are unchanged, at about $192M of closed venture in 7 days and about $5.52B in 45 days, since neither new deal adds disclosed venture dollars. No item aged out of the window today. Screened out: Neion Bio's $25M (therapeutic proteins from engineered chickens, no AI core), Niroda's $195M and Priothera's $90M (no AI angle), Current Health's $17M (remote patient monitoring), and older items that resurfaced in search (Polyphron's $20M seed from September, Perceptic and Inherent from June, Breakout Ventures' fund from March)."
+    "since_last_run": "Quiet run. No new funding, licensing, M&A or IPO at the AI-biology intersection has been announced since the Dec 14 evening brief; the Chugai-Frontier Medicines licence and Baiyao Technology's two rounds remain the newest deals on the board. One item was backfilled after being missed in earlier runs: Google DeepMind and EMBL-EBI's AlphaFold Kinome release on Dec 10, more than 154.6 million kinase-substrate predictions across six species, free for academic use under non-commercial terms with the weights withheld until the final paper. It is recorded as a Launch, so it adds no dollars; the Alphabet and Isomorphic mover entry and the data-consortium prediction were updated around it. Totals are unchanged: about $192M of closed venture in the trailing 7 days and about $5.52B disclosed in the 45-day window. No item aged out of the 45-day window today. Screened out: REMATIQ's $23M Series A (Dec 10) for regulatory and quality compliance software, which is life-sciences enterprise software rather than AI applied to biology; Anthropic's reported talks to buy Decart for about $6B, which is world models and video, not bio; Sobi-Ribo, Kiniksa-AC Immune and BMS-Halia, all sizeable but with no AI angle; and the Takeda-Iambic $1.7B collaboration and Chai's $400M Series C, which resurfaced in search but date from February and July."
   },
   "items": [
     {
@@ -3296,6 +3298,41 @@
       "url": "https://www.globenewswire.com/news-release/2026/11/02/3393092/0/en/theriva-biologics-announces-sale-of-syn-004-ribaxamase-and-related-antibiotic-degrading-enzyme-portfolio-to-biossil-labs-inc.html",
       "source_name": "GlobeNewswire (Theriva release)",
       "first_seen": "2026-11-04T21:49:34+00:00"
+    },
+    {
+      "id": "2026-12-10-deepmind-alphafold-kinome",
+      "date": "2026-12-10",
+      "type": "Launch",
+      "status": "Announced",
+      "company": "Google DeepMind",
+      "counterparty": "EMBL-EBI",
+      "amount_usd": null,
+      "amount_label": null,
+      "round": "Model and database release (AlphaFold Kinome)",
+      "valuation_label": null,
+      "investors": [],
+      "area": "Cell signalling / kinase-substrate prediction",
+      "summary": "Google DeepMind and EMBL-EBI released AlphaFold Kinome, a model built on AlphaFold 3 that predicts which kinase switches a given protein site on or off, and put more than 154.6 million serine and threonine predictions across six species into the AlphaFold Database. The preprint reports that the true kinase sits a median of 12th in its ranked list on held-out human sites, against 33rd for peptide-matrix scoring; the weights and code are not out, and the data carries a non-commercial licence.",
+      "why_invested": "Not a deal. Likely: having given away structure prediction and, on Dec 1, open-weights cell-response prediction, Alphabet is claiming the signalling layer between them, while the non-commercial terms and withheld weights keep the commercial version inside Isomorphic Labs and its pharma partners.",
+      "whats_next": "The weights and code are promised with the final peer-reviewed paper, so watch for that and for independent tests against wet-lab phosphoproteomics rather than other computational baselines. Also watch whether the restriction to serine and threonine sites is lifted to tyrosine kinases, which is where most kinase drugs act, and whether any drug developer negotiates commercial access.",
+      "why_it_matters": "Alphabet now covers structure, signalling and cell response in free academic releases, but this one ships under non-commercial terms with no weights, so the free-standard strategy that CellGemma embodied is being drawn tighter where the data touches drug targets.",
+      "links": [
+        {
+          "title": "Google DeepMind: AlphaFold Kinome release post",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "title": "Tech Times: prediction counts, benchmark ranks and the withheld weights",
+          "url": "https://www.techtimes.com/articles/332490/20261211/alphafold-kinome-debuts-median-kinase-shortlist-falls-33-12-weights-unreleased.htm"
+        },
+        {
+          "title": "Nowosci.ai: DeepMind and EMBL-EBI release the kinase predictions",
+          "url": "https://nowosci.ai/en/article/deepmind-embl-ebi-release-alphafold-kinome-predictions"
+        }
+      ],
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source_name": "Google DeepMind",
+      "first_seen": "2026-12-15T14:05:00+00:00"
     }
   ]
 }
