@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T22:29:52.551981+00:00",
+  "last_updated": "2026-12-15T03:04:23.966011+00:00",
   "count": 20,
   "items": [
     {
@@ -56,23 +56,6 @@
       ]
     },
     {
-      "id": "909a75514e",
-      "title": "20 Paid Fellowships for Your Mid-Career Sabbatical",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/paid-fellowships-mid-career-sabbatical/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 2,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
-      ]
-    },
-    {
       "id": "884cab15a2",
       "title": "PhD & Postdoc Transition",
       "source": "HHMI",
@@ -104,6 +87,23 @@
         "HHMI",
         "Biomedical",
         "Life Sciences"
+      ]
+    },
+    {
+      "id": "47ad953502",
+      "title": "32 Summer Fellowships in Europe for U.S. Citizens",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/fellowships/32-summer-fellowships-in-europe-for-u-s-citizens/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
       ]
     },
     {
