@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15T14:05:00+00:00",
-  "run_label": "Morning brief · Dec 15, 2026",
+  "last_updated": "2026-12-15T22:05:00+00:00",
+  "run_label": "Evening brief · Dec 15, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No new ideas this run; dealmaking was quiet. Updated: the virtual-cell scaling test now also cites Google DeepMind and EMBL-EBI's AlphaFold Kinome release (Dec 10), which adds more than 154.6 million predicted kinase-substrate links under the virtual-cell banner while withholding the weights and benchmarking mainly against other computational scores, which is the gap that benchmark exists to close. The three datasets on that idea (Tahoe-100M, Replogle 2022 via pertpy, Arc Virtual Cell Atlas) were re-checked and are unchanged. Nothing retired; ten ideas stay active.",
+  "since_last_run": "One new idea: a scaffold-split benchmark asking whether human-cell assay readouts or rat in-vivo data better predict FDA's DILIrank liver-injury classes, and whether either beats chemistry alone. It comes out of the DeepCyte–Xellar collaboration signed on Dec 15, which sells single-cell metabolomic toxicity models run on organ-on-chip tissue with no terms disclosed, and Xellar's strategic round on Nov 18. Its three datasets (DILIrank 2.0, Tox21 assay data at NCATS, Open TG-GATEs) were each opened and checked this run. Updated: the safety-signal agent benchmark now also cites Harbor's $3.4M seed (Dec 14), which funds agents doing source-data verification inside live trials, pushing agent output toward filings ahead of any public measurement of its recall. Nothing retired this run; eleven ideas active.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -465,7 +465,7 @@
     },
     {
       "id": "genetic-support-target-score",
-      "status": "New",
+      "status": "Active",
       "first_seen": "2026-11-20T14:05:00+00:00",
       "updated": "2026-12-02T21:57:00+00:00",
       "title": "Rebuild a genetic-support score for drug targets from open data and test whether it still predicts clinical progress",
@@ -515,20 +515,21 @@
     },
     {
       "id": "safety-signal-agent-test",
-      "status": "New",
+      "status": "Active",
       "first_seen": "2026-12-09T21:55:00+00:00",
-      "updated": "2026-12-11T22:05:00+00:00",
+      "updated": "2026-12-15T22:05:00+00:00",
       "title": "Would an AI agent have caught it? Testing safety-signal detection against FDA's own quarterly signal lists",
       "kind": "Benchmark",
       "area": "Pharmacovigilance / development AI",
       "difficulty": "Intermediate",
       "question": "Given only adverse-event reports available before a given quarter, can an LLM agent (or a classic disproportionality method it is allowed to call) flag the drug–event pairs that FDA later posted as potential serious-risk signals, and how many false alarms does it raise along the way?",
-      "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked. On Dec 10 Sequoia and a16z added a $48M Series A for Tacit Labs, whose whole business is finding where general frontier models fail at drug-development steps, which makes open, leakage-controlled tests like this one more valuable, not less. On Dec 11 Delightful AI raised a $12.5M seed (Nava Ventures lead) to sell graded training environments built from failed drug programs and clinical records to frontier labs, with no benchmarks published yet; an open, time-split test like this one is the public yardstick such private environments lack.",
+      "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked. On Dec 10 Sequoia and a16z added a $48M Series A for Tacit Labs, whose whole business is finding where general frontier models fail at drug-development steps, which makes open, leakage-controlled tests like this one more valuable, not less. On Dec 11 Delightful AI raised a $12.5M seed (Nava Ventures lead) to sell graded training environments built from failed drug programs and clinical records to frontier labs, with no benchmarks published yet; an open, time-split test like this one is the public yardstick such private environments lack. The service layer is now funded too: Harbor's $3.4M seed on Dec 14 (Core VC lead, with Commit Capital and Y Combinator) pays for agents that read trial source documents and verify captured data across six studies, so agent-generated safety and monitoring output is heading for filings whether or not anyone has measured its recall against a known answer key.",
       "evidence": [
         "2026-12-11-delightful-ai-seed",
         "2026-12-09-valkai-series-c",
         "2026-12-10-tacit-labs-series-a",
-        "2026-12-03-noah-ai-hifibio"
+        "2026-12-03-noah-ai-hifibio",
+        "2026-12-14-harbor-seed"
       ],
       "datasets": [
         {
@@ -633,6 +634,62 @@
       ],
       "who_cares": "Frontier Medicines and its licensees (Chugai, AbbVie, LG Chem), Bionsight and Astellas, and anyone deciding whether to buy proprietary chemoproteomic screening or predict from public data. A weak public ceiling is itself the argument for the private datasets.",
       "risks": "The labels come from different screens with different probes and depths, so ligandability is partly an artifact of which study saw a cysteine at all; if the abundance check explains most of the signal, the honest result is a negative one, and it is still worth publishing."
+    },
+    {
+      "id": "human-readout-vs-animal-dili",
+      "status": "New",
+      "first_seen": "2026-12-15T22:05:00+00:00",
+      "updated": "2026-12-15T22:05:00+00:00",
+      "title": "Human-cell readouts versus rat studies: which predicts the liver-injury label better, held out by scaffold?",
+      "kind": "Benchmark",
+      "area": "Preclinical safety / human-relevant toxicology",
+      "difficulty": "Intermediate",
+      "question": "For drugs FDA has ranked by liver-injury concern, how much of that ranking can be recovered from human-cell assay panels versus rat in-vivo findings and plain chemistry, and does either source add anything once chemically similar drugs are kept out of the training set?",
+      "why_now": "Investors and companies are betting that a human-tissue readout beats the animal study, but nobody has priced how much it actually adds. On Dec 15 DeepCyte, whose machine learning reads single-cell metabolomics to name a toxicity mechanism, tied up with Xellar Biosystems, whose organ-on-chip and organoid models are scored by AI image analytics, to sell human-relevant toxicity assessment together; no terms were disclosed. Xellar had taken a strategic round of tens of millions of yuan on Nov 18. Both pitch into the same regulatory opening for new approach methodologies. The honest baseline question — how far a cheap human-cell panel gets you against decades of rat data on the same compounds — is answerable today from open data, and it is the number any buyer of these platforms should want before signing.",
+      "evidence": [
+        "2026-12-15-deepcyte-xellar",
+        "2026-11-18-xellar-strategic-round"
+      ],
+      "datasets": [
+        {
+          "name": "DILIrank 2.0 (FDA Liver Toxicity Knowledge Base)",
+          "url": "https://www.fda.gov/science-research/Liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-dataset",
+          "what": "FDA's reference list of drugs ranked for human drug-induced liver injury risk, built from hepatotoxicity text in approved labelling plus literature causality: 1,336 drugs in version 2.0, split into most-concern (217), less-concern (351), no-concern (414) and ambiguous (354)",
+          "access": "Open (US government page; no licence stated, and FDA asks downloaders to email its NCTR bioinformatics support)",
+          "size": "1,336 drugs"
+        },
+        {
+          "name": "Tox21 assay data (NCATS open data)",
+          "url": "https://opendata.ncats.nih.gov/public/tox21/assay/data",
+          "what": "Per-assay, per-plate quantitative high-throughput screening results for the Tox21 10K library across dozens of human-cell assays — nuclear receptors (AR, ER, PPAR, PXR, CAR and others), stress and signalling reporters (p53, ARE, HSE, NFκB), cytochrome P450s, hERG, and viability and mitochondrial-toxicity readouts — distributed as about 130 ZIP archives with a library info file",
+          "access": "Open (no licence stated on the directory page)",
+          "size": "~130 archives; one combined all.zip"
+        },
+        {
+          "name": "Open TG-GATEs",
+          "url": "https://dbarchive.biosciencedbc.jp/en/open-tggates/desc.html",
+          "what": "Toxicogenomics database for 170 compounds: Affymetrix microarray expression from rat liver and kidney and from rat and human primary hepatocytes, as CEL files linked to phenotype data including recorded pathological findings, searchable by compound or finding",
+          "access": "Open (CC BY-SA)",
+          "size": "170 compounds across in-vivo and in-vitro arms"
+        }
+      ],
+      "approach": [
+        "Join the three sources on compound identity (InChIKey where possible, names as a fallback) and report honestly how many drugs survive the join — the overlap, not the model, decides what this study can say.",
+        "Build three feature sets for the same drugs: human-cell assay activity from Tox21, rat liver findings and expression from Open TG-GATEs, and a chemistry-only baseline (fingerprints plus simple physicochemical properties).",
+        "Split by Bemis–Murcko scaffold so that chemically similar drugs never straddle train and test, then fit the same simple classifier (regularised logistic regression or gradient boosting) on each feature set and on their combinations, predicting most-concern versus no-concern.",
+        "Report AUROC and precision at a fixed alert rate per feature set, with confidence intervals from repeated scaffold splits, and check whether human-cell or rat features add anything over chemistry alone.",
+        "Read the disagreements: list the drugs each source gets wrong and look for a pattern (dose and exposure, immune-mediated injury, metabolite-driven toxicity) — that list is the real finding."
+      ],
+      "first_milestone": "Two weeks: a reproducible table of how many DILIrank drugs have Tox21 activity data and how many have Open TG-GATEs rat data, plus a chemistry-only baseline AUROC on scaffold-split most-concern versus no-concern, as the number everything else must beat.",
+      "compute": "A laptop. The Tox21 archives and CEL files need tens of gigabytes of disk; no GPU required.",
+      "skills": [
+        "Python / pandas",
+        "RDKit (fingerprints, scaffold splits)",
+        "Microarray processing basics",
+        "Careful benchmark design"
+      ],
+      "who_cares": "Human-relevant toxicology platforms (DeepCyte, Xellar, organ-chip makers), pharma preclinical safety groups deciding what to buy, and regulators weighing new approach methodologies against animal studies.",
+      "risks": "The compound overlap between the three sources may be too small for a confident answer; check that first, before any modelling. DILIrank labels come from drug labelling, so they reflect human exposure and reporting history as much as intrinsic liability, and the no-concern class is enriched for drugs given at low doses. Report dose and exposure alongside the predictions rather than pretending the label is a clean chemical property."
     }
   ]
 }
