@@ -1,695 +1,698 @@
 {
- "last_updated": "2026-12-16T14:05:00+00:00",
- "run_label": "Morning brief · Dec 16, 2026",
- "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
- "since_last_run": "No ideas added, retired or re-evidenced this run. The single qualifying deal, GSK's exclusive licence to Onyx Bio's longitudinal immune data (Dec 16, no terms disclosed), points at an angle none of the active ideas covers, immune trajectories measured repeatedly in the same people, but the data behind it is private by the terms of the deal itself, and no open longitudinal immune cohort was confirmed this run that a project could be built on. With eleven ideas active, above the six-to-ten band this file aims for, nothing was added on a thin evidence base; the next run that turns up a usable open cohort, or a second pharma buying one, is where this becomes an idea rather than a note.",
- "ideas": [
-  {
-   "id": "virtual-cell-scaling-test",
-   "status": "Active",
-   "first_seen": "2026-11-06T14:40:00+00:00",
-   "updated": "2026-12-15T14:05:00+00:00",
-   "title": "Does more perturbation data actually help? A scaling test for virtual-cell models",
-   "kind": "Benchmark",
-   "area": "Virtual cell / perturbation prediction",
-   "difficulty": "Intermediate",
-   "question": "As training data grows from thousands to millions of perturbed cells, do perturbation-response models beat a simple mean-shift baseline on genes and cell lines they have not seen, and where does the curve flatten?",
-   "why_now": "Big tech and pharma are paying for perturbation data at scale: Google DeepMind, Isomorphic and Meta put $300M into Biohub's open virtual-cell coalition, GSK, Pfizer and Sanofi joined Parse and Nomic's 100M-cell Cascade dataset, and Flagship rebuilt Etcelera around a 150M-cell model. Several published evaluations have found that simple baselines are hard to beat, so a clean scaling curve on open data would tell everyone whether the money is buying accuracy. Arc's 2026 Virtual Cell Challenge (zero-shot prediction in unseen cell lines) closed on Nov 5 and names winners in mid-to-late November, which gives you fresh methods to compare against. Smaller players are betting on these models too: on Nov 9 DeepLife, whose TwinCell virtual-cell model its partner describes as built on more than 100 million single-cell data points, signed 3billion to pick drug targets with it. The race now includes China: on Nov 16 XtalPi-incubated INFevo raised more than RMB 100M for OCOO, a multi-omics virtual-cell model it validates in its own automated lab, so an open scaling test would also show whether in-house perturbation data beats public atlases. Three days later YuanShi Tech raised a Pre-A of nearly RMB 300M, led by Legend Capital, for virtual-cell models plus an automation platform, the second Chinese round in the space in a week; neither company has published benchmarks, so an open scaling curve is still missing. A third Chinese round followed on Nov 18: IDG Capital led OneX Intelligence's first round of several hundred million yuan; its MAP perturbation model has been published in Nature Machine Intelligence, so it is a ready, citable baseline to include in the comparison. On Dec 1 Google DeepMind released CellGemma, an open Apache 2.0 cell-response model trained on more than 564M single-cell profiles that runs on one workstation GPU; it is a free, strong learned model to put on the scaling curve, and it sharpens the question for the paid startups above, which now have to beat an open model as well as the mean baseline. A fourth Chinese round surfaced on Dec 7: Beijing's GeneSight closed an angel round of more than RMB 100M (Nov 26, Huagai Capital lead) for a model trained on perturbations of patient-derived clinical samples, and claims a 190–240% gain over cell-line data in internal tests; that claim is exactly what a public scaling test across cell-line atlases like Tahoe-100M and Replogle could check. Data production is now being industrialised in China too: on Dec 9 Beijing's Vitaura signed sequencer maker MGI Tech (terms undisclosed) to run a joint single-cell and spatial perturbation-data platform for its virtual-cell models, so whether more in-house perturbation data buys accuracy over open atlases is a question companies are now paying to settle privately. On Dec 14 Beijing's Baiyao Technology announced two more rounds of undisclosed size, its fourth closing in six months, for CellOS, a 12B-parameter single-cell model trained on about 390.5M transcriptomes and fed by two proprietary data lines, with a stated goal of zero-shot prediction in cell types it has not seen; that is precisely the claim a held-out-cell-line scaling curve on open atlases would test. And on Dec 10, nine days after CellGemma, Google DeepMind and EMBL-EBI published AlphaFold Kinome, more than 154.6 million predicted kinase-substrate links that DeepMind frames as a step toward a virtual cell; its own preprint calls the output a hypothesis generator, the weights are withheld and the data is non-commercial, so it is a reminder for this benchmark that the layers being stacked under the virtual-cell label are still mostly scored against other computational baselines rather than against fresh measurements.",
-   "evidence": [
-    "2026-10-07-biohub-virtual-biology-1-8b",
-    "2026-10-29-parse-nomic-cascade",
-    "2026-10-29-flagship-etcelera",
-    "2026-10-28-biogeometry-series-a-plus",
-    "2026-11-09-deeplife-3billion",
-    "2026-11-16-infevo-pre-a",
-    "2026-11-19-yuanshi-pre-a",
-    "2026-11-18-onex-intelligence-first-round",
-    "2026-12-01-deepmind-cellgemma",
-    "2026-11-26-genesight-angel",
-    "2026-12-09-vitaura-mgi",
-    "2026-12-14-baiyao-two-rounds",
-    "2026-12-10-deepmind-alphafold-kinome"
-   ],
-   "datasets": [
+  "last_updated": "2026-12-16T22:05:00+00:00",
+  "run_label": "Evening brief · Dec 16, 2026",
+  "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
+  "since_last_run": "No ideas added or retired this run, and eleven remain active, still above the six-to-ten band, so today's deals went into existing ideas rather than new ones. Three were re-evidenced. Polyphron's $81.5M Series A (Dec 16, Oak HC/FT) strengthens the human-readout-versus-rat-study project, since the company names liver tissue as the next organ out of its foundry and is now the best-funded bet that human tissue predicts human toxicity. Terray's $157M Series C (Dec 16) joins the dynamics-versus-static-affinity project: it is the second company in a month, after Leash, funded for measured binding data rather than a model, which makes the question of which input each target class actually needs more pressing, not less. XtalPi's five-year exclusive with JW Holdings (Dec 16) goes to the benchtop self-driving-lab project, because turnkey autonomous labs now have a sales channel and labs choosing between buying one and building a small loop need the published comparison. Tongyuankang's angel round (Dec 14) opens no angle the active ideas miss, and no new dataset was confirmed this run, so nothing was added on its strength.",
+  "ideas": [
     {
-     "name": "Tahoe-100M",
-     "url": "https://huggingface.co/datasets/vevotx/Tahoe-100M/tree/main",
-     "what": "About 100M single cells from cancer cell lines treated with small molecules; drug perturbation atlas from Vevo (now Tahoe) and Arc",
-     "access": "Open (CC0)",
-     "size": "~429 GB; work from a subset"
+      "id": "virtual-cell-scaling-test",
+      "status": "Active",
+      "first_seen": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-15T14:05:00+00:00",
+      "title": "Does more perturbation data actually help? A scaling test for virtual-cell models",
+      "kind": "Benchmark",
+      "area": "Virtual cell / perturbation prediction",
+      "difficulty": "Intermediate",
+      "question": "As training data grows from thousands to millions of perturbed cells, do perturbation-response models beat a simple mean-shift baseline on genes and cell lines they have not seen, and where does the curve flatten?",
+      "why_now": "Big tech and pharma are paying for perturbation data at scale: Google DeepMind, Isomorphic and Meta put $300M into Biohub's open virtual-cell coalition, GSK, Pfizer and Sanofi joined Parse and Nomic's 100M-cell Cascade dataset, and Flagship rebuilt Etcelera around a 150M-cell model. Several published evaluations have found that simple baselines are hard to beat, so a clean scaling curve on open data would tell everyone whether the money is buying accuracy. Arc's 2026 Virtual Cell Challenge (zero-shot prediction in unseen cell lines) closed on Nov 5 and names winners in mid-to-late November, which gives you fresh methods to compare against. Smaller players are betting on these models too: on Nov 9 DeepLife, whose TwinCell virtual-cell model its partner describes as built on more than 100 million single-cell data points, signed 3billion to pick drug targets with it. The race now includes China: on Nov 16 XtalPi-incubated INFevo raised more than RMB 100M for OCOO, a multi-omics virtual-cell model it validates in its own automated lab, so an open scaling test would also show whether in-house perturbation data beats public atlases. Three days later YuanShi Tech raised a Pre-A of nearly RMB 300M, led by Legend Capital, for virtual-cell models plus an automation platform, the second Chinese round in the space in a week; neither company has published benchmarks, so an open scaling curve is still missing. A third Chinese round followed on Nov 18: IDG Capital led OneX Intelligence's first round of several hundred million yuan; its MAP perturbation model has been published in Nature Machine Intelligence, so it is a ready, citable baseline to include in the comparison. On Dec 1 Google DeepMind released CellGemma, an open Apache 2.0 cell-response model trained on more than 564M single-cell profiles that runs on one workstation GPU; it is a free, strong learned model to put on the scaling curve, and it sharpens the question for the paid startups above, which now have to beat an open model as well as the mean baseline. A fourth Chinese round surfaced on Dec 7: Beijing's GeneSight closed an angel round of more than RMB 100M (Nov 26, Huagai Capital lead) for a model trained on perturbations of patient-derived clinical samples, and claims a 190–240% gain over cell-line data in internal tests; that claim is exactly what a public scaling test across cell-line atlases like Tahoe-100M and Replogle could check. Data production is now being industrialised in China too: on Dec 9 Beijing's Vitaura signed sequencer maker MGI Tech (terms undisclosed) to run a joint single-cell and spatial perturbation-data platform for its virtual-cell models, so whether more in-house perturbation data buys accuracy over open atlases is a question companies are now paying to settle privately. On Dec 14 Beijing's Baiyao Technology announced two more rounds of undisclosed size, its fourth closing in six months, for CellOS, a 12B-parameter single-cell model trained on about 390.5M transcriptomes and fed by two proprietary data lines, with a stated goal of zero-shot prediction in cell types it has not seen; that is precisely the claim a held-out-cell-line scaling curve on open atlases would test. And on Dec 10, nine days after CellGemma, Google DeepMind and EMBL-EBI published AlphaFold Kinome, more than 154.6 million predicted kinase-substrate links that DeepMind frames as a step toward a virtual cell; its own preprint calls the output a hypothesis generator, the weights are withheld and the data is non-commercial, so it is a reminder for this benchmark that the layers being stacked under the virtual-cell label are still mostly scored against other computational baselines rather than against fresh measurements.",
+      "evidence": [
+        "2026-10-07-biohub-virtual-biology-1-8b",
+        "2026-10-29-parse-nomic-cascade",
+        "2026-10-29-flagship-etcelera",
+        "2026-10-28-biogeometry-series-a-plus",
+        "2026-11-09-deeplife-3billion",
+        "2026-11-16-infevo-pre-a",
+        "2026-11-19-yuanshi-pre-a",
+        "2026-11-18-onex-intelligence-first-round",
+        "2026-12-01-deepmind-cellgemma",
+        "2026-11-26-genesight-angel",
+        "2026-12-09-vitaura-mgi",
+        "2026-12-14-baiyao-two-rounds",
+        "2026-12-10-deepmind-alphafold-kinome"
+      ],
+      "datasets": [
+        {
+          "name": "Tahoe-100M",
+          "url": "https://huggingface.co/datasets/vevotx/Tahoe-100M/tree/main",
+          "what": "About 100M single cells from cancer cell lines treated with small molecules; drug perturbation atlas from Vevo (now Tahoe) and Arc",
+          "access": "Open (CC0)",
+          "size": "~429 GB; work from a subset"
+        },
+        {
+          "name": "Replogle 2022 genome-wide Perturb-seq (via pertpy)",
+          "url": "https://pertpy.readthedocs.io/en/stable/usage/data/pertpy.data.replogle_2022_k562_gwps.html",
+          "what": "Genome-scale CRISPRi Perturb-seq in K562 (plus an RPE1 essential-gene screen), loadable in one line from pertpy",
+          "access": "Open",
+          "size": "Several GB per screen"
+        },
+        {
+          "name": "Arc Virtual Cell Atlas",
+          "url": "https://arcinstitute.org/tools/virtualcellatlas",
+          "what": "Arc's collection of public perturbation data, including the full 2025 Virtual Cell Challenge dataset",
+          "access": "Open",
+          "size": "Varies"
+        }
+      ],
+      "approach": [
+        "Fix the evaluation first: hold out whole perturbations and, separately, a whole cell line; score with differential-expression overlap and correlation of predicted vs. observed shifts on the top changed genes.",
+        "Build two baselines: the mean perturbation effect, and a linear model on gene embeddings (e.g. from gene co-expression).",
+        "Train one mid-size learned model (a fine-tuned single-cell foundation model, a published perturbation model, or DeepMind's open CellGemma) at 1%, 3%, 10%, 30% and 100% of the training cells and perturbations.",
+        "Plot accuracy against data size for each split, and compare where the curves cross the baselines."
+      ],
+      "first_milestone": "Two weeks: reproduce the mean-baseline result on Replogle K562 with your evaluation code, and write down the gap a learned model has to close.",
+      "compute": "One 24–48 GB GPU is enough for the Replogle work; stream or subset Tahoe rather than downloading all of it.",
+      "skills": [
+        "Python",
+        "scanpy / AnnData",
+        "PyTorch",
+        "Single-cell basics"
+      ],
+      "who_cares": "Biohub and its partners, the Cascade pharma members, Etcelera, and every startup selling a proprietary atlas. A clear scaling answer tells them whether more cells or better models is the bottleneck.",
+      "risks": "Metrics in this field are disputed; publish the evaluation code and report several metrics so the result is not an artifact of one score."
     },
     {
-     "name": "Replogle 2022 genome-wide Perturb-seq (via pertpy)",
-     "url": "https://pertpy.readthedocs.io/en/stable/usage/data/pertpy.data.replogle_2022_k562_gwps.html",
-     "what": "Genome-scale CRISPRi Perturb-seq in K562 (plus an RPE1 essential-gene screen), loadable in one line from pertpy",
-     "access": "Open",
-     "size": "Several GB per screen"
+      "id": "rat-toxpath-benchmark",
+      "status": "Retired",
+      "first_seen": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-13T13:46:00+00:00",
+      "title": "Can AI read preclinical tox slides? An open rat liver and kidney benchmark",
+      "kind": "Benchmark",
+      "area": "Preclinical safety / digital pathology",
+      "difficulty": "Intermediate",
+      "question": "Do pathology foundation models trained mostly on human tissue transfer to rat tox studies, and can they flag findings for compounds they have never seen?",
+      "why_now": "AstraZeneca signed Tremont AI to speed up preclinical toxicology-pathology reads, a step that sits right before every IND. There is no widely used open benchmark for this, but Japan's Open TG-GATEs project released more than 53,000 rat liver and kidney slides covering 160 compounds, with recorded findings.",
+      "evidence": [
+        "2026-10-28-astrazeneca-tremont-ai",
+        "2026-10-28-formation-bio-600m-fund"
+      ],
+      "datasets": [
+        {
+          "name": "Open TG-GATEs Pathological Image Database",
+          "url": "https://dbarchive.biosciencedbc.jp/en/open-tggates-pathological-images/desc.html",
+          "what": "More than 53,000 whole-slide images of rat liver and kidney from 160 compounds, viewable alongside the recorded pathology findings",
+          "access": "Open (CC BY-SA)",
+          "size": "Large; start with one organ and a few dozen compounds"
+        },
+        {
+          "name": "Open TG-GATEs (main database)",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4384023/",
+          "what": "The paper describing the matching gene expression, dose and time-course data, so morphology can be linked to transcriptomics",
+          "access": "Open",
+          "size": "Varies"
+        }
+      ],
+      "approach": [
+        "Pick liver, a handful of common findings (e.g. necrosis, hypertrophy, vacuolation) and a compound split where test compounds never appear in training.",
+        "Tile slides and extract features with two or three open pathology foundation models, plus an ImageNet model as a control.",
+        "Train attention-based multiple-instance learning per finding; report AUROC on held-out compounds and dose levels.",
+        "Stretch: predict the matching gene expression signature from the slide, or vice versa."
+      ],
+      "first_milestone": "Two weeks: download 200 liver slides from 10 compounds, tile them, and get a first feature-plus-MIL baseline for one finding.",
+      "compute": "Feature extraction is the heavy step: one GPU, several days, with a few TB of scratch disk.",
+      "skills": [
+        "Python",
+        "Whole-slide image tooling (OpenSlide)",
+        "PyTorch",
+        "Some pathology input"
+      ],
+      "who_cares": "AstraZeneca and Tremont AI, CROs that run GLP tox studies, and AI drug developers moving assets into the clinic (Formation Bio, Biossil).",
+      "risks": "Findings were recorded by different pathologists over many years; check label consistency on a sample before trusting the numbers.",
+      "retired_reason": "Its only supporting deal (AstraZeneca–Tremont AI, Oct 28) aged out of the 45-day window and no preclinical toxicology-pathology AI deal has followed in over five weeks."
     },
     {
-     "name": "Arc Virtual Cell Atlas",
-     "url": "https://arcinstitute.org/tools/virtualcellatlas",
-     "what": "Arc's collection of public perturbation data, including the full 2025 Virtual Cell Challenge dataset",
-     "access": "Open",
-     "size": "Varies"
+      "id": "als-digital-twin-control-arm",
+      "status": "Active",
+      "first_seen": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-02T21:57:00+00:00",
+      "title": "How many placebo patients can a digital twin replace? A test on past ALS trials",
+      "kind": "Research project",
+      "area": "Clinical trial AI / synthetic control arms",
+      "difficulty": "Intermediate",
+      "question": "If you train a disease-progression model on placebo arms from older ALS trials, how much does adjusting for its predictions shrink the sample size a new trial needs, without biasing the treatment effect?",
+      "why_now": "Trial-stage AI is drawing money and partners: Boehringer is testing Microsoft's digital patient twins and synthetic control arms, AstraZeneca and Oracle are working on AI-driven recruitment, Atlas Bio raised a $10M seed to simulate Phase II trials, Formation Bio raised $600M to run drugs through an AI-native development platform, and on Nov 12 Unlearn began modelling untreated outcomes for Structure Therapeutics' oral GLP-1 extension study. On Nov 12 Orakl Oncology raised a $34M Series A to forecast cancer-trial outcomes from tumour organoids and patient records, which makes the Project Data Sphere oncology repeat of this analysis more relevant. The open question for all of them is how many patients a model can stand in for, measured on real trials. On Dec 2 BostonGene raised a $90M Series B-2 for an engine that simulates tumour and immune responses to plan Phase Ib and expansion cohorts, the biggest venture bet yet on simulating patients rather than molecules, which raises the value of an honest, public test of how far such models can stand in for real patients.",
+      "evidence": [
+        "2026-10-24-boehringer-microsoft-twins",
+        "2026-10-27-atlas-bio-seed",
+        "2026-10-20-astrazeneca-oracle-trials",
+        "2026-10-28-formation-bio-600m-fund",
+        "2026-11-12-unlearn-structure-twins",
+        "2026-11-12-orakl-oncology-series-a",
+        "2026-12-02-bostongene-series-b2"
+      ],
+      "datasets": [
+        {
+          "name": "PRO-ACT (Pooled Resource Open-Access ALS Clinical Trials)",
+          "url": "https://ncri1.partners.org/proact",
+          "what": "Pooled patient-level data from many completed ALS trials: ALSFRS-R scores over time, vitals, labs, demographics and treatment arm",
+          "access": "Free with registration and a data-use agreement",
+          "size": "13,717 anonymized patient records from 44 Phase II/III trials"
+        },
+        {
+          "name": "Project Data Sphere",
+          "url": "https://www.projectdatasphere.org/",
+          "what": "Shared patient-level oncology trial data, mostly comparator arms, for repeating the analysis in cancer",
+          "access": "Free with registration",
+          "size": "Small (tabular)"
+        }
+      ],
+      "approach": [
+        "Split by trial, not by patient: train on placebo arms from some trials and test on placebo arms from trials the model never saw.",
+        "Predict each patient's ALSFRS-R slope from baseline data with a few model types (mixed effects, gradient boosting, a small sequence model).",
+        "Use the prediction as a prognostic covariate in the primary analysis (the PROCOVA-style approach) and compute the variance reduction, which translates into equivalent patients saved.",
+        "Check type I error by re-running on placebo-vs-placebo comparisons."
+      ],
+      "first_milestone": "Two weeks: get PRO-ACT access, rebuild a standard ALSFRS-R slope model, and report its error on one held-out trial.",
+      "compute": "A laptop is enough.",
+      "skills": [
+        "Python or R",
+        "Biostatistics (ANCOVA, mixed models)",
+        "Clinical trial basics"
+      ],
+      "who_cares": "Microsoft and Boehringer, AstraZeneca, Atlas Bio, Formation Bio, Unlearn, Orakl Oncology and obesity developers such as Structure Therapeutics, and rare-disease sponsors who struggle to recruit placebo patients.",
+      "risks": "Older trials used different inclusion rules than current ones; report how performance changes with trial era."
+    },
+    {
+      "id": "binder-metrics-audit",
+      "status": "Active",
+      "first_seen": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-11T22:05:00+00:00",
+      "title": "Do in-silico confidence scores predict which designed binders actually bind?",
+      "kind": "Analysis",
+      "area": "Protein and antibody design",
+      "difficulty": "Starter",
+      "question": "Across hundreds of community-designed binders that were tested in a lab, which computed scores (interface confidence, pLDDT, energy terms, sequence novelty) predict binding and expression, and how much do they add over each other?",
+      "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more. On Dec 8 Gilead signed Chai Discovery to use its Chai-3 antibody models across early research, after a lab test in which Gilead chose the targets and epitopes and got high-affinity binders, some picomolar; Gilead now joins Roche and GSK in relying on a vendor's computed scores to decide which designs to make, with no terms disclosed. On Dec 10 AbbVie signed Latent Labs for its antibody design models plus AbbVie-only versions, terms undisclosed, after testing earlier Latent designs in its own lab; Latent's new Latent-X3 is pitched on designing selectivity in from the start, so the question now extends from which scores predict binding to which predict binding one target and not its near-identical neighbour. On Dec 10 Lundbeck signed Converge Bio (terms undisclosed) to optimize antibody leads for affinity, humanization, cross-reactivity and developability in sub-six-week design-and-test cycles; optimization rounds pick only a few variants to make from computed scores, so knowing which scores track measured binding matters as much there as for de novo design.",
+      "evidence": [
+        "2026-12-10-lundbeck-converge-bio",
+        "2026-12-10-abbvie-latent-labs",
+        "2026-12-08-gilead-chai",
+        "2026-12-01-lilly-biolojic",
+        "2026-11-17-argenx-cradle-expansion",
+        "2026-11-06-third-rock-funnel",
+        "2026-11-05-roche-chai",
+        "2026-11-04-ucb-cradle",
+        "2026-10-09-gsk-chai",
+        "2026-10-21-astellas-ai-proteins",
+        "2026-11-18-boltz-series-a"
+      ],
+      "datasets": [
+        {
+          "name": "Adaptyv EGFR binder competition, round 2",
+          "url": "https://github.com/adaptyvbio/egfr_competition_2",
+          "what": "Round 2 results: processed binding-affinity data, kinetic curves, an EGF-blocking neutralisation assay, AlphaFold2 predicted structures, protein-language-model embeddings and DE-STRESS property tables",
+          "access": "Open (data ODbL, code Apache 2.0)",
+          "size": "400 selected designs"
+        },
+        {
+          "name": "Adaptyv EGFR binder competition, round 1",
+          "url": "https://github.com/adaptyvbio/egfr_competition_1",
+          "what": "The first round of the same competition, a second independent test set if its lab results line up with round 2",
+          "access": "Open (data ODbL, code Apache 2.0)",
+          "size": "See repo"
+        },
+        {
+          "name": "Crowdsourced Protein Design: lessons from the Adaptyv EGFR competition",
+          "url": "https://www.biorxiv.org/content/10.1101/2025.04.17.648362.abstract",
+          "what": "The organisers' write-up, useful for understanding how the designs were selected and measured",
+          "access": "Open",
+          "size": "Paper"
+        }
+      ],
+      "approach": [
+        "Assemble one table per round: sequence, design method, binding call or KD, expression.",
+        "Recompute a consistent set of scores for every design with one or two open structure predictors, so the scores are comparable across teams.",
+        "Measure how well each score ranks binders (AUROC, precision in the top 10%), then fit a simple combined model and test it from round 1 to round 2.",
+        "Report which scores carry real signal and which are redundant."
+      ],
+      "first_milestone": "Two weeks: a clean merged table for round 2 with the competition's own metrics, and a first AUROC per metric.",
+      "compute": "One GPU for re-running structure prediction on a few hundred complexes.",
+      "skills": [
+        "Python",
+        "Basic structural biology",
+        "Running AlphaFold-class models"
+      ],
+      "who_cares": "Chai, Cradle, Generate, AI Proteins, BigHat, Funnel, Biolojic and their pharma and venture partners, all of whom choose what to synthesise from these scores.",
+      "risks": "One target (EGFR) may not generalise; say so, and add other public design-plus-assay sets if you find them."
+    },
+    {
+      "id": "small-budget-self-driving-lab",
+      "status": "Active",
+      "first_seen": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-16T22:05:00+00:00",
+      "title": "A self-driving loop on a benchtop robot: what works when you can only run 96 samples a round?",
+      "kind": "Lab project",
+      "area": "Lab automation / active learning",
+      "difficulty": "Ambitious",
+      "question": "Which active-learning strategies reach a target fastest when each round is small (8–96 samples) and noisy, and can a $10K-class liquid handler run the loop on its own?",
+      "why_now": "Money is flowing to the make-and-test layer: Opentrons raised a $40M Series E for AI-driven benchtop robots, Warp launched with $215M for automated chemistry, Multiply Labs raised $75M for robotic manufacturing, Danaher is building NVIDIA AI into its instruments, and Xaira introduced X-Automate. Most published closed-loop work assumes big robots and big batches; small academic labs need to know what works at their scale. On Nov 10 Mitsui Chemicals invested in iORGANBIO, which runs a closed loop of AI, single-cell readouts and robots to make human cells and organoids, and will co-develop culture conditions with it. That is exactly the small-batch optimisation problem this project tests, and it fits a benchtop robot. On Nov 19 Beijing's MegaRobo raised nearly $200M, led by Oman's sovereign fund, for robotic labs that run screening experiments around the clock as an AI data source; the money is going to large automated facilities, which makes a careful test of what works at benchtop scale more useful to the many labs that cannot buy one. Capable's $38M seed (Oct 16) is the same bet at seed stage: a startup building its own lab so each batch of AI-designed peptides is tested fast enough to steer the next, which raises the question this project asks of how small and how quick a loop can be and still learn. On Nov 27 Liying Bio raised more than RMB 100M (Series A+) on the claim that its AI design plus cell-free expression loop lifted validated sequences from about 200 to 20,000 a month, and on Nov 30 Chemistry's $500M second fund named drug discovery as part of physical AI, so investors are paying for loop throughput. On Dec 2 Novo Nordisk opened a $250M Waltham facility built around an autonomous lab running around the clock, which shows big pharma building the loop in-house at scale and leaves the small-batch, benchtop version of the question open for academic labs. On Dec 8 Bristol Myers Squibb signed Medra to run AI-planned robotic protein expression, purification and analytics across its discovery teams, so pharma is now paying for closed-loop capacity as a service; a public result on how small a loop can be and still learn tells labs which tasks are worth renting and which a benchtop robot can handle. On Dec 16 the loop became a product sold through a pharma channel: XtalPi gave Korea's JW Holdings a five-year exclusive on sales of its autonomous lab systems, instruments and software to Korean pharma, battery and materials customers, after JW Pharmaceutical twice expanded an installation of its own, with no terms disclosed. Commercial channels for whole autonomous labs make the benchtop question sharper: a lab deciding between buying in a turnkey system and building a small loop needs a published result on how small a loop can be and still learn.",
+      "evidence": [
+        "2026-10-29-opentrons-series-e",
+        "2026-10-22-warp-sciences-launch",
+        "2026-10-07-multiply-labs-series-b",
+        "2026-10-15-danaher-nvidia-autonomous-lab",
+        "2026-10-23-xaira-x-automate",
+        "2026-11-10-iorganbio-mitsui",
+        "2026-11-19-megarobo-funding",
+        "2026-10-16-capable-seed",
+        "2026-11-27-liying-bio-series-a-plus",
+        "2026-12-02-novo-waltham-ai-lab",
+        "2026-12-08-medra-bms",
+        "2026-12-16-xtalpi-jw-holdings"
+      ],
+      "datasets": [
+        {
+          "name": "ProteinGym",
+          "url": "https://github.com/OATML-Markslab/ProteinGym",
+          "what": "Deep mutational scanning benchmark: 217 substitution and 74 indel assays with measured fitness per variant, ideal for simulating active-learning campaigns before touching the robot",
+          "access": "Open (MIT)",
+          "size": "217 substitution + 74 indel DMS assays"
+        },
+        {
+          "name": "FLIP (Fitness Landscape Inference for Proteins)",
+          "url": "https://github.com/J-SNACKKB/FLIP",
+          "what": "Protein fitness splits designed to test generalisation, as a second simulation set",
+          "access": "Open (AFL-3.0)",
+          "size": null
+        }
+      ],
+      "approach": [
+        "Simulate first: on ProteinGym assays, compare random sampling, greedy, upper-confidence-bound and Thompson sampling with protein language model embeddings, at batch sizes of 8, 24 and 96 with added measurement noise.",
+        "Pick the best strategy for small, noisy batches.",
+        "Build the real loop on an Opentrons robot with a cheap plate-reader readout, such as optimising a cell-free expression or enzyme assay buffer, with the model choosing each next plate.",
+        "Compare rounds-to-target against a random or grid-search control run on the same robot."
+      ],
+      "first_milestone": "Two weeks: the simulation study on 10 ProteinGym assays, with a plot of rounds-to-top-1% for each strategy and batch size.",
+      "compute": "CPU or one GPU for the simulations; a liquid handler and plate reader for the wet-lab phase.",
+      "skills": [
+        "Python",
+        "Bayesian optimisation",
+        "Opentrons Python API",
+        "Assay development"
+      ],
+      "who_cares": "Opentrons and other benchtop robot makers, core facilities, and the automation-focused startups above, who want evidence that closed loops pay off in ordinary labs.",
+      "risks": "The wet-lab phase depends on a robust, cheap assay; pick one with low plate-to-plate variation before automating it."
+    },
+    {
+      "id": "shelved-drug-rescue-scan",
+      "status": "Active",
+      "first_seen": "2026-11-06T14:40:00+00:00",
+      "updated": "2026-12-03T21:55:00+00:00",
+      "title": "Shelf scan: which stopped trials were dropped for business reasons but have strong biology?",
+      "kind": "Dataset build",
+      "area": "Drug repurposing / clinical assets",
+      "difficulty": "Starter",
+      "question": "Among Phase 1–2 trials that were stopped early, which were stopped for funding or strategy rather than safety or efficacy, and which of those hit targets with strong human genetic support?",
+      "why_now": "Buying shelved drugs has become an AI business model. Biossil raised $153M in a round led by OpenAI's startup fund and has started buying paused assets (Theriva's transplant-gut enzyme for $350K upfront), and Formation Bio raised a $600M fund to buy and develop Phase 1–2 drugs. Published analyses have found that drugs aimed at genetically supported targets succeed more often. A public, ranked list of rescue candidates does not exist. A related route appeared on Nov 12: Prolong is funding a Phase 2a of PP-007, an oxygen carrier already tested in more than 300 people, in ME/CFS patients that ChronicleBio's multi-omic models place in a matching subtype. Matching existing assets to biologically defined patient groups is the same scan run from the patient side. A Chinese version appeared on Nov 16: Qiming's RMB 40M seed for CataX AI, which plans to license preclinical and early clinical assets and run them to proof of concept with AI agents, is another buyer that needs exactly this kind of ranked candidate list. Indication choice is now being sold as an agent service: on Dec 3 HiFiBiO hired Noah AI to rank candidate indications for two programs before Phase 1/2, so an open, testable ranking method has a direct commercial comparison.",
+      "evidence": [
+        "2026-11-02-biossil-theriva-enzymes",
+        "2026-10-28-formation-bio-600m-fund",
+        "2026-11-12-chroniclebio-prolong",
+        "2026-11-16-catax-ai-seed",
+        "2026-12-03-noah-ai-hifibio"
+      ],
+      "datasets": [
+        {
+          "name": "AACT (ClinicalTrials.gov as a database)",
+          "url": "https://aact.ctti-clinicaltrials.org/",
+          "what": "Every ClinicalTrials.gov record in Postgres or flat files, including overall status and the free-text reason a trial was stopped",
+          "access": "Free; registration for the cloud database",
+          "size": "A few GB"
+        },
+        {
+          "name": "Open Targets Platform downloads",
+          "url": "https://platform.opentargets.org/downloads",
+          "what": "Target–disease association scores, with genetic evidence broken out, plus known drugs and their targets",
+          "access": "Open",
+          "size": "Tens of GB in full; the association tables are much smaller"
+        },
+        {
+          "name": "ChEMBL",
+          "url": "https://www.ebi.ac.uk/chembl/",
+          "what": "Drug mechanisms and targets to link trial interventions to the genes they hit",
+          "access": "Open",
+          "size": "A few GB"
+        }
+      ],
+      "approach": [
+        "Pull terminated, suspended and withdrawn interventional drug trials from AACT, Phase 1 to Phase 2/3.",
+        "Classify each stop reason into business or funding, safety, efficacy, enrollment, or other, using an LLM, and check it against 300 trials you label by hand.",
+        "Map interventions to targets through ChEMBL and pull genetic support for the trial's indication from Open Targets.",
+        "Rank the business-stopped, genetically supported programs and check whether any were later restarted or licensed, as a sanity test."
+      ],
+      "first_milestone": "Two weeks: the classified list of stopped trials with your hand-label accuracy, and the first 50 ranked candidates.",
+      "compute": "A laptop plus modest LLM API use.",
+      "skills": [
+        "SQL",
+        "Python",
+        "LLM prompting and evaluation",
+        "Pharmacology basics"
+      ],
+      "who_cares": "Biossil, Formation Bio, OpenAI's startup fund, and pharma business-development teams looking to out-license or rescue assets.",
+      "risks": "Stop reasons are often vague or missing, and owners may hold the rights tightly; treat the output as a lead list, not a buy list."
+    },
+    {
+      "id": "dynamics-vs-static-affinity",
+      "status": "Active",
+      "first_seen": "2026-11-06T21:49:14+00:00",
+      "updated": "2026-12-16T22:05:00+00:00",
+      "title": "Does molecular-dynamics information beat a single static structure for predicting ligand binding?",
+      "kind": "Research project",
+      "area": "Physics-based simulation + ML / small-molecule design",
+      "difficulty": "Intermediate",
+      "question": "For protein–ligand complexes with measured affinities, do features or embeddings learned from MD trajectories improve affinity and pose-stability prediction over models that see only one crystal structure, and on which kinds of targets (flexible pockets, cryptic sites) does the gain show up?",
+      "why_now": "Investors backed three physics-first or protein-motion chemistry companies in under a week: Potential Sciences' eight-figure seed (Nov 5), co-led by the UK's Sovereign AI fund, to train models on GPU-run quantum chemistry; Fathom Therapeutics, whose Microcosmos platform simulates protein motion and which added Kos to a $55M Series A that also includes Lilly Ventures (Nov 6); and PsiThera's $25M (Nov 10), with AbbVie Ventures joining, for oral immune drugs found by modelling how proteins flex to open short-lived pockets. All three pitch dynamics as the fix for static-structure models, but there is little open, leakage-controlled evidence on when it actually helps. On Nov 17 Isomorphic Labs closed a $5B Series C partly to mature its structure-based IsoDDE design engine, so the static-structure side of this comparison now carries the largest private bet in the field; an open test of where dynamics adds signal is worth more, not less. Boltz's $110M Series A (Nov 18), whose Boltz-2 model predicts affinity jointly with a single co-folded structure, adds a second well-funded static-structure approach to compare against. On Nov 19 Merck hired Isomorphic to run IsoDDE on Merck's own data for an oncology small-molecule target, upfront undisclosed, so pharma is now paying for static-structure design on its proprietary chemistry; an open, leakage-controlled test of when dynamics helps would tell buyers like Merck what they are not getting. On Nov 24 Leash Biosciences raised $11M to sell its in-house binding measurements (more than 44 billion across nearly 1,000 targets) as training and test environments for AI models, so measured binding data at scale is becoming a product in its own right; a clear answer on when dynamics features add signal over static structures would tell such data sellers and their buyers which inputs matter. On Dec 2 two more deals widened the comparison: Talus Bio raised $14M for Ptarmigan-1, which predicts binding from sequence alone with no structure at all, aimed at disordered proteins, and Gilead expanded its Genesis Molecular AI deal to five targets ($25M upfront, up to $1.3B) for a platform that mixes generative AI with physics. A three-way test (sequence-only, single static structure, MD-informed) on the same leakage-controlled split would show which input each kind of target actually needs. On Dec 16 Terray closed a $157M Series C led by Apandion, with NVIDIA, Jane Street, XTX Ventures, Balyasny, Maverick and Perceptive, on the strength of a corpus it puts above 25 billion measured molecule-target interactions produced on its own chips. That is the second company in a month, after Leash, to be funded for measured binding data rather than a model, and it sets the comparison this project is about: if measurement at that scale is the asset, the open question becomes which model input (sequence alone, one static structure, or dynamics) each kind of target still needs once the data is plentiful.",
+      "evidence": [
+        "2026-11-10-psithera-financing",
+        "2026-11-06-fathom-series-a-kos",
+        "2026-11-05-potential-sciences-seed",
+        "2026-10-08-isomorphic-series-c-talks",
+        "2026-11-18-boltz-series-a",
+        "2026-11-19-merck-isomorphic",
+        "2026-11-24-leash-bio-financing",
+        "2026-12-02-talus-bio-financing",
+        "2026-12-02-gilead-genesis-expansion",
+        "2026-12-16-terray-series-c"
+      ],
+      "datasets": [
+        {
+          "name": "MISATO",
+          "url": "https://zenodo.org/record/7711953",
+          "what": "Almost 20,000 experimental protein–ligand complexes with MD traces in explicit water plus semi-empirical quantum-mechanics refinement and electronic-property files",
+          "access": "Open (CC BY 4.0)",
+          "size": "About 193 GB (MD file about 133 GB)"
+        },
+        {
+          "name": "PLINDER",
+          "url": "https://pypi.org/project/plinder/",
+          "what": "More than 400k protein–ligand systems with leakage-reducing train/val/test splits stratified by novel ligand, pocket or protein, linked apo chains and an evaluation harness; installs with pip",
+          "access": "Open (Apache 2.0 for PLINDER-curated data; BindingDB parts CC BY 4.0, ChEMBL parts CC BY-SA 4.0)",
+          "size": "400k+ systems"
+        },
+        {
+          "name": "mdCATH",
+          "url": "https://huggingface.co/datasets/compsciencelab/mdCATH",
+          "what": "All-atom MD of 5,398 CATH protein domains, five replicas at five temperatures (320–450 K), 134,950 trajectories, for pretraining a dynamics-aware protein encoder",
+          "access": "Open (CC BY 4.0)",
+          "size": "About 3.3 TB in the dataset-size table (the page sidebar shows 3.61 TB)"
+        }
+      ],
+      "approach": [
+        "Download MISATO's structure and affinity subset (skip the full 133 GB MD file at first), map each complex to its PLINDER system, and keep only test complexes that fall in PLINDER's novel-pocket or novel-protein splits.",
+        "Train a static baseline (a graph network on the single structure) and a dynamics model that pools features over MISATO MD frames (pocket RMSF, contact persistence, frame-averaged embeddings).",
+        "Compare on the leakage-controlled split, then stratify the gain by pocket flexibility measured from the trajectories.",
+        "Add a sequence-only baseline (protein language-model embedding plus ligand fingerprint, no structure) so the comparison has three arms, and check whether its gap to the structure models shrinks on the most flexible pockets.",
+        "Optionally pretrain the protein encoder on mdCATH and test whether that transfers without per-complex MD."
+      ],
+      "first_milestone": "Two weeks: a joined MISATO–PLINDER table with a split assignment for each complex and a static-structure baseline score on the novel-pocket test set.",
+      "compute": "One 24–48 GB GPU and about 0.5 TB of disk for MISATO; mdCATH pretraining needs multi-GPU time and several TB, so leave it for later.",
+      "skills": [
+        "Python",
+        "PyTorch / graph neural networks",
+        "MD analysis (MDAnalysis or mdtraj)",
+        "Structural biology basics"
+      ],
+      "who_cares": "Fathom, Potential Sciences, PsiThera and other physics-plus-AI shops, their pharma backers (Lilly Ventures in Fathom, AbbVie Ventures in PsiThera), and structure-model builders such as Isomorphic and Chai deciding whether to add dynamics. Sequence-first and hybrid designers such as Talus Bio and Genesis Molecular AI, and their pharma partners, would also want the answer.",
+      "risks": "MISATO's trajectories may be too short to sample slow pocket motions, and its affinity labels are a subset of the complexes; check first how many complexes have both MD and a measured affinity after the PLINDER split filter."
+    },
+    {
+      "id": "cyclic-peptide-permeability",
+      "status": "Active",
+      "first_seen": "2026-11-10T13:58:23+00:00",
+      "updated": "2026-12-07T13:52:00+00:00",
+      "title": "Will it get into the cell? Permeability prediction for cyclic peptides tested on unseen chemistry",
+      "kind": "Benchmark",
+      "area": "Macrocyclic peptides / ADME prediction",
+      "difficulty": "Starter",
+      "question": "How far do cyclic-peptide permeability models fall when the test peptides come from scaffolds and source papers the model never saw, and does conformer information beat plain 2D descriptors once the split is honest?",
+      "why_now": "argenx agreed on Nov 9 to pay $550M in cash, up to about $1.15B, for Unnatural Products, whose machine-learning-guided macrocyclic peptides are meant to work as pills, and in October Zealand paid Generate $30M upfront of about $1.2B for AI-designed obesity proteins. Crossing the membrane is the main obstacle for oral and intracellular peptide drugs, and published models are mostly scored on random or diversity-based splits rather than on new chemical series, so the reported accuracy may not survive the way these companies would actually use it. A third signal on Nov 11: Boltz, the open structure-model company, said it is training the ADMET models in its BoltzMol-1 product on Excelra's curated GOSTAR measurements, including Caco-2 permeability, and claims gains on unfamiliar chemistry. That is the same out-of-distribution test this project runs, but on small molecules and with a commercial dataset; an open, honest-split result on peptides would show whether such claims carry over. A fourth signal on Nov 13: Hansoh signed Hong Kong spin-off AilsynBio, for up to RMB317M plus royalties, to find oral cyclic peptides with AI, so two buyers in one week are paying for exactly the class where permeability decides success.",
+      "evidence": [
+        "2026-11-09-argenx-unnatural-products",
+        "2026-10-13-zealand-generate",
+        "2026-11-11-excelra-boltz-gostar",
+        "2026-11-13-hansoh-ailsynbio"
+      ],
+      "datasets": [
+        {
+          "name": "CycPeptMPDB",
+          "url": "http://cycpeptmpdb.com/",
+          "what": "Membrane permeability values for 7,334 structurally varied cyclic peptides gathered from more than 40 papers and pharmaceutical patents, each with physical parameters such as lipophilicity, a computed most-likely 3D conformation and a HELM structure string; the platform offers search, visualisation and download, per the Institute of Science Tokyo announcement of the database",
+          "access": "Open web database (no licence stated on the announcement page)",
+          "size": "7,334 peptides"
+        },
+        {
+          "name": "LiteFold/CycPepMPDB (Hugging Face)",
+          "url": "https://huggingface.co/datasets/LiteFold/CycPepMPDB",
+          "what": "A tabular Parquet dataset repo tagged cycpeptmpdb, whose latest commit is described as a normalised Parquet train/test table; useful as a ready-to-load mirror, but check it against the source database before trusting it, since the repo page does not state its provenance",
+          "access": "Free download (licence listed only as 'other')",
+          "size": "Listed in the 1K to 10K rows band"
+        }
+      ],
+      "approach": [
+        "Rebuild the published baseline first: take the PAMPA subset of CycPeptMPDB and reproduce a simple descriptor model (random forest or SVM on 2D plus 3D descriptors), which the CycPeptMP paper reports at around 0.42 MAE on its own diversity-based test split, so you know your pipeline is sane.",
+        "Then re-split the same data by source publication and by scaffold, so no peptide series appears in both training and test, and re-score the same models.",
+        "Add a conformer-aware model (3D descriptors or a graph model over the computed conformation) and ask whether its advantage survives the harder splits.",
+        "Report the error gap between split types per metric, and publish the split files so others can reuse them.",
+        "Optional extension: check calibration, i.e. whether predicted uncertainty actually flags the series the model gets wrong, which is what a design team needs."
+      ],
+      "first_milestone": "Two weeks: the PAMPA baseline reproduced, plus the same model scored on a leave-one-publication-out split, with one plot of the accuracy drop.",
+      "compute": "A laptop is enough for descriptor models; one GPU if you add a graph or conformer network.",
+      "skills": [
+        "Python",
+        "RDKit",
+        "scikit-learn",
+        "Peptide chemistry basics"
+      ],
+      "who_cares": "argenx and Unnatural Products, Generate and Zealand, and every team designing macrocycles or oral peptides, all of whom need to know whether a permeability model generalises to the series they are about to make.",
+      "risks": "The database pools assays from many papers, so measurement differences between labs can masquerade as a generalisation gap; restrict to one assay type first and report how many peptides survive that filter."
+    },
+    {
+      "id": "genetic-support-target-score",
+      "status": "Active",
+      "first_seen": "2026-11-20T14:05:00+00:00",
+      "updated": "2026-12-02T21:57:00+00:00",
+      "title": "Rebuild a genetic-support score for drug targets from open data and test whether it still predicts clinical progress",
+      "kind": "Analysis",
+      "area": "Human genetics / target prioritisation",
+      "difficulty": "Intermediate",
+      "question": "Using only open genetic association data, how much of the published link between genetic support and a target–indication pair's clinical success can be reproduced, and does it hold for indications and target classes the original analysis covered thinly?",
+      "why_now": "On Nov 18 Vertex extended Genomics' genetics-led target platform for four more years at up to more than $220M plus royalties, and AstraZeneca renewed Tempus AI's oncology data and model access for 2027–2031 at about $200M in fees; in October AstraZeneca also paid insitro $40M upfront for AI target discovery. Pharma is paying recurring sums for evidence that a target is causal in humans, so an open, reproducible estimate of how much genetic support is worth, and where it breaks down, is directly useful to the people signing these contracts. On Dec 2 an unnamed top-15 drugmaker also started a paid pilot with BullFrog AI to rank causal drivers of inflammatory disease from transcriptomic data, a reminder that pharma keeps paying several vendors for target-ranking claims that are rarely checked against open benchmarks.",
+      "evidence": [
+        "2026-11-18-vertex-genomics-extension",
+        "2026-11-18-astrazeneca-tempus-renewal",
+        "2026-10-15-astrazeneca-insitro",
+        "2026-12-02-bullfrog-ai-top15-pharma-pilot"
+      ],
+      "datasets": [
+        {
+          "name": "Open Targets Platform",
+          "url": "https://platform-docs.opentargets.org/data-access",
+          "what": "Integrated target–disease evidence drawn from sources including the GWAS Catalog, ChEMBL, gnomAD, ClinVar and Ensembl, available through the web interface, a GraphQL API and bulk downloads (FTP, Google BigQuery, Azure and AWS open datasets)",
+          "access": "Open (CC0 1.0 for platform data; individual sources keep their own terms, listed on the licence page)",
+          "size": null
+        },
+        {
+          "name": "Minikel et al. 2024, Nature: 'Refining the impact of genetic evidence on clinical success' (article and supplementary data)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/11096124/",
+          "what": "Analysis of 29,476 target–indication pairs from monotherapy programmes added to Citeline Pharmaprojects since 2000, matched against 81,939 human gene–trait associations, of which 2,166 pairs (7.3%) had genetic support; the supplementary tables give the derived per-pair results",
+          "access": "Open article (CC BY 4.0); the underlying Pharmaprojects pipeline data is commercial, so check which per-pair fields the released tables include",
+          "size": "29,476 target–indication pairs"
+        }
+      ],
+      "approach": [
+        "Download the Open Targets Platform association and evidence tables for genetic sources (GWAS-based and rare-variant evidence) and, separately, its ChEMBL-derived known-drug table with the highest clinical phase per target–indication pair.",
+        "Define genetic support as in Minikel et al. (a genetic association whose trait closely matches the indication) and compute the relative probability of a pair advancing from phase I to approval with and without support.",
+        "Compare your estimate with the published figures, then break it down by therapeutic area, target class and evidence type to see where the effect is weak or the data are thin.",
+        "Hold out pairs whose programmes started after a cut-off year and check whether a score fitted on earlier years still ranks later successes higher."
+      ],
+      "first_milestone": "Two weeks: an Open Targets extract of target–indication pairs with highest phase and a binary genetic-support flag, plus one table comparing your phase I-to-approval ratio with the paper's.",
+      "compute": "A laptop for the analysis; BigQuery's free tier makes the extraction easier.",
+      "skills": [
+        "Python or R",
+        "SQL",
+        "Statistical genetics basics",
+        "Ontology mapping (EFO/MeSH)"
+      ],
+      "who_cares": "Vertex and Genomics, AstraZeneca and its target-discovery partners (Tempus, insitro), and any pharma deciding how much to pay for genetics-backed target lists.",
+      "risks": "Open drug-phase data (from ChEMBL) is less complete than the commercial pipeline database the paper used, so failed programmes are under-counted; measure that first by checking how many of your pairs have a recorded phase below approval."
+    },
+    {
+      "id": "safety-signal-agent-test",
+      "status": "Active",
+      "first_seen": "2026-12-09T21:55:00+00:00",
+      "updated": "2026-12-15T22:05:00+00:00",
+      "title": "Would an AI agent have caught it? Testing safety-signal detection against FDA's own quarterly signal lists",
+      "kind": "Benchmark",
+      "area": "Pharmacovigilance / development AI",
+      "difficulty": "Intermediate",
+      "question": "Given only adverse-event reports available before a given quarter, can an LLM agent (or a classic disproportionality method it is allowed to call) flag the drug–event pairs that FDA later posted as potential serious-risk signals, and how many false alarms does it raise along the way?",
+      "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked. On Dec 10 Sequoia and a16z added a $48M Series A for Tacit Labs, whose whole business is finding where general frontier models fail at drug-development steps, which makes open, leakage-controlled tests like this one more valuable, not less. On Dec 11 Delightful AI raised a $12.5M seed (Nava Ventures lead) to sell graded training environments built from failed drug programs and clinical records to frontier labs, with no benchmarks published yet; an open, time-split test like this one is the public yardstick such private environments lack. The service layer is now funded too: Harbor's $3.4M seed on Dec 14 (Core VC lead, with Commit Capital and Y Combinator) pays for agents that read trial source documents and verify captured data across six studies, so agent-generated safety and monitoring output is heading for filings whether or not anyone has measured its recall against a known answer key.",
+      "evidence": [
+        "2026-12-11-delightful-ai-seed",
+        "2026-12-09-valkai-series-c",
+        "2026-12-10-tacit-labs-series-a",
+        "2026-12-03-noah-ai-hifibio",
+        "2026-12-14-harbor-seed"
+      ],
+      "datasets": [
+        {
+          "name": "openFDA drug adverse event API (FAERS)",
+          "url": "https://open.fda.gov/apis/drug/event/",
+          "what": "Adverse-event and medication-error reports from FDA's Adverse Event Reporting System, converted to JSON with extra openFDA annotation fields, updated quarterly with a lag of three months or more",
+          "access": "Open (no licence stated on the API page)",
+          "size": null
+        },
+        {
+          "name": "FAERS data overview on openFDA",
+          "url": "https://open.fda.gov/data/faers",
+          "what": "Description of the FAERS dataset (ICH E2B format, events coded to MedDRA terms) with links to the original quarterly downloads",
+          "access": "Open (Public Domain / CC0 1.0, as stated on the page)",
+          "size": null
+        },
+        {
+          "name": "FDA quarterly lists of potential signals of serious risks / new safety information",
+          "url": "https://fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+          "what": "Quarterly tables of products and potential safety signals FDA identified from its adverse-event system, with the follow-up actions taken (for example label changes); listings back to July–September 2015, with older quarters in a linked archive. A listing means FDA is evaluating a signal, not that it found a causal link",
+          "access": "Open (US government web page)",
+          "size": null
+        },
+        {
+          "name": "AACT (ClinicalTrials.gov as a relational database)",
+          "url": "https://aact.ctti-clinicaltrials.org",
+          "what": "Protocol and results data for every ClinicalTrials.gov study in 40+ linked tables, including reported adverse events, refreshed daily; useful to check whether trial safety data already hinted at a later signal",
+          "access": "Free with registration (account needed for database credentials)",
+          "size": null
+        }
+      ],
+      "approach": [
+        "Pick 30–50 drug–event pairs from FDA's quarterly signal tables (including archived quarters) and record the quarter each was posted; this is the label set.",
+        "For each, freeze the FAERS reports available two or more quarters earlier and compute standard disproportionality scores (proportional reporting ratio, reporting odds ratio) as the baseline ranking.",
+        "Give an LLM agent the same frozen data plus tools (openFDA queries, a PRR calculator, AACT trial adverse events) and ask it to rank emerging signals for each drug; log every query.",
+        "Score both by recall of the later-listed signals at fixed false-alarm budgets and by lead time, and read a sample of the agent's false alarms to see whether they are reporting artefacts (stimulated reporting, indication confounding)."
+      ],
+      "first_milestone": "A notebook that pulls FAERS counts for 10 signals from the 2023–2024 quarterly tables, computes PRR as of two quarters before each listing, and reports how many would have ranked in the top 20 for their drug.",
+      "compute": "A laptop for the statistics; API access to an LLM (or a local open model on one GPU) for the agent runs.",
+      "skills": [
+        "Pharmacoepidemiology basics (disproportionality analysis)",
+        "Python / pandas",
+        "LLM agent tooling",
+        "Careful evaluation design (time-split, leakage control)"
+      ],
+      "who_cares": "Development-agent and model-evaluation companies such as Valkai, Noah AI and Tacit Labs, pharma safety and regulatory teams weighing whether to buy them, and regulators deciding how much agent-assisted surveillance to trust.",
+      "risks": "Leakage is the main trap: LLMs may already know of label changes from their training data, so test on signals listed after the model's cutoff or mask drug names. FDA listings are not confirmed risks, so treat them as a noisy label and report results per action type (label change versus still under review)."
+    },
+    {
+      "id": "covalent-ligandability-prediction",
+      "status": "New",
+      "first_seen": "2026-12-14T21:55:00+00:00",
+      "updated": "2026-12-14T21:55:00+00:00",
+      "title": "Can a model predict which cysteines a covalent drug can actually reach, from public chemoproteomics alone?",
+      "kind": "Benchmark",
+      "area": "Covalent chemistry / ligandability prediction",
+      "difficulty": "Intermediate",
+      "question": "Given a protein's sequence and structure, how well can a model rank its cysteines by whether a covalent fragment engages them in cells, and does structure add anything over sequence and local environment once proteins in the test set are held out entirely?",
+      "why_now": "Pharma is paying serious money for proteome-scale maps of reactive pockets rather than for design models alone. On Dec 14 Chugai licensed covalent oncology small molecules from Frontier Medicines for $20M upfront and up to $1.026B with milestones, a platform built on about seven years of chemoproteomic screening that the company has described as roughly 300M compound-protein interactions; Frontier had already licensed to AbbVie and sold FMC-220's ex-China rights to LG Chem. Bionsight's Astellas deal (Nov 19) pairs AI design with proteome-wide chemoproteomics on the same logic. The private datasets are what is being bought, so the open question is how much of that ranking is reachable from public data: CysDB collects nine published human cysteine chemoproteomics studies, and CovPDB and CovalentInDB give the structural and inhibitor side, but no public leakage-controlled benchmark says how well ligandability can be predicted from them.",
+      "evidence": [
+        "2026-12-14-chugai-frontier-medicines",
+        "2026-11-19-astellas-bionsight"
+      ],
+      "datasets": [
+        {
+          "name": "CysDB",
+          "url": "https://backuslab.shinyapps.io/cysdb",
+          "what": "Curated human cysteine chemoproteomics from nine high-coverage studies: 62,888 cysteines on 11,621 proteins, of which 9,246 on 4,404 proteins are annotated ligandable and 489 hyperreactive, with druggability, disease and structural annotations",
+          "access": "Open (no licence stated on the resource page; query results export as CSV, and the underlying supplementary tables come with the Cell Chemical Biology paper)",
+          "size": "62,888 cysteines"
+        },
+        {
+          "name": "CovPDB",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8728183",
+          "what": "Curated covalent protein-ligand complexes: 2,294 complexes from 2,261 PDB structures, 733 target proteins, 1,501 ligands, 93 warheads and 21 covalent mechanisms, downloadable as SDF, FASTA and PDB files",
+          "access": "Open (paper CC BY 4.0; the database is described as freely accessible and downloadable, with no separate data licence stated)",
+          "size": "2,294 complexes"
+        },
+        {
+          "name": "CovalentInDB 2.0",
+          "url": "http://cadd.zju.edu.cn/cidb/",
+          "what": "Covalent inhibitor database: 8,303 inhibitors against 368 targets, 3,445 cocrystal structures and 111 warhead types, with download functions on the compound pages",
+          "access": "Open (described as freely accessible; no licence stated)",
+          "size": "8,303 inhibitors"
+        }
+      ],
+      "approach": [
+        "Export CysDB's cysteine table and split it by protein, not by residue, so no protein appears in both train and test; keep the ligandable and non-ligandable labels as published and record which study each came from.",
+        "Build two baselines: amino-acid composition in a short sequence window around the cysteine, and a protein-language-model embedding of that window with a logistic head.",
+        "Add structural features from AlphaFold or PDB models (relative solvent accessibility, pocket detection, pKa estimate, local flexibility) and test whether they beat the sequence-only arm on the held-out proteins.",
+        "Check the obvious confounder: whether the model is really predicting abundance and detectability rather than reactivity, by scoring against the per-study detection counts CysDB carries.",
+        "Validate on an independent axis by asking whether predicted-ligandable cysteines are enriched among the covalent binding sites in CovPDB and CovalentInDB."
+      ],
+      "first_milestone": "Two weeks: a protein-level split of the CysDB cysteines with the sequence-window baseline scored on held-out proteins, and the abundance confounder quantified.",
+      "compute": "One mid-range GPU for the language-model embeddings; the tabular work runs on a laptop.",
+      "skills": [
+        "Python",
+        "scikit-learn / PyTorch",
+        "Protein language models",
+        "Proteomics basics",
+        "Structural bioinformatics"
+      ],
+      "who_cares": "Frontier Medicines and its licensees (Chugai, AbbVie, LG Chem), Bionsight and Astellas, and anyone deciding whether to buy proprietary chemoproteomic screening or predict from public data. A weak public ceiling is itself the argument for the private datasets.",
+      "risks": "The labels come from different screens with different probes and depths, so ligandability is partly an artifact of which study saw a cysteine at all; if the abundance check explains most of the signal, the honest result is a negative one, and it is still worth publishing."
+    },
+    {
+      "id": "human-readout-vs-animal-dili",
+      "status": "New",
+      "first_seen": "2026-12-15T22:05:00+00:00",
+      "updated": "2026-12-16T22:05:00+00:00",
+      "title": "Human-cell readouts versus rat studies: which predicts the liver-injury label better, held out by scaffold?",
+      "kind": "Benchmark",
+      "area": "Preclinical safety / human-relevant toxicology",
+      "difficulty": "Intermediate",
+      "question": "For drugs FDA has ranked by liver-injury concern, how much of that ranking can be recovered from human-cell assay panels versus rat in-vivo findings and plain chemistry, and does either source add anything once chemically similar drugs are kept out of the training set?",
+      "why_now": "Investors and companies are betting that a human-tissue readout beats the animal study, but nobody has priced how much it actually adds. On Dec 15 DeepCyte, whose machine learning reads single-cell metabolomics to name a toxicity mechanism, tied up with Xellar Biosystems, whose organ-on-chip and organoid models are scored by AI image analytics, to sell human-relevant toxicity assessment together; no terms were disclosed. Xellar had taken a strategic round of tens of millions of yuan on Nov 18. Both pitch into the same regulatory opening for new approach methodologies. The honest baseline question — how far a cheap human-cell panel gets you against decades of rat data on the same compounds — is answerable today from open data, and it is the number any buyer of these platforms should want before signing. On Dec 16 the bet got its largest cheque yet: Polyphron raised an $81.5M Series A led by Oak HC/FT, four times its September seed, to grow donor-specific human tissue in an automated foundry and train a simulator on the readouts, with cardiac tissue in production and liver, the organ this project is about, named as next. A platform raising that much to predict human liver response makes the open baseline, how far a cheap human-cell panel gets you against decades of rat data on the same compounds, the first number a buyer should ask for.",
+      "evidence": [
+        "2026-12-15-deepcyte-xellar",
+        "2026-11-18-xellar-strategic-round",
+        "2026-12-16-polyphron-series-a"
+      ],
+      "datasets": [
+        {
+          "name": "DILIrank 2.0 (FDA Liver Toxicity Knowledge Base)",
+          "url": "https://www.fda.gov/science-research/Liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-dataset",
+          "what": "FDA's reference list of drugs ranked for human drug-induced liver injury risk, built from hepatotoxicity text in approved labelling plus literature causality: 1,336 drugs in version 2.0, split into most-concern (217), less-concern (351), no-concern (414) and ambiguous (354)",
+          "access": "Open (US government page; no licence stated, and FDA asks downloaders to email its NCTR bioinformatics support)",
+          "size": "1,336 drugs"
+        },
+        {
+          "name": "Tox21 assay data (NCATS open data)",
+          "url": "https://opendata.ncats.nih.gov/public/tox21/assay/data",
+          "what": "Per-assay, per-plate quantitative high-throughput screening results for the Tox21 10K library across dozens of human-cell assays — nuclear receptors (AR, ER, PPAR, PXR, CAR and others), stress and signalling reporters (p53, ARE, HSE, NFκB), cytochrome P450s, hERG, and viability and mitochondrial-toxicity readouts — distributed as about 130 ZIP archives with a library info file",
+          "access": "Open (no licence stated on the directory page)",
+          "size": "~130 archives; one combined all.zip"
+        },
+        {
+          "name": "Open TG-GATEs",
+          "url": "https://dbarchive.biosciencedbc.jp/en/open-tggates/desc.html",
+          "what": "Toxicogenomics database for 170 compounds: Affymetrix microarray expression from rat liver and kidney and from rat and human primary hepatocytes, as CEL files linked to phenotype data including recorded pathological findings, searchable by compound or finding",
+          "access": "Open (CC BY-SA)",
+          "size": "170 compounds across in-vivo and in-vitro arms"
+        }
+      ],
+      "approach": [
+        "Join the three sources on compound identity (InChIKey where possible, names as a fallback) and report honestly how many drugs survive the join — the overlap, not the model, decides what this study can say.",
+        "Build three feature sets for the same drugs: human-cell assay activity from Tox21, rat liver findings and expression from Open TG-GATEs, and a chemistry-only baseline (fingerprints plus simple physicochemical properties).",
+        "Split by Bemis–Murcko scaffold so that chemically similar drugs never straddle train and test, then fit the same simple classifier (regularised logistic regression or gradient boosting) on each feature set and on their combinations, predicting most-concern versus no-concern.",
+        "Report AUROC and precision at a fixed alert rate per feature set, with confidence intervals from repeated scaffold splits, and check whether human-cell or rat features add anything over chemistry alone.",
+        "Read the disagreements: list the drugs each source gets wrong and look for a pattern (dose and exposure, immune-mediated injury, metabolite-driven toxicity) — that list is the real finding."
+      ],
+      "first_milestone": "Two weeks: a reproducible table of how many DILIrank drugs have Tox21 activity data and how many have Open TG-GATEs rat data, plus a chemistry-only baseline AUROC on scaffold-split most-concern versus no-concern, as the number everything else must beat.",
+      "compute": "A laptop. The Tox21 archives and CEL files need tens of gigabytes of disk; no GPU required.",
+      "skills": [
+        "Python / pandas",
+        "RDKit (fingerprints, scaffold splits)",
+        "Microarray processing basics",
+        "Careful benchmark design"
+      ],
+      "who_cares": "Human-relevant toxicology platforms (DeepCyte, Xellar, organ-chip makers), pharma preclinical safety groups deciding what to buy, and regulators weighing new approach methodologies against animal studies.",
+      "risks": "The compound overlap between the three sources may be too small for a confident answer; check that first, before any modelling. DILIrank labels come from drug labelling, so they reflect human exposure and reporting history as much as intrinsic liability, and the no-concern class is enriched for drugs given at low doses. Report dose and exposure alongside the predictions rather than pretending the label is a clean chemical property."
     }
-   ],
-   "approach": [
-    "Fix the evaluation first: hold out whole perturbations and, separately, a whole cell line; score with differential-expression overlap and correlation of predicted vs. observed shifts on the top changed genes.",
-    "Build two baselines: the mean perturbation effect, and a linear model on gene embeddings (e.g. from gene co-expression).",
-    "Train one mid-size learned model (a fine-tuned single-cell foundation model, a published perturbation model, or DeepMind's open CellGemma) at 1%, 3%, 10%, 30% and 100% of the training cells and perturbations.",
-    "Plot accuracy against data size for each split, and compare where the curves cross the baselines."
-   ],
-   "first_milestone": "Two weeks: reproduce the mean-baseline result on Replogle K562 with your evaluation code, and write down the gap a learned model has to close.",
-   "compute": "One 24–48 GB GPU is enough for the Replogle work; stream or subset Tahoe rather than downloading all of it.",
-   "skills": [
-    "Python",
-    "scanpy / AnnData",
-    "PyTorch",
-    "Single-cell basics"
-   ],
-   "who_cares": "Biohub and its partners, the Cascade pharma members, Etcelera, and every startup selling a proprietary atlas. A clear scaling answer tells them whether more cells or better models is the bottleneck.",
-   "risks": "Metrics in this field are disputed; publish the evaluation code and report several metrics so the result is not an artifact of one score."
-  },
-  {
-   "id": "rat-toxpath-benchmark",
-   "status": "Retired",
-   "first_seen": "2026-11-06T14:40:00+00:00",
-   "updated": "2026-12-13T13:46:00+00:00",
-   "title": "Can AI read preclinical tox slides? An open rat liver and kidney benchmark",
-   "kind": "Benchmark",
-   "area": "Preclinical safety / digital pathology",
-   "difficulty": "Intermediate",
-   "question": "Do pathology foundation models trained mostly on human tissue transfer to rat tox studies, and can they flag findings for compounds they have never seen?",
-   "why_now": "AstraZeneca signed Tremont AI to speed up preclinical toxicology-pathology reads, a step that sits right before every IND. There is no widely used open benchmark for this, but Japan's Open TG-GATEs project released more than 53,000 rat liver and kidney slides covering 160 compounds, with recorded findings.",
-   "evidence": [
-    "2026-10-28-astrazeneca-tremont-ai",
-    "2026-10-28-formation-bio-600m-fund"
-   ],
-   "datasets": [
-    {
-     "name": "Open TG-GATEs Pathological Image Database",
-     "url": "https://dbarchive.biosciencedbc.jp/en/open-tggates-pathological-images/desc.html",
-     "what": "More than 53,000 whole-slide images of rat liver and kidney from 160 compounds, viewable alongside the recorded pathology findings",
-     "access": "Open (CC BY-SA)",
-     "size": "Large; start with one organ and a few dozen compounds"
-    },
-    {
-     "name": "Open TG-GATEs (main database)",
-     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4384023/",
-     "what": "The paper describing the matching gene expression, dose and time-course data, so morphology can be linked to transcriptomics",
-     "access": "Open",
-     "size": "Varies"
-    }
-   ],
-   "approach": [
-    "Pick liver, a handful of common findings (e.g. necrosis, hypertrophy, vacuolation) and a compound split where test compounds never appear in training.",
-    "Tile slides and extract features with two or three open pathology foundation models, plus an ImageNet model as a control.",
-    "Train attention-based multiple-instance learning per finding; report AUROC on held-out compounds and dose levels.",
-    "Stretch: predict the matching gene expression signature from the slide, or vice versa."
-   ],
-   "first_milestone": "Two weeks: download 200 liver slides from 10 compounds, tile them, and get a first feature-plus-MIL baseline for one finding.",
-   "compute": "Feature extraction is the heavy step: one GPU, several days, with a few TB of scratch disk.",
-   "skills": [
-    "Python",
-    "Whole-slide image tooling (OpenSlide)",
-    "PyTorch",
-    "Some pathology input"
-   ],
-   "who_cares": "AstraZeneca and Tremont AI, CROs that run GLP tox studies, and AI drug developers moving assets into the clinic (Formation Bio, Biossil).",
-   "risks": "Findings were recorded by different pathologists over many years; check label consistency on a sample before trusting the numbers.",
-   "retired_reason": "Its only supporting deal (AstraZeneca–Tremont AI, Oct 28) aged out of the 45-day window and no preclinical toxicology-pathology AI deal has followed in over five weeks."
-  },
-  {
-   "id": "als-digital-twin-control-arm",
-   "status": "Active",
-   "first_seen": "2026-11-06T14:40:00+00:00",
-   "updated": "2026-12-02T21:57:00+00:00",
-   "title": "How many placebo patients can a digital twin replace? A test on past ALS trials",
-   "kind": "Research project",
-   "area": "Clinical trial AI / synthetic control arms",
-   "difficulty": "Intermediate",
-   "question": "If you train a disease-progression model on placebo arms from older ALS trials, how much does adjusting for its predictions shrink the sample size a new trial needs, without biasing the treatment effect?",
-   "why_now": "Trial-stage AI is drawing money and partners: Boehringer is testing Microsoft's digital patient twins and synthetic control arms, AstraZeneca and Oracle are working on AI-driven recruitment, Atlas Bio raised a $10M seed to simulate Phase II trials, Formation Bio raised $600M to run drugs through an AI-native development platform, and on Nov 12 Unlearn began modelling untreated outcomes for Structure Therapeutics' oral GLP-1 extension study. On Nov 12 Orakl Oncology raised a $34M Series A to forecast cancer-trial outcomes from tumour organoids and patient records, which makes the Project Data Sphere oncology repeat of this analysis more relevant. The open question for all of them is how many patients a model can stand in for, measured on real trials. On Dec 2 BostonGene raised a $90M Series B-2 for an engine that simulates tumour and immune responses to plan Phase Ib and expansion cohorts, the biggest venture bet yet on simulating patients rather than molecules, which raises the value of an honest, public test of how far such models can stand in for real patients.",
-   "evidence": [
-    "2026-10-24-boehringer-microsoft-twins",
-    "2026-10-27-atlas-bio-seed",
-    "2026-10-20-astrazeneca-oracle-trials",
-    "2026-10-28-formation-bio-600m-fund",
-    "2026-11-12-unlearn-structure-twins",
-    "2026-11-12-orakl-oncology-series-a",
-    "2026-12-02-bostongene-series-b2"
-   ],
-   "datasets": [
-    {
-     "name": "PRO-ACT (Pooled Resource Open-Access ALS Clinical Trials)",
-     "url": "https://ncri1.partners.org/proact",
-     "what": "Pooled patient-level data from many completed ALS trials: ALSFRS-R scores over time, vitals, labs, demographics and treatment arm",
-     "access": "Free with registration and a data-use agreement",
-     "size": "13,717 anonymized patient records from 44 Phase II/III trials"
-    },
-    {
-     "name": "Project Data Sphere",
-     "url": "https://www.projectdatasphere.org/",
-     "what": "Shared patient-level oncology trial data, mostly comparator arms, for repeating the analysis in cancer",
-     "access": "Free with registration",
-     "size": "Small (tabular)"
-    }
-   ],
-   "approach": [
-    "Split by trial, not by patient: train on placebo arms from some trials and test on placebo arms from trials the model never saw.",
-    "Predict each patient's ALSFRS-R slope from baseline data with a few model types (mixed effects, gradient boosting, a small sequence model).",
-    "Use the prediction as a prognostic covariate in the primary analysis (the PROCOVA-style approach) and compute the variance reduction, which translates into equivalent patients saved.",
-    "Check type I error by re-running on placebo-vs-placebo comparisons."
-   ],
-   "first_milestone": "Two weeks: get PRO-ACT access, rebuild a standard ALSFRS-R slope model, and report its error on one held-out trial.",
-   "compute": "A laptop is enough.",
-   "skills": [
-    "Python or R",
-    "Biostatistics (ANCOVA, mixed models)",
-    "Clinical trial basics"
-   ],
-   "who_cares": "Microsoft and Boehringer, AstraZeneca, Atlas Bio, Formation Bio, Unlearn, Orakl Oncology and obesity developers such as Structure Therapeutics, and rare-disease sponsors who struggle to recruit placebo patients.",
-   "risks": "Older trials used different inclusion rules than current ones; report how performance changes with trial era."
-  },
-  {
-   "id": "binder-metrics-audit",
-   "status": "Active",
-   "first_seen": "2026-11-06T14:40:00+00:00",
-   "updated": "2026-12-11T22:05:00+00:00",
-   "title": "Do in-silico confidence scores predict which designed binders actually bind?",
-   "kind": "Analysis",
-   "area": "Protein and antibody design",
-   "difficulty": "Starter",
-   "question": "Across hundreds of community-designed binders that were tested in a lab, which computed scores (interface confidence, pLDDT, energy terms, sequence novelty) predict binding and expression, and how much do they add over each other?",
-   "why_now": "Pharma, and now venture firms, are licensing design models as standard tools: Roche and GSK signed Chai, UCB signed Cradle and, on Nov 17, argenx widened its Cradle licence to more antibody programs after a first phase of lead optimisation, Astellas licensed AI Proteins' miniproteins, and on Nov 6 Third Rock committed up to about $2.16B to Beijing's Funnel Biosciences, which claims zero-shot picomolar antibodies without lab affinity maturation. All of them pick which designs to make using computed scores, and claims like Funnel's are only as good as those scores. Adaptyv Bio's open EGFR binder competitions released designs with lab measurements, and Cradle won one of the rounds, so the data comes from the same kind of tools these deals pay for. On Nov 18 Boltz raised a $110M Series A led by Bessemer to sell paid protein and small-molecule design models (BoltzProt-1, BoltzMol-1) to Pfizer, GSK, Takeda and BMS, so another large funding round now rests on computed design scores being trustworthy. On Dec 1 Lilly signed Biolojic Design (undisclosed upfront and equity, milestones that may pass $1B) for AI-designed multispecific antibodies whose arms switch between two targets, a harder design problem in which picking what to make from computed scores matters even more. On Dec 8 Gilead signed Chai Discovery to use its Chai-3 antibody models across early research, after a lab test in which Gilead chose the targets and epitopes and got high-affinity binders, some picomolar; Gilead now joins Roche and GSK in relying on a vendor's computed scores to decide which designs to make, with no terms disclosed. On Dec 10 AbbVie signed Latent Labs for its antibody design models plus AbbVie-only versions, terms undisclosed, after testing earlier Latent designs in its own lab; Latent's new Latent-X3 is pitched on designing selectivity in from the start, so the question now extends from which scores predict binding to which predict binding one target and not its near-identical neighbour. On Dec 10 Lundbeck signed Converge Bio (terms undisclosed) to optimize antibody leads for affinity, humanization, cross-reactivity and developability in sub-six-week design-and-test cycles; optimization rounds pick only a few variants to make from computed scores, so knowing which scores track measured binding matters as much there as for de novo design.",
-   "evidence": [
-    "2026-12-10-lundbeck-converge-bio",
-    "2026-12-10-abbvie-latent-labs",
-    "2026-12-08-gilead-chai",
-    "2026-12-01-lilly-biolojic",
-    "2026-11-17-argenx-cradle-expansion",
-    "2026-11-06-third-rock-funnel",
-    "2026-11-05-roche-chai",
-    "2026-11-04-ucb-cradle",
-    "2026-10-09-gsk-chai",
-    "2026-10-21-astellas-ai-proteins",
-    "2026-11-18-boltz-series-a"
-   ],
-   "datasets": [
-    {
-     "name": "Adaptyv EGFR binder competition, round 2",
-     "url": "https://github.com/adaptyvbio/egfr_competition_2",
-     "what": "Round 2 results: processed binding-affinity data, kinetic curves, an EGF-blocking neutralisation assay, AlphaFold2 predicted structures, protein-language-model embeddings and DE-STRESS property tables",
-     "access": "Open (data ODbL, code Apache 2.0)",
-     "size": "400 selected designs"
-    },
-    {
-     "name": "Adaptyv EGFR binder competition, round 1",
-     "url": "https://github.com/adaptyvbio/egfr_competition_1",
-     "what": "The first round of the same competition, a second independent test set if its lab results line up with round 2",
-     "access": "Open (data ODbL, code Apache 2.0)",
-     "size": "See repo"
-    },
-    {
-     "name": "Crowdsourced Protein Design: lessons from the Adaptyv EGFR competition",
-     "url": "https://www.biorxiv.org/content/10.1101/2025.04.17.648362.abstract",
-     "what": "The organisers' write-up, useful for understanding how the designs were selected and measured",
-     "access": "Open",
-     "size": "Paper"
-    }
-   ],
-   "approach": [
-    "Assemble one table per round: sequence, design method, binding call or KD, expression.",
-    "Recompute a consistent set of scores for every design with one or two open structure predictors, so the scores are comparable across teams.",
-    "Measure how well each score ranks binders (AUROC, precision in the top 10%), then fit a simple combined model and test it from round 1 to round 2.",
-    "Report which scores carry real signal and which are redundant."
-   ],
-   "first_milestone": "Two weeks: a clean merged table for round 2 with the competition's own metrics, and a first AUROC per metric.",
-   "compute": "One GPU for re-running structure prediction on a few hundred complexes.",
-   "skills": [
-    "Python",
-    "Basic structural biology",
-    "Running AlphaFold-class models"
-   ],
-   "who_cares": "Chai, Cradle, Generate, AI Proteins, BigHat, Funnel, Biolojic and their pharma and venture partners, all of whom choose what to synthesise from these scores.",
-   "risks": "One target (EGFR) may not generalise; say so, and add other public design-plus-assay sets if you find them."
-  },
-  {
-   "id": "small-budget-self-driving-lab",
-   "status": "Active",
-   "first_seen": "2026-11-06T14:40:00+00:00",
-   "updated": "2026-12-09T13:55:00+00:00",
-   "title": "A self-driving loop on a benchtop robot: what works when you can only run 96 samples a round?",
-   "kind": "Lab project",
-   "area": "Lab automation / active learning",
-   "difficulty": "Ambitious",
-   "question": "Which active-learning strategies reach a target fastest when each round is small (8–96 samples) and noisy, and can a $10K-class liquid handler run the loop on its own?",
-   "why_now": "Money is flowing to the make-and-test layer: Opentrons raised a $40M Series E for AI-driven benchtop robots, Warp launched with $215M for automated chemistry, Multiply Labs raised $75M for robotic manufacturing, Danaher is building NVIDIA AI into its instruments, and Xaira introduced X-Automate. Most published closed-loop work assumes big robots and big batches; small academic labs need to know what works at their scale. On Nov 10 Mitsui Chemicals invested in iORGANBIO, which runs a closed loop of AI, single-cell readouts and robots to make human cells and organoids, and will co-develop culture conditions with it. That is exactly the small-batch optimisation problem this project tests, and it fits a benchtop robot. On Nov 19 Beijing's MegaRobo raised nearly $200M, led by Oman's sovereign fund, for robotic labs that run screening experiments around the clock as an AI data source; the money is going to large automated facilities, which makes a careful test of what works at benchtop scale more useful to the many labs that cannot buy one. Capable's $38M seed (Oct 16) is the same bet at seed stage: a startup building its own lab so each batch of AI-designed peptides is tested fast enough to steer the next, which raises the question this project asks of how small and how quick a loop can be and still learn. On Nov 27 Liying Bio raised more than RMB 100M (Series A+) on the claim that its AI design plus cell-free expression loop lifted validated sequences from about 200 to 20,000 a month, and on Nov 30 Chemistry's $500M second fund named drug discovery as part of physical AI, so investors are paying for loop throughput. On Dec 2 Novo Nordisk opened a $250M Waltham facility built around an autonomous lab running around the clock, which shows big pharma building the loop in-house at scale and leaves the small-batch, benchtop version of the question open for academic labs. On Dec 8 Bristol Myers Squibb signed Medra to run AI-planned robotic protein expression, purification and analytics across its discovery teams, so pharma is now paying for closed-loop capacity as a service; a public result on how small a loop can be and still learn tells labs which tasks are worth renting and which a benchtop robot can handle.",
-   "evidence": [
-    "2026-10-29-opentrons-series-e",
-    "2026-10-22-warp-sciences-launch",
-    "2026-10-07-multiply-labs-series-b",
-    "2026-10-15-danaher-nvidia-autonomous-lab",
-    "2026-10-23-xaira-x-automate",
-    "2026-11-10-iorganbio-mitsui",
-    "2026-11-19-megarobo-funding",
-    "2026-10-16-capable-seed",
-    "2026-11-27-liying-bio-series-a-plus",
-    "2026-12-02-novo-waltham-ai-lab",
-    "2026-12-08-medra-bms"
-   ],
-   "datasets": [
-    {
-     "name": "ProteinGym",
-     "url": "https://github.com/OATML-Markslab/ProteinGym",
-     "what": "Deep mutational scanning benchmark: 217 substitution and 74 indel assays with measured fitness per variant, ideal for simulating active-learning campaigns before touching the robot",
-     "access": "Open (MIT)",
-     "size": "217 substitution + 74 indel DMS assays"
-    },
-    {
-     "name": "FLIP (Fitness Landscape Inference for Proteins)",
-     "url": "https://github.com/J-SNACKKB/FLIP",
-     "what": "Protein fitness splits designed to test generalisation, as a second simulation set",
-     "access": "Open (AFL-3.0)",
-     "size": null
-    }
-   ],
-   "approach": [
-    "Simulate first: on ProteinGym assays, compare random sampling, greedy, upper-confidence-bound and Thompson sampling with protein language model embeddings, at batch sizes of 8, 24 and 96 with added measurement noise.",
-    "Pick the best strategy for small, noisy batches.",
-    "Build the real loop on an Opentrons robot with a cheap plate-reader readout, such as optimising a cell-free expression or enzyme assay buffer, with the model choosing each next plate.",
-    "Compare rounds-to-target against a random or grid-search control run on the same robot."
-   ],
-   "first_milestone": "Two weeks: the simulation study on 10 ProteinGym assays, with a plot of rounds-to-top-1% for each strategy and batch size.",
-   "compute": "CPU or one GPU for the simulations; a liquid handler and plate reader for the wet-lab phase.",
-   "skills": [
-    "Python",
-    "Bayesian optimisation",
-    "Opentrons Python API",
-    "Assay development"
-   ],
-   "who_cares": "Opentrons and other benchtop robot makers, core facilities, and the automation-focused startups above, who want evidence that closed loops pay off in ordinary labs.",
-   "risks": "The wet-lab phase depends on a robust, cheap assay; pick one with low plate-to-plate variation before automating it."
-  },
-  {
-   "id": "shelved-drug-rescue-scan",
-   "status": "Active",
-   "first_seen": "2026-11-06T14:40:00+00:00",
-   "updated": "2026-12-03T21:55:00+00:00",
-   "title": "Shelf scan: which stopped trials were dropped for business reasons but have strong biology?",
-   "kind": "Dataset build",
-   "area": "Drug repurposing / clinical assets",
-   "difficulty": "Starter",
-   "question": "Among Phase 1–2 trials that were stopped early, which were stopped for funding or strategy rather than safety or efficacy, and which of those hit targets with strong human genetic support?",
-   "why_now": "Buying shelved drugs has become an AI business model. Biossil raised $153M in a round led by OpenAI's startup fund and has started buying paused assets (Theriva's transplant-gut enzyme for $350K upfront), and Formation Bio raised a $600M fund to buy and develop Phase 1–2 drugs. Published analyses have found that drugs aimed at genetically supported targets succeed more often. A public, ranked list of rescue candidates does not exist. A related route appeared on Nov 12: Prolong is funding a Phase 2a of PP-007, an oxygen carrier already tested in more than 300 people, in ME/CFS patients that ChronicleBio's multi-omic models place in a matching subtype. Matching existing assets to biologically defined patient groups is the same scan run from the patient side. A Chinese version appeared on Nov 16: Qiming's RMB 40M seed for CataX AI, which plans to license preclinical and early clinical assets and run them to proof of concept with AI agents, is another buyer that needs exactly this kind of ranked candidate list. Indication choice is now being sold as an agent service: on Dec 3 HiFiBiO hired Noah AI to rank candidate indications for two programs before Phase 1/2, so an open, testable ranking method has a direct commercial comparison.",
-   "evidence": [
-    "2026-11-02-biossil-theriva-enzymes",
-    "2026-10-28-formation-bio-600m-fund",
-    "2026-11-12-chroniclebio-prolong",
-    "2026-11-16-catax-ai-seed",
-    "2026-12-03-noah-ai-hifibio"
-   ],
-   "datasets": [
-    {
-     "name": "AACT (ClinicalTrials.gov as a database)",
-     "url": "https://aact.ctti-clinicaltrials.org/",
-     "what": "Every ClinicalTrials.gov record in Postgres or flat files, including overall status and the free-text reason a trial was stopped",
-     "access": "Free; registration for the cloud database",
-     "size": "A few GB"
-    },
-    {
-     "name": "Open Targets Platform downloads",
-     "url": "https://platform.opentargets.org/downloads",
-     "what": "Target–disease association scores, with genetic evidence broken out, plus known drugs and their targets",
-     "access": "Open",
-     "size": "Tens of GB in full; the association tables are much smaller"
-    },
-    {
-     "name": "ChEMBL",
-     "url": "https://www.ebi.ac.uk/chembl/",
-     "what": "Drug mechanisms and targets to link trial interventions to the genes they hit",
-     "access": "Open",
-     "size": "A few GB"
-    }
-   ],
-   "approach": [
-    "Pull terminated, suspended and withdrawn interventional drug trials from AACT, Phase 1 to Phase 2/3.",
-    "Classify each stop reason into business or funding, safety, efficacy, enrollment, or other, using an LLM, and check it against 300 trials you label by hand.",
-    "Map interventions to targets through ChEMBL and pull genetic support for the trial's indication from Open Targets.",
-    "Rank the business-stopped, genetically supported programs and check whether any were later restarted or licensed, as a sanity test."
-   ],
-   "first_milestone": "Two weeks: the classified list of stopped trials with your hand-label accuracy, and the first 50 ranked candidates.",
-   "compute": "A laptop plus modest LLM API use.",
-   "skills": [
-    "SQL",
-    "Python",
-    "LLM prompting and evaluation",
-    "Pharmacology basics"
-   ],
-   "who_cares": "Biossil, Formation Bio, OpenAI's startup fund, and pharma business-development teams looking to out-license or rescue assets.",
-   "risks": "Stop reasons are often vague or missing, and owners may hold the rights tightly; treat the output as a lead list, not a buy list."
-  },
-  {
-   "id": "dynamics-vs-static-affinity",
-   "status": "Active",
-   "first_seen": "2026-11-06T21:49:14+00:00",
-   "updated": "2026-12-02T13:55:00+00:00",
-   "title": "Does molecular-dynamics information beat a single static structure for predicting ligand binding?",
-   "kind": "Research project",
-   "area": "Physics-based simulation + ML / small-molecule design",
-   "difficulty": "Intermediate",
-   "question": "For protein–ligand complexes with measured affinities, do features or embeddings learned from MD trajectories improve affinity and pose-stability prediction over models that see only one crystal structure, and on which kinds of targets (flexible pockets, cryptic sites) does the gain show up?",
-   "why_now": "Investors backed three physics-first or protein-motion chemistry companies in under a week: Potential Sciences' eight-figure seed (Nov 5), co-led by the UK's Sovereign AI fund, to train models on GPU-run quantum chemistry; Fathom Therapeutics, whose Microcosmos platform simulates protein motion and which added Kos to a $55M Series A that also includes Lilly Ventures (Nov 6); and PsiThera's $25M (Nov 10), with AbbVie Ventures joining, for oral immune drugs found by modelling how proteins flex to open short-lived pockets. All three pitch dynamics as the fix for static-structure models, but there is little open, leakage-controlled evidence on when it actually helps. On Nov 17 Isomorphic Labs closed a $5B Series C partly to mature its structure-based IsoDDE design engine, so the static-structure side of this comparison now carries the largest private bet in the field; an open test of where dynamics adds signal is worth more, not less. Boltz's $110M Series A (Nov 18), whose Boltz-2 model predicts affinity jointly with a single co-folded structure, adds a second well-funded static-structure approach to compare against. On Nov 19 Merck hired Isomorphic to run IsoDDE on Merck's own data for an oncology small-molecule target, upfront undisclosed, so pharma is now paying for static-structure design on its proprietary chemistry; an open, leakage-controlled test of when dynamics helps would tell buyers like Merck what they are not getting. On Nov 24 Leash Biosciences raised $11M to sell its in-house binding measurements (more than 44 billion across nearly 1,000 targets) as training and test environments for AI models, so measured binding data at scale is becoming a product in its own right; a clear answer on when dynamics features add signal over static structures would tell such data sellers and their buyers which inputs matter. On Dec 2 two more deals widened the comparison: Talus Bio raised $14M for Ptarmigan-1, which predicts binding from sequence alone with no structure at all, aimed at disordered proteins, and Gilead expanded its Genesis Molecular AI deal to five targets ($25M upfront, up to $1.3B) for a platform that mixes generative AI with physics. A three-way test (sequence-only, single static structure, MD-informed) on the same leakage-controlled split would show which input each kind of target actually needs.",
-   "evidence": [
-    "2026-11-10-psithera-financing",
-    "2026-11-06-fathom-series-a-kos",
-    "2026-11-05-potential-sciences-seed",
-    "2026-10-08-isomorphic-series-c-talks",
-    "2026-11-18-boltz-series-a",
-    "2026-11-19-merck-isomorphic",
-    "2026-11-24-leash-bio-financing",
-    "2026-12-02-talus-bio-financing",
-    "2026-12-02-gilead-genesis-expansion"
-   ],
-   "datasets": [
-    {
-     "name": "MISATO",
-     "url": "https://zenodo.org/record/7711953",
-     "what": "Almost 20,000 experimental protein–ligand complexes with MD traces in explicit water plus semi-empirical quantum-mechanics refinement and electronic-property files",
-     "access": "Open (CC BY 4.0)",
-     "size": "About 193 GB (MD file about 133 GB)"
-    },
-    {
-     "name": "PLINDER",
-     "url": "https://pypi.org/project/plinder/",
-     "what": "More than 400k protein–ligand systems with leakage-reducing train/val/test splits stratified by novel ligand, pocket or protein, linked apo chains and an evaluation harness; installs with pip",
-     "access": "Open (Apache 2.0 for PLINDER-curated data; BindingDB parts CC BY 4.0, ChEMBL parts CC BY-SA 4.0)",
-     "size": "400k+ systems"
-    },
-    {
-     "name": "mdCATH",
-     "url": "https://huggingface.co/datasets/compsciencelab/mdCATH",
-     "what": "All-atom MD of 5,398 CATH protein domains, five replicas at five temperatures (320–450 K), 134,950 trajectories, for pretraining a dynamics-aware protein encoder",
-     "access": "Open (CC BY 4.0)",
-     "size": "About 3.3 TB in the dataset-size table (the page sidebar shows 3.61 TB)"
-    }
-   ],
-   "approach": [
-    "Download MISATO's structure and affinity subset (skip the full 133 GB MD file at first), map each complex to its PLINDER system, and keep only test complexes that fall in PLINDER's novel-pocket or novel-protein splits.",
-    "Train a static baseline (a graph network on the single structure) and a dynamics model that pools features over MISATO MD frames (pocket RMSF, contact persistence, frame-averaged embeddings).",
-    "Compare on the leakage-controlled split, then stratify the gain by pocket flexibility measured from the trajectories.",
-    "Add a sequence-only baseline (protein language-model embedding plus ligand fingerprint, no structure) so the comparison has three arms, and check whether its gap to the structure models shrinks on the most flexible pockets.",
-    "Optionally pretrain the protein encoder on mdCATH and test whether that transfers without per-complex MD."
-   ],
-   "first_milestone": "Two weeks: a joined MISATO–PLINDER table with a split assignment for each complex and a static-structure baseline score on the novel-pocket test set.",
-   "compute": "One 24–48 GB GPU and about 0.5 TB of disk for MISATO; mdCATH pretraining needs multi-GPU time and several TB, so leave it for later.",
-   "skills": [
-    "Python",
-    "PyTorch / graph neural networks",
-    "MD analysis (MDAnalysis or mdtraj)",
-    "Structural biology basics"
-   ],
-   "who_cares": "Fathom, Potential Sciences, PsiThera and other physics-plus-AI shops, their pharma backers (Lilly Ventures in Fathom, AbbVie Ventures in PsiThera), and structure-model builders such as Isomorphic and Chai deciding whether to add dynamics. Sequence-first and hybrid designers such as Talus Bio and Genesis Molecular AI, and their pharma partners, would also want the answer.",
-   "risks": "MISATO's trajectories may be too short to sample slow pocket motions, and its affinity labels are a subset of the complexes; check first how many complexes have both MD and a measured affinity after the PLINDER split filter."
-  },
-  {
-   "id": "cyclic-peptide-permeability",
-   "status": "Active",
-   "first_seen": "2026-11-10T13:58:23+00:00",
-   "updated": "2026-12-07T13:52:00+00:00",
-   "title": "Will it get into the cell? Permeability prediction for cyclic peptides tested on unseen chemistry",
-   "kind": "Benchmark",
-   "area": "Macrocyclic peptides / ADME prediction",
-   "difficulty": "Starter",
-   "question": "How far do cyclic-peptide permeability models fall when the test peptides come from scaffolds and source papers the model never saw, and does conformer information beat plain 2D descriptors once the split is honest?",
-   "why_now": "argenx agreed on Nov 9 to pay $550M in cash, up to about $1.15B, for Unnatural Products, whose machine-learning-guided macrocyclic peptides are meant to work as pills, and in October Zealand paid Generate $30M upfront of about $1.2B for AI-designed obesity proteins. Crossing the membrane is the main obstacle for oral and intracellular peptide drugs, and published models are mostly scored on random or diversity-based splits rather than on new chemical series, so the reported accuracy may not survive the way these companies would actually use it. A third signal on Nov 11: Boltz, the open structure-model company, said it is training the ADMET models in its BoltzMol-1 product on Excelra's curated GOSTAR measurements, including Caco-2 permeability, and claims gains on unfamiliar chemistry. That is the same out-of-distribution test this project runs, but on small molecules and with a commercial dataset; an open, honest-split result on peptides would show whether such claims carry over. A fourth signal on Nov 13: Hansoh signed Hong Kong spin-off AilsynBio, for up to RMB317M plus royalties, to find oral cyclic peptides with AI, so two buyers in one week are paying for exactly the class where permeability decides success.",
-   "evidence": [
-    "2026-11-09-argenx-unnatural-products",
-    "2026-10-13-zealand-generate",
-    "2026-11-11-excelra-boltz-gostar",
-    "2026-11-13-hansoh-ailsynbio"
-   ],
-   "datasets": [
-    {
-     "name": "CycPeptMPDB",
-     "url": "http://cycpeptmpdb.com/",
-     "what": "Membrane permeability values for 7,334 structurally varied cyclic peptides gathered from more than 40 papers and pharmaceutical patents, each with physical parameters such as lipophilicity, a computed most-likely 3D conformation and a HELM structure string; the platform offers search, visualisation and download, per the Institute of Science Tokyo announcement of the database",
-     "access": "Open web database (no licence stated on the announcement page)",
-     "size": "7,334 peptides"
-    },
-    {
-     "name": "LiteFold/CycPepMPDB (Hugging Face)",
-     "url": "https://huggingface.co/datasets/LiteFold/CycPepMPDB",
-     "what": "A tabular Parquet dataset repo tagged cycpeptmpdb, whose latest commit is described as a normalised Parquet train/test table; useful as a ready-to-load mirror, but check it against the source database before trusting it, since the repo page does not state its provenance",
-     "access": "Free download (licence listed only as 'other')",
-     "size": "Listed in the 1K to 10K rows band"
-    }
-   ],
-   "approach": [
-    "Rebuild the published baseline first: take the PAMPA subset of CycPeptMPDB and reproduce a simple descriptor model (random forest or SVM on 2D plus 3D descriptors), which the CycPeptMP paper reports at around 0.42 MAE on its own diversity-based test split, so you know your pipeline is sane.",
-    "Then re-split the same data by source publication and by scaffold, so no peptide series appears in both training and test, and re-score the same models.",
-    "Add a conformer-aware model (3D descriptors or a graph model over the computed conformation) and ask whether its advantage survives the harder splits.",
-    "Report the error gap between split types per metric, and publish the split files so others can reuse them.",
-    "Optional extension: check calibration, i.e. whether predicted uncertainty actually flags the series the model gets wrong, which is what a design team needs."
-   ],
-   "first_milestone": "Two weeks: the PAMPA baseline reproduced, plus the same model scored on a leave-one-publication-out split, with one plot of the accuracy drop.",
-   "compute": "A laptop is enough for descriptor models; one GPU if you add a graph or conformer network.",
-   "skills": [
-    "Python",
-    "RDKit",
-    "scikit-learn",
-    "Peptide chemistry basics"
-   ],
-   "who_cares": "argenx and Unnatural Products, Generate and Zealand, and every team designing macrocycles or oral peptides, all of whom need to know whether a permeability model generalises to the series they are about to make.",
-   "risks": "The database pools assays from many papers, so measurement differences between labs can masquerade as a generalisation gap; restrict to one assay type first and report how many peptides survive that filter."
-  },
-  {
-   "id": "genetic-support-target-score",
-   "status": "Active",
-   "first_seen": "2026-11-20T14:05:00+00:00",
-   "updated": "2026-12-02T21:57:00+00:00",
-   "title": "Rebuild a genetic-support score for drug targets from open data and test whether it still predicts clinical progress",
-   "kind": "Analysis",
-   "area": "Human genetics / target prioritisation",
-   "difficulty": "Intermediate",
-   "question": "Using only open genetic association data, how much of the published link between genetic support and a target–indication pair's clinical success can be reproduced, and does it hold for indications and target classes the original analysis covered thinly?",
-   "why_now": "On Nov 18 Vertex extended Genomics' genetics-led target platform for four more years at up to more than $220M plus royalties, and AstraZeneca renewed Tempus AI's oncology data and model access for 2027–2031 at about $200M in fees; in October AstraZeneca also paid insitro $40M upfront for AI target discovery. Pharma is paying recurring sums for evidence that a target is causal in humans, so an open, reproducible estimate of how much genetic support is worth, and where it breaks down, is directly useful to the people signing these contracts. On Dec 2 an unnamed top-15 drugmaker also started a paid pilot with BullFrog AI to rank causal drivers of inflammatory disease from transcriptomic data, a reminder that pharma keeps paying several vendors for target-ranking claims that are rarely checked against open benchmarks.",
-   "evidence": [
-    "2026-11-18-vertex-genomics-extension",
-    "2026-11-18-astrazeneca-tempus-renewal",
-    "2026-10-15-astrazeneca-insitro",
-    "2026-12-02-bullfrog-ai-top15-pharma-pilot"
-   ],
-   "datasets": [
-    {
-     "name": "Open Targets Platform",
-     "url": "https://platform-docs.opentargets.org/data-access",
-     "what": "Integrated target–disease evidence drawn from sources including the GWAS Catalog, ChEMBL, gnomAD, ClinVar and Ensembl, available through the web interface, a GraphQL API and bulk downloads (FTP, Google BigQuery, Azure and AWS open datasets)",
-     "access": "Open (CC0 1.0 for platform data; individual sources keep their own terms, listed on the licence page)",
-     "size": null
-    },
-    {
-     "name": "Minikel et al. 2024, Nature: 'Refining the impact of genetic evidence on clinical success' (article and supplementary data)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/11096124/",
-     "what": "Analysis of 29,476 target–indication pairs from monotherapy programmes added to Citeline Pharmaprojects since 2000, matched against 81,939 human gene–trait associations, of which 2,166 pairs (7.3%) had genetic support; the supplementary tables give the derived per-pair results",
-     "access": "Open article (CC BY 4.0); the underlying Pharmaprojects pipeline data is commercial, so check which per-pair fields the released tables include",
-     "size": "29,476 target–indication pairs"
-    }
-   ],
-   "approach": [
-    "Download the Open Targets Platform association and evidence tables for genetic sources (GWAS-based and rare-variant evidence) and, separately, its ChEMBL-derived known-drug table with the highest clinical phase per target–indication pair.",
-    "Define genetic support as in Minikel et al. (a genetic association whose trait closely matches the indication) and compute the relative probability of a pair advancing from phase I to approval with and without support.",
-    "Compare your estimate with the published figures, then break it down by therapeutic area, target class and evidence type to see where the effect is weak or the data are thin.",
-    "Hold out pairs whose programmes started after a cut-off year and check whether a score fitted on earlier years still ranks later successes higher."
-   ],
-   "first_milestone": "Two weeks: an Open Targets extract of target–indication pairs with highest phase and a binary genetic-support flag, plus one table comparing your phase I-to-approval ratio with the paper's.",
-   "compute": "A laptop for the analysis; BigQuery's free tier makes the extraction easier.",
-   "skills": [
-    "Python or R",
-    "SQL",
-    "Statistical genetics basics",
-    "Ontology mapping (EFO/MeSH)"
-   ],
-   "who_cares": "Vertex and Genomics, AstraZeneca and its target-discovery partners (Tempus, insitro), and any pharma deciding how much to pay for genetics-backed target lists.",
-   "risks": "Open drug-phase data (from ChEMBL) is less complete than the commercial pipeline database the paper used, so failed programmes are under-counted; measure that first by checking how many of your pairs have a recorded phase below approval."
-  },
-  {
-   "id": "safety-signal-agent-test",
-   "status": "Active",
-   "first_seen": "2026-12-09T21:55:00+00:00",
-   "updated": "2026-12-15T22:05:00+00:00",
-   "title": "Would an AI agent have caught it? Testing safety-signal detection against FDA's own quarterly signal lists",
-   "kind": "Benchmark",
-   "area": "Pharmacovigilance / development AI",
-   "difficulty": "Intermediate",
-   "question": "Given only adverse-event reports available before a given quarter, can an LLM agent (or a classic disproportionality method it is allowed to call) flag the drug–event pairs that FDA later posted as potential serious-risk signals, and how many false alarms does it raise along the way?",
-   "why_now": "On Dec 9 Valkai said Sequoia, Index and a16z have put more than $250M into its agents, which run pharmacovigilance monitoring, regulatory dossiers and trial design for AbbVie and others, at a reported $1.5B valuation; a week earlier, on Dec 3, HiFiBiO hired Noah AI's agents to choose indications and draft early trial plans. Money is now flowing to agents for the development and safety work after discovery, but there is no open, time-split test of whether such agents find real safety signals sooner than standard statistics, which is the claim buyers most need checked. On Dec 10 Sequoia and a16z added a $48M Series A for Tacit Labs, whose whole business is finding where general frontier models fail at drug-development steps, which makes open, leakage-controlled tests like this one more valuable, not less. On Dec 11 Delightful AI raised a $12.5M seed (Nava Ventures lead) to sell graded training environments built from failed drug programs and clinical records to frontier labs, with no benchmarks published yet; an open, time-split test like this one is the public yardstick such private environments lack. The service layer is now funded too: Harbor's $3.4M seed on Dec 14 (Core VC lead, with Commit Capital and Y Combinator) pays for agents that read trial source documents and verify captured data across six studies, so agent-generated safety and monitoring output is heading for filings whether or not anyone has measured its recall against a known answer key.",
-   "evidence": [
-    "2026-12-11-delightful-ai-seed",
-    "2026-12-09-valkai-series-c",
-    "2026-12-10-tacit-labs-series-a",
-    "2026-12-03-noah-ai-hifibio",
-    "2026-12-14-harbor-seed"
-   ],
-   "datasets": [
-    {
-     "name": "openFDA drug adverse event API (FAERS)",
-     "url": "https://open.fda.gov/apis/drug/event/",
-     "what": "Adverse-event and medication-error reports from FDA's Adverse Event Reporting System, converted to JSON with extra openFDA annotation fields, updated quarterly with a lag of three months or more",
-     "access": "Open (no licence stated on the API page)",
-     "size": null
-    },
-    {
-     "name": "FAERS data overview on openFDA",
-     "url": "https://open.fda.gov/data/faers",
-     "what": "Description of the FAERS dataset (ICH E2B format, events coded to MedDRA terms) with links to the original quarterly downloads",
-     "access": "Open (Public Domain / CC0 1.0, as stated on the page)",
-     "size": null
-    },
-    {
-     "name": "FDA quarterly lists of potential signals of serious risks / new safety information",
-     "url": "https://fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
-     "what": "Quarterly tables of products and potential safety signals FDA identified from its adverse-event system, with the follow-up actions taken (for example label changes); listings back to July–September 2015, with older quarters in a linked archive. A listing means FDA is evaluating a signal, not that it found a causal link",
-     "access": "Open (US government web page)",
-     "size": null
-    },
-    {
-     "name": "AACT (ClinicalTrials.gov as a relational database)",
-     "url": "https://aact.ctti-clinicaltrials.org",
-     "what": "Protocol and results data for every ClinicalTrials.gov study in 40+ linked tables, including reported adverse events, refreshed daily; useful to check whether trial safety data already hinted at a later signal",
-     "access": "Free with registration (account needed for database credentials)",
-     "size": null
-    }
-   ],
-   "approach": [
-    "Pick 30–50 drug–event pairs from FDA's quarterly signal tables (including archived quarters) and record the quarter each was posted; this is the label set.",
-    "For each, freeze the FAERS reports available two or more quarters earlier and compute standard disproportionality scores (proportional reporting ratio, reporting odds ratio) as the baseline ranking.",
-    "Give an LLM agent the same frozen data plus tools (openFDA queries, a PRR calculator, AACT trial adverse events) and ask it to rank emerging signals for each drug; log every query.",
-    "Score both by recall of the later-listed signals at fixed false-alarm budgets and by lead time, and read a sample of the agent's false alarms to see whether they are reporting artefacts (stimulated reporting, indication confounding)."
-   ],
-   "first_milestone": "A notebook that pulls FAERS counts for 10 signals from the 2023–2024 quarterly tables, computes PRR as of two quarters before each listing, and reports how many would have ranked in the top 20 for their drug.",
-   "compute": "A laptop for the statistics; API access to an LLM (or a local open model on one GPU) for the agent runs.",
-   "skills": [
-    "Pharmacoepidemiology basics (disproportionality analysis)",
-    "Python / pandas",
-    "LLM agent tooling",
-    "Careful evaluation design (time-split, leakage control)"
-   ],
-   "who_cares": "Development-agent and model-evaluation companies such as Valkai, Noah AI and Tacit Labs, pharma safety and regulatory teams weighing whether to buy them, and regulators deciding how much agent-assisted surveillance to trust.",
-   "risks": "Leakage is the main trap: LLMs may already know of label changes from their training data, so test on signals listed after the model's cutoff or mask drug names. FDA listings are not confirmed risks, so treat them as a noisy label and report results per action type (label change versus still under review)."
-  },
-  {
-   "id": "covalent-ligandability-prediction",
-   "status": "New",
-   "first_seen": "2026-12-14T21:55:00+00:00",
-   "updated": "2026-12-14T21:55:00+00:00",
-   "title": "Can a model predict which cysteines a covalent drug can actually reach, from public chemoproteomics alone?",
-   "kind": "Benchmark",
-   "area": "Covalent chemistry / ligandability prediction",
-   "difficulty": "Intermediate",
-   "question": "Given a protein's sequence and structure, how well can a model rank its cysteines by whether a covalent fragment engages them in cells, and does structure add anything over sequence and local environment once proteins in the test set are held out entirely?",
-   "why_now": "Pharma is paying serious money for proteome-scale maps of reactive pockets rather than for design models alone. On Dec 14 Chugai licensed covalent oncology small molecules from Frontier Medicines for $20M upfront and up to $1.026B with milestones, a platform built on about seven years of chemoproteomic screening that the company has described as roughly 300M compound-protein interactions; Frontier had already licensed to AbbVie and sold FMC-220's ex-China rights to LG Chem. Bionsight's Astellas deal (Nov 19) pairs AI design with proteome-wide chemoproteomics on the same logic. The private datasets are what is being bought, so the open question is how much of that ranking is reachable from public data: CysDB collects nine published human cysteine chemoproteomics studies, and CovPDB and CovalentInDB give the structural and inhibitor side, but no public leakage-controlled benchmark says how well ligandability can be predicted from them.",
-   "evidence": [
-    "2026-12-14-chugai-frontier-medicines",
-    "2026-11-19-astellas-bionsight"
-   ],
-   "datasets": [
-    {
-     "name": "CysDB",
-     "url": "https://backuslab.shinyapps.io/cysdb",
-     "what": "Curated human cysteine chemoproteomics from nine high-coverage studies: 62,888 cysteines on 11,621 proteins, of which 9,246 on 4,404 proteins are annotated ligandable and 489 hyperreactive, with druggability, disease and structural annotations",
-     "access": "Open (no licence stated on the resource page; query results export as CSV, and the underlying supplementary tables come with the Cell Chemical Biology paper)",
-     "size": "62,888 cysteines"
-    },
-    {
-     "name": "CovPDB",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8728183",
-     "what": "Curated covalent protein-ligand complexes: 2,294 complexes from 2,261 PDB structures, 733 target proteins, 1,501 ligands, 93 warheads and 21 covalent mechanisms, downloadable as SDF, FASTA and PDB files",
-     "access": "Open (paper CC BY 4.0; the database is described as freely accessible and downloadable, with no separate data licence stated)",
-     "size": "2,294 complexes"
-    },
-    {
-     "name": "CovalentInDB 2.0",
-     "url": "http://cadd.zju.edu.cn/cidb/",
-     "what": "Covalent inhibitor database: 8,303 inhibitors against 368 targets, 3,445 cocrystal structures and 111 warhead types, with download functions on the compound pages",
-     "access": "Open (described as freely accessible; no licence stated)",
-     "size": "8,303 inhibitors"
-    }
-   ],
-   "approach": [
-    "Export CysDB's cysteine table and split it by protein, not by residue, so no protein appears in both train and test; keep the ligandable and non-ligandable labels as published and record which study each came from.",
-    "Build two baselines: amino-acid composition in a short sequence window around the cysteine, and a protein-language-model embedding of that window with a logistic head.",
-    "Add structural features from AlphaFold or PDB models (relative solvent accessibility, pocket detection, pKa estimate, local flexibility) and test whether they beat the sequence-only arm on the held-out proteins.",
-    "Check the obvious confounder: whether the model is really predicting abundance and detectability rather than reactivity, by scoring against the per-study detection counts CysDB carries.",
-    "Validate on an independent axis by asking whether predicted-ligandable cysteines are enriched among the covalent binding sites in CovPDB and CovalentInDB."
-   ],
-   "first_milestone": "Two weeks: a protein-level split of the CysDB cysteines with the sequence-window baseline scored on held-out proteins, and the abundance confounder quantified.",
-   "compute": "One mid-range GPU for the language-model embeddings; the tabular work runs on a laptop.",
-   "skills": [
-    "Python",
-    "scikit-learn / PyTorch",
-    "Protein language models",
-    "Proteomics basics",
-    "Structural bioinformatics"
-   ],
-   "who_cares": "Frontier Medicines and its licensees (Chugai, AbbVie, LG Chem), Bionsight and Astellas, and anyone deciding whether to buy proprietary chemoproteomic screening or predict from public data. A weak public ceiling is itself the argument for the private datasets.",
-   "risks": "The labels come from different screens with different probes and depths, so ligandability is partly an artifact of which study saw a cysteine at all; if the abundance check explains most of the signal, the honest result is a negative one, and it is still worth publishing."
-  },
-  {
-   "id": "human-readout-vs-animal-dili",
-   "status": "New",
-   "first_seen": "2026-12-15T22:05:00+00:00",
-   "updated": "2026-12-15T22:05:00+00:00",
-   "title": "Human-cell readouts versus rat studies: which predicts the liver-injury label better, held out by scaffold?",
-   "kind": "Benchmark",
-   "area": "Preclinical safety / human-relevant toxicology",
-   "difficulty": "Intermediate",
-   "question": "For drugs FDA has ranked by liver-injury concern, how much of that ranking can be recovered from human-cell assay panels versus rat in-vivo findings and plain chemistry, and does either source add anything once chemically similar drugs are kept out of the training set?",
-   "why_now": "Investors and companies are betting that a human-tissue readout beats the animal study, but nobody has priced how much it actually adds. On Dec 15 DeepCyte, whose machine learning reads single-cell metabolomics to name a toxicity mechanism, tied up with Xellar Biosystems, whose organ-on-chip and organoid models are scored by AI image analytics, to sell human-relevant toxicity assessment together; no terms were disclosed. Xellar had taken a strategic round of tens of millions of yuan on Nov 18. Both pitch into the same regulatory opening for new approach methodologies. The honest baseline question — how far a cheap human-cell panel gets you against decades of rat data on the same compounds — is answerable today from open data, and it is the number any buyer of these platforms should want before signing.",
-   "evidence": [
-    "2026-12-15-deepcyte-xellar",
-    "2026-11-18-xellar-strategic-round"
-   ],
-   "datasets": [
-    {
-     "name": "DILIrank 2.0 (FDA Liver Toxicity Knowledge Base)",
-     "url": "https://www.fda.gov/science-research/Liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-dataset",
-     "what": "FDA's reference list of drugs ranked for human drug-induced liver injury risk, built from hepatotoxicity text in approved labelling plus literature causality: 1,336 drugs in version 2.0, split into most-concern (217), less-concern (351), no-concern (414) and ambiguous (354)",
-     "access": "Open (US government page; no licence stated, and FDA asks downloaders to email its NCTR bioinformatics support)",
-     "size": "1,336 drugs"
-    },
-    {
-     "name": "Tox21 assay data (NCATS open data)",
-     "url": "https://opendata.ncats.nih.gov/public/tox21/assay/data",
-     "what": "Per-assay, per-plate quantitative high-throughput screening results for the Tox21 10K library across dozens of human-cell assays — nuclear receptors (AR, ER, PPAR, PXR, CAR and others), stress and signalling reporters (p53, ARE, HSE, NFκB), cytochrome P450s, hERG, and viability and mitochondrial-toxicity readouts — distributed as about 130 ZIP archives with a library info file",
-     "access": "Open (no licence stated on the directory page)",
-     "size": "~130 archives; one combined all.zip"
-    },
-    {
-     "name": "Open TG-GATEs",
-     "url": "https://dbarchive.biosciencedbc.jp/en/open-tggates/desc.html",
-     "what": "Toxicogenomics database for 170 compounds: Affymetrix microarray expression from rat liver and kidney and from rat and human primary hepatocytes, as CEL files linked to phenotype data including recorded pathological findings, searchable by compound or finding",
-     "access": "Open (CC BY-SA)",
-     "size": "170 compounds across in-vivo and in-vitro arms"
-    }
-   ],
-   "approach": [
-    "Join the three sources on compound identity (InChIKey where possible, names as a fallback) and report honestly how many drugs survive the join — the overlap, not the model, decides what this study can say.",
-    "Build three feature sets for the same drugs: human-cell assay activity from Tox21, rat liver findings and expression from Open TG-GATEs, and a chemistry-only baseline (fingerprints plus simple physicochemical properties).",
-    "Split by Bemis–Murcko scaffold so that chemically similar drugs never straddle train and test, then fit the same simple classifier (regularised logistic regression or gradient boosting) on each feature set and on their combinations, predicting most-concern versus no-concern.",
-    "Report AUROC and precision at a fixed alert rate per feature set, with confidence intervals from repeated scaffold splits, and check whether human-cell or rat features add anything over chemistry alone.",
-    "Read the disagreements: list the drugs each source gets wrong and look for a pattern (dose and exposure, immune-mediated injury, metabolite-driven toxicity) — that list is the real finding."
-   ],
-   "first_milestone": "Two weeks: a reproducible table of how many DILIrank drugs have Tox21 activity data and how many have Open TG-GATEs rat data, plus a chemistry-only baseline AUROC on scaffold-split most-concern versus no-concern, as the number everything else must beat.",
-   "compute": "A laptop. The Tox21 archives and CEL files need tens of gigabytes of disk; no GPU required.",
-   "skills": [
-    "Python / pandas",
-    "RDKit (fingerprints, scaffold splits)",
-    "Microarray processing basics",
-    "Careful benchmark design"
-   ],
-   "who_cares": "Human-relevant toxicology platforms (DeepCyte, Xellar, organ-chip makers), pharma preclinical safety groups deciding what to buy, and regulators weighing new approach methodologies against animal studies.",
-   "risks": "The compound overlap between the three sources may be too small for a confident answer; check that first, before any modelling. DILIrank labels come from drug labelling, so they reflect human exposure and reporting history as much as intrinsic liability, and the no-concern class is enriched for drugs given at low doses. Report dose and exposure alongside the predictions rather than pretending the label is a clean chemical property."
-  }
- ]
+  ]
 }
