@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T14:05:00+00:00",
+  "last_updated": "2026-12-17T22:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -176,9 +176,14 @@
           "label": "OpenAI's Fidji Simo angels Gamow Labs' agent-run genome lab",
           "amount": "$13.5M (round)",
           "deal": "v-gamow-labs"
+        },
+        {
+          "label": "Anthropic pays academic labs to test Claude's own biology conjectures (up to $100M in grants)",
+          "amount": "Up to $100M",
+          "deal": null
         }
       ],
-      "insight": "AI labs reach bio four ways: buying small teams, investing in model companies that sell to pharma, alumni who found companies, and owning drug programs outright (Anthropic–Mithril), now also via portfolio companies like Biossil that buy shelved clinical drugs. Anthropic's S-1 now pitches that bio push to public investors. Most terms stay undisclosed. Chai's Gilead deal (Dec 8), after Roche on Nov 5, makes eight pharma or biotech partners this year for one OpenAI-backed model company, all on undisclosed terms. Anthropic's collaboration with Generate, a public AI biotech, shows a lab working inside someone else's pipeline as well as building its own. Alumni companies are now earning pharma money too: ChronicleBio's Nov 12 Prolong deal is its first. On Dec 10 the circle widened to the labs' research partners: Tacit Labs, which built a drug-work benchmark with OpenAI, raised $48M to make frontier models usable for drug programs. Lab executives also invest personally: Fidji Simo is an angel in Gamow Labs' $13.5M pre-seed (Dec 9), a company whose genome-reading prototype ran on an OpenAI model."
+      "insight": "The frontier labs have moved from selling models to pharma, to owning drug programs, to funding the experiments: Anthropic's Dec 17 Conjectures catalog puts up to $100M of grants behind hypotheses its agents generated from public data, while OpenAI's network keeps seeding and buying the companies that turn models into assets."
     },
     {
       "id": "c-nvidia",
@@ -5378,6 +5383,32 @@
       "url": "https://www.bioindustry.org/resource/cancer-research-horizons-and-royal-surrey-announce-collaboration-with-partex-ai-to-support-the-development-of-ai-foundation-model-to-advance-the-detection-of-breast-cancer.html",
       "source_name": "BioIndustry Association",
       "note": "Over 10 million mammograms from more than 740,000 women with linked outcomes. Non-exclusive, no fee or term disclosed; the holders say more than 100 groups have used the resource."
+    },
+    {
+      "id": "p-bird-ibex-proscia",
+      "date": "2026-12-15",
+      "type": "Partnership",
+      "company": "Ibex Medical Analytics",
+      "sector": "Diagnostics & pathology AI",
+      "round": "Joint development: single-cell IHC scoring inside Proscia's Concentriq platform",
+      "cash_usd": 1200000,
+      "headline_usd": 2400000,
+      "amount_label": "$1.2M BIRD grant within a $2.4M two-year project",
+      "payers": [
+        {
+          "name": "BIRD Foundation",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Proscia",
+          "kind": "AI biotech"
+        }
+      ],
+      "url": "https://www.businesswire.com/news/home/20261215156370/en/Ibex-and-Proscia-Awarded-$1.2M-to-Accelerate-AI-Driven-Diagnostics-for-Precision-Oncology",
+      "source_name": "Businesswire",
+      "note": "Binational government grant, not a commercial payment; the joint product is in development and not cleared for clinical use."
     }
   ]
 }
