@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-16T22:05:00+00:00",
-  "run_label": "Evening brief · Dec 16, 2026",
+  "last_updated": "2026-12-17T14:05:00+00:00",
+  "run_label": "Morning brief · Dec 17, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No ideas added or retired this run, and eleven remain active, still above the six-to-ten band, so today's deals went into existing ideas rather than new ones. Three were re-evidenced. Polyphron's $81.5M Series A (Dec 16, Oak HC/FT) strengthens the human-readout-versus-rat-study project, since the company names liver tissue as the next organ out of its foundry and is now the best-funded bet that human tissue predicts human toxicity. Terray's $157M Series C (Dec 16) joins the dynamics-versus-static-affinity project: it is the second company in a month, after Leash, funded for measured binding data rather than a model, which makes the question of which input each target class actually needs more pressing, not less. XtalPi's five-year exclusive with JW Holdings (Dec 16) goes to the benchtop self-driving-lab project, because turnkey autonomous labs now have a sales channel and labs choosing between buying one and building a small loop need the published comparison. Tongyuankang's angel round (Dec 14) opens no angle the active ideas miss, and no new dataset was confirmed this run, so nothing was added on its strength.",
+  "since_last_run": "One idea retired, two re-evidenced, none added, leaving ten active and inside the six-to-ten band for the first time this week. The genetic-support target score was retired: the effect it set out to measure has been estimated repeatedly on open Open Targets and pipeline data, so the project would reproduce published work, and nothing in the past fortnight's deals turned on it. Iambic's $4M Takeda milestone (Dec 17) went into the dynamics-versus-static-affinity project, because it is the first public case of a pharma paying out against preclinical progress on a static co-folding platform, which gives one side of that comparison a price and leaves the other without one. The closing of argenx's Unnatural Products purchase (Dec 16) updated the cyclic-peptide permeability project, which now sits inside a large immunology developer rather than an independent platform. The covalent-ligandability idea moved from New to Active. Case45's $7.4M seed for slide-reading prognostic models (Dec 17) and the OPTIMAM licence to Partex.AI (Dec 10) point at a histology-generalisation question no active idea covers, but one small seed and one non-exclusive licence are thin grounds, and OPTIMAM needs a data-sharing agreement rather than open access, so nothing was added on their strength this run.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -354,13 +354,13 @@
       "id": "dynamics-vs-static-affinity",
       "status": "Active",
       "first_seen": "2026-11-06T21:49:14+00:00",
-      "updated": "2026-12-16T22:05:00+00:00",
+      "updated": "2026-12-17T14:05:00+00:00",
       "title": "Does molecular-dynamics information beat a single static structure for predicting ligand binding?",
       "kind": "Research project",
       "area": "Physics-based simulation + ML / small-molecule design",
       "difficulty": "Intermediate",
       "question": "For protein–ligand complexes with measured affinities, do features or embeddings learned from MD trajectories improve affinity and pose-stability prediction over models that see only one crystal structure, and on which kinds of targets (flexible pockets, cryptic sites) does the gain show up?",
-      "why_now": "Investors backed three physics-first or protein-motion chemistry companies in under a week: Potential Sciences' eight-figure seed (Nov 5), co-led by the UK's Sovereign AI fund, to train models on GPU-run quantum chemistry; Fathom Therapeutics, whose Microcosmos platform simulates protein motion and which added Kos to a $55M Series A that also includes Lilly Ventures (Nov 6); and PsiThera's $25M (Nov 10), with AbbVie Ventures joining, for oral immune drugs found by modelling how proteins flex to open short-lived pockets. All three pitch dynamics as the fix for static-structure models, but there is little open, leakage-controlled evidence on when it actually helps. On Nov 17 Isomorphic Labs closed a $5B Series C partly to mature its structure-based IsoDDE design engine, so the static-structure side of this comparison now carries the largest private bet in the field; an open test of where dynamics adds signal is worth more, not less. Boltz's $110M Series A (Nov 18), whose Boltz-2 model predicts affinity jointly with a single co-folded structure, adds a second well-funded static-structure approach to compare against. On Nov 19 Merck hired Isomorphic to run IsoDDE on Merck's own data for an oncology small-molecule target, upfront undisclosed, so pharma is now paying for static-structure design on its proprietary chemistry; an open, leakage-controlled test of when dynamics helps would tell buyers like Merck what they are not getting. On Nov 24 Leash Biosciences raised $11M to sell its in-house binding measurements (more than 44 billion across nearly 1,000 targets) as training and test environments for AI models, so measured binding data at scale is becoming a product in its own right; a clear answer on when dynamics features add signal over static structures would tell such data sellers and their buyers which inputs matter. On Dec 2 two more deals widened the comparison: Talus Bio raised $14M for Ptarmigan-1, which predicts binding from sequence alone with no structure at all, aimed at disordered proteins, and Gilead expanded its Genesis Molecular AI deal to five targets ($25M upfront, up to $1.3B) for a platform that mixes generative AI with physics. A three-way test (sequence-only, single static structure, MD-informed) on the same leakage-controlled split would show which input each kind of target actually needs. On Dec 16 Terray closed a $157M Series C led by Apandion, with NVIDIA, Jane Street, XTX Ventures, Balyasny, Maverick and Perceptive, on the strength of a corpus it puts above 25 billion measured molecule-target interactions produced on its own chips. That is the second company in a month, after Leash, to be funded for measured binding data rather than a model, and it sets the comparison this project is about: if measurement at that scale is the asset, the open question becomes which model input (sequence alone, one static structure, or dynamics) each kind of target still needs once the data is plentiful.",
+      "why_now": "Investors backed three physics-first or protein-motion chemistry companies in under a week: Potential Sciences' eight-figure seed (Nov 5), co-led by the UK's Sovereign AI fund, to train models on GPU-run quantum chemistry; Fathom Therapeutics, whose Microcosmos platform simulates protein motion and which added Kos to a $55M Series A that also includes Lilly Ventures (Nov 6); and PsiThera's $25M (Nov 10), with AbbVie Ventures joining, for oral immune drugs found by modelling how proteins flex to open short-lived pockets. All three pitch dynamics as the fix for static-structure models, but there is little open, leakage-controlled evidence on when it actually helps. On Nov 17 Isomorphic Labs closed a $5B Series C partly to mature its structure-based IsoDDE design engine, so the static-structure side of this comparison now carries the largest private bet in the field; an open test of where dynamics adds signal is worth more, not less. Boltz's $110M Series A (Nov 18), whose Boltz-2 model predicts affinity jointly with a single co-folded structure, adds a second well-funded static-structure approach to compare against. On Nov 19 Merck hired Isomorphic to run IsoDDE on Merck's own data for an oncology small-molecule target, upfront undisclosed, so pharma is now paying for static-structure design on its proprietary chemistry; an open, leakage-controlled test of when dynamics helps would tell buyers like Merck what they are not getting. On Nov 24 Leash Biosciences raised $11M to sell its in-house binding measurements (more than 44 billion across nearly 1,000 targets) as training and test environments for AI models, so measured binding data at scale is becoming a product in its own right; a clear answer on when dynamics features add signal over static structures would tell such data sellers and their buyers which inputs matter. On Dec 2 two more deals widened the comparison: Talus Bio raised $14M for Ptarmigan-1, which predicts binding from sequence alone with no structure at all, aimed at disordered proteins, and Gilead expanded its Genesis Molecular AI deal to five targets ($25M upfront, up to $1.3B) for a platform that mixes generative AI with physics. A three-way test (sequence-only, single static structure, MD-informed) on the same leakage-controlled split would show which input each kind of target actually needs. On Dec 16 Terray closed a $157M Series C led by Apandion, with NVIDIA, Jane Street, XTX Ventures, Balyasny, Maverick and Perceptive, on the strength of a corpus it puts above 25 billion measured molecule-target interactions produced on its own chips. That is the second company in a month, after Leash, to be funded for measured binding data rather than a model, and it sets the comparison this project is about: if measurement at that scale is the asset, the open question becomes which model input (sequence alone, one static structure, or dynamics) each kind of target still needs once the data is plentiful. And on Dec 17 Takeda released a $4M second preclinical milestone to Iambic, whose partners also get access to NeuralPLexer, its single-structure co-folding predictor, ten months into a collaboration worth more than $1.7B in potential milestones. That is the first public evidence of a pharma paying out against preclinical progress on a static-structure platform, which makes the comparison concrete: buyers now have a price for what static co-folding delivers and nothing comparable for dynamics.",
       "evidence": [
         "2026-11-10-psithera-financing",
         "2026-11-06-fathom-series-a-kos",
@@ -371,7 +371,8 @@
         "2026-11-24-leash-bio-financing",
         "2026-12-02-talus-bio-financing",
         "2026-12-02-gilead-genesis-expansion",
-        "2026-12-16-terray-series-c"
+        "2026-12-16-terray-series-c",
+        "2026-12-17-iambic-takeda-milestone"
       ],
       "datasets": [
         {
@@ -418,13 +419,13 @@
       "id": "cyclic-peptide-permeability",
       "status": "Active",
       "first_seen": "2026-11-10T13:58:23+00:00",
-      "updated": "2026-12-07T13:52:00+00:00",
+      "updated": "2026-12-17T14:05:00+00:00",
       "title": "Will it get into the cell? Permeability prediction for cyclic peptides tested on unseen chemistry",
       "kind": "Benchmark",
       "area": "Macrocyclic peptides / ADME prediction",
       "difficulty": "Starter",
       "question": "How far do cyclic-peptide permeability models fall when the test peptides come from scaffolds and source papers the model never saw, and does conformer information beat plain 2D descriptors once the split is honest?",
-      "why_now": "argenx agreed on Nov 9 to pay $550M in cash, up to about $1.15B, for Unnatural Products, whose machine-learning-guided macrocyclic peptides are meant to work as pills, and in October Zealand paid Generate $30M upfront of about $1.2B for AI-designed obesity proteins. Crossing the membrane is the main obstacle for oral and intracellular peptide drugs, and published models are mostly scored on random or diversity-based splits rather than on new chemical series, so the reported accuracy may not survive the way these companies would actually use it. A third signal on Nov 11: Boltz, the open structure-model company, said it is training the ADMET models in its BoltzMol-1 product on Excelra's curated GOSTAR measurements, including Caco-2 permeability, and claims gains on unfamiliar chemistry. That is the same out-of-distribution test this project runs, but on small molecules and with a commercial dataset; an open, honest-split result on peptides would show whether such claims carry over. A fourth signal on Nov 13: Hansoh signed Hong Kong spin-off AilsynBio, for up to RMB317M plus royalties, to find oral cyclic peptides with AI, so two buyers in one week are paying for exactly the class where permeability decides success.",
+      "why_now": "argenx agreed on Nov 9 to pay $550M in cash, up to about $1.15B, for Unnatural Products, whose machine-learning-guided macrocyclic peptides are meant to work as pills, and in October Zealand paid Generate $30M upfront of about $1.2B for AI-designed obesity proteins. Crossing the membrane is the main obstacle for oral and intracellular peptide drugs, and published models are mostly scored on random or diversity-based splits rather than on new chemical series, so the reported accuracy may not survive the way these companies would actually use it. A third signal on Nov 11: Boltz, the open structure-model company, said it is training the ADMET models in its BoltzMol-1 product on Excelra's curated GOSTAR measurements, including Caco-2 permeability, and claims gains on unfamiliar chemistry. That is the same out-of-distribution test this project runs, but on small molecules and with a commercial dataset; an open, honest-split result on peptides would show whether such claims carry over. A fourth signal on Nov 13: Hansoh signed Hong Kong spin-off AilsynBio, for up to RMB317M plus royalties, to find oral cyclic peptides with AI, so two buyers in one week are paying for exactly the class where permeability decides success. The argenx deal closed on Dec 16, so Unnatural Products is now argenx's cyclic peptide hub in Santa Cruz rather than an independent platform, and the permeability question moves inside a large immunology developer that has to make oral peptides work in the clinic.",
       "evidence": [
         "2026-11-09-argenx-unnatural-products",
         "2026-10-13-zealand-generate",
@@ -467,9 +468,9 @@
     },
     {
       "id": "genetic-support-target-score",
-      "status": "Active",
+      "status": "Retired",
       "first_seen": "2026-11-20T14:05:00+00:00",
-      "updated": "2026-12-02T21:57:00+00:00",
+      "updated": "2026-12-17T14:05:00+00:00",
       "title": "Rebuild a genetic-support score for drug targets from open data and test whether it still predicts clinical progress",
       "kind": "Analysis",
       "area": "Human genetics / target prioritisation",
@@ -513,7 +514,8 @@
         "Ontology mapping (EFO/MeSH)"
       ],
       "who_cares": "Vertex and Genomics, AstraZeneca and its target-discovery partners (Tempus, insitro), and any pharma deciding how much to pay for genetics-backed target lists.",
-      "risks": "Open drug-phase data (from ChEMBL) is less complete than the commercial pipeline database the paper used, so failed programmes are under-counted; measure that first by checking how many of your pairs have a recorded phase below approval."
+      "risks": "Open drug-phase data (from ChEMBL) is less complete than the commercial pipeline database the paper used, so failed programmes are under-counted; measure that first by checking how many of your pairs have a recorded phase below approval.",
+      "retired_reason": "Retired as largely answered in the open literature: the size of the genetic-support effect on drug approval has been estimated several times on public Open Targets and pipeline data, so rebuilding the score would repeat published work rather than settle anything, and no deal this run or in the past fortnight turned on it."
     },
     {
       "id": "safety-signal-agent-test",
@@ -582,9 +584,9 @@
     },
     {
       "id": "covalent-ligandability-prediction",
-      "status": "New",
+      "status": "Active",
       "first_seen": "2026-12-14T21:55:00+00:00",
-      "updated": "2026-12-14T21:55:00+00:00",
+      "updated": "2026-12-17T14:05:00+00:00",
       "title": "Can a model predict which cysteines a covalent drug can actually reach, from public chemoproteomics alone?",
       "kind": "Benchmark",
       "area": "Covalent chemistry / ligandability prediction",
