@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T13:55:00+00:00",
+  "last_updated": "2026-12-18T21:47:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -28,8 +28,8 @@
     {
       "label": "AI-biotech startup funding, 2026 to Dec 4",
       "value": "About $15B, more than double 2025 (about a third of $45B+ total biotech venture)",
-      "source": "Crunchbase News, as reported by Superpower Daily",
-      "url": "https://superpowerdaily.com/posts/ai-biotech-startups-raise-a-record-15-billion-crunchbase-finds"
+      "source": "Crunchbase News (Joanna Glasner, Dec 4, 2026)",
+      "url": "https://news.crunchbase.com/health-wellness-biotech/startup-funding-2026-ai-isomorphic-data/"
     },
     {
       "label": "US life-sciences AI spending, 2026",
