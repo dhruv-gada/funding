@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T22:05:00+00:00",
+  "last_updated": "2026-12-18T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -287,9 +287,14 @@
           "label": "Signs ABL Bio to TuneLab: free models in exchange for antibody data",
           "amount": "No fee",
           "deal": "p-lilly-ablbio"
+        },
+        {
+          "label": "Hires Edison Scientific's research agents across discovery",
+          "amount": "Undisclosed",
+          "deal": "p-lilly-edison"
         }
       ],
-      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery. On Dec 8 Lilly added another early stake, joining Epana's $118M launch for an AI immune model, and works with it through Catalyze360, the same equity-first route that has preceded its larger licences. On Dec 9 it added a cheaper route still: ABL Bio, a biotech Lilly already licenses from, joined TuneLab, giving Lilly's shared models its bispecific and brain-shuttle antibody data in return for access, with no money changing hands."
+      "insight": "Lilly shows up in more deals on this map than anyone else. It takes small equity stakes early (Fathom's $55M Series A, and now an equity investment alongside the Dec 1 Biolojic licence), signs licences with large milestone totals, and pays them out step by step, as with Fauna Bio's second obesity target on Nov 11. Biolojic is a repeat partner from 2021, so Lilly is going back to designers it already knows. Lilly's picks now act as a signal for peers: six weeks after Lilly licensed METiS's AI nanoparticle design, Biogen signed the same platform for muscle delivery. On Dec 8 Lilly added another early stake, joining Epana's $118M launch for an AI immune model, and works with it through Catalyze360, the same equity-first route that has preceded its larger licences. On Dec 9 it added a cheaper route still: ABL Bio, a biotech Lilly already licenses from, joined TuneLab, giving Lilly's shared models its bispecific and brain-shuttle antibody data in return for access, with no money changing hands. As of Dec 17 it also rents the research layer itself: Edison Scientific's agents are being deployed across its discovery work with no price attached, so Lilly now buys molecules, platforms, data access and now the people-equivalent, and only the molecule deals come with numbers."
     },
     {
       "id": "c-passthrough",
@@ -431,9 +436,14 @@
           "label": "Shenzhen's Guangming district group joins Liying Bio's closed-loop protein-design round",
           "amount": "Over RMB 100M (round)",
           "deal": "v-liying"
+        },
+        {
+          "label": "UK switches from equity to pre-competitive funding: £34.5M for open data, models and tools",
+          "amount": "£34.5M",
+          "deal": "p-ukri-mission-one"
         }
       ],
-      "insight": "Sovereign and state funds mostly join late-stage rounds as co-investors and lead only small local deals, though the UK's Sovereign AI now co-leads seeds and pays partly in compute (Potential Sciences). The pattern looks like industrial policy, with each country backing its own champions. France's Bpifrance joined Orakl's Series A as a co-investor (Nov 12), fitting the same co-investor pattern. Shanghai's state tech investor leading Tourson Intelligence's Pre-A (Nov 9) is another local-lead case, two weeks after China Life Capital led BioGeometry's A+. The US joins through IQT, the intelligence community's venture arm, which backed Tesorai's $5.3M seed (Nov 18) for re-mining archived proteomics data, after its earlier stake in Lila Sciences. Oman's lead on MegaRobo's round of nearly $200M (Nov 19) breaks the co-investor pattern at scale: a Gulf sovereign leading a late round in a Chinese lab-automation company, with Belt and Road expansion as the stated use. The newest step, Shanghai's state manager in Xellar (Nov 18), shows state money moving from models into the human-tissue data that trains them. Local Chinese state money is also following design into production: a Guangming district group joined Liying Bio's Series A+ (Nov 27), which pays for GMP capacity and design-and-test machines rather than a drug pipeline."
+      "insight": "Sovereign and state funds mostly join late-stage rounds as co-investors and lead only small local deals, though the UK's Sovereign AI now co-leads seeds and pays partly in compute (Potential Sciences). The pattern looks like industrial policy, with each country backing its own champions. France's Bpifrance joined Orakl's Series A as a co-investor (Nov 12), fitting the same co-investor pattern. Shanghai's state tech investor leading Tourson Intelligence's Pre-A (Nov 9) is another local-lead case, two weeks after China Life Capital led BioGeometry's A+. The US joins through IQT, the intelligence community's venture arm, which backed Tesorai's $5.3M seed (Nov 18) for re-mining archived proteomics data, after its earlier stake in Lila Sciences. Oman's lead on MegaRobo's round of nearly $200M (Nov 19) breaks the co-investor pattern at scale: a Gulf sovereign leading a late round in a Chinese lab-automation company, with Belt and Road expansion as the stated use. The newest step, Shanghai's state manager in Xellar (Nov 18), shows state money moving from models into the human-tissue data that trains them. Local Chinese state money is also following design into production: a Guangming district group joined Liying Bio's Series A+ (Nov 27), which pays for GMP capacity and design-and-test machines rather than a drug pipeline. The UK's Dec 17 Mission One award is the first step on this chain that buys no stake at all: £34.5M through UKRI for open datasets, models and tools any scientist can use, with the call detailed in January — states funding the shared layer as private money concentrates in proprietary models."
     },
     {
       "id": "c-downstream",
@@ -5409,6 +5419,90 @@
       "url": "https://www.businesswire.com/news/home/20261215156370/en/Ibex-and-Proscia-Awarded-$1.2M-to-Accelerate-AI-Driven-Diagnostics-for-Precision-Oncology",
       "source_name": "Businesswire",
       "note": "Binational government grant, not a commercial payment; the joint product is in development and not cleared for clinical use."
+    },
+    {
+      "id": "p-lilly-edison",
+      "date": "2026-12-17",
+      "type": "Partnership",
+      "company": "Edison Scientific",
+      "sector": "Foundation models & platforms",
+      "round": "Multi-year research collaboration: scientific agents across Lilly discovery research",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed (no upfront, milestones or term given)",
+      "payers": [
+        {
+          "name": "Eli Lilly",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://edisonscientific.com/news/edison-announces-agreement-with-eli-lilly",
+      "source_name": "Edison Scientific (company release)",
+      "note": "Edison's third pipeline-wide pharma deployment of 2026, after Incyte (May) and Pfizer (Oct 29); none disclosed terms. Also covers post-trained and bespoke models and research benchmarks."
+    },
+    {
+      "id": "p-ukri-mission-one",
+      "date": "2026-12-17",
+      "type": "Partnership",
+      "company": "UK Research and Innovation (Mission One consortium)",
+      "sector": "Foundation models & platforms",
+      "round": "Public award to a UK-led consortium for open datasets, models and tools",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "£34.5M (call details due January 2027)",
+      "payers": [
+        {
+          "name": "UK government (UKRI)",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+      "source_name": "GOV.UK",
+      "note": "Not a company deal: a single pre-competitive research award towards a 100-day preclinical discovery target by 2030. Cash left null because the figure is in sterling and the release prints it without a currency symbol."
+    },
+    {
+      "id": "v-biowings",
+      "date": "2026-12-18",
+      "type": "Venture",
+      "company": "Biowings Therapeutics (生鹜医药)",
+      "sector": "Protein & antibody design",
+      "round": "Seed",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Over RMB 100M (exact size undisclosed)",
+      "payers": [
+        {
+          "name": "Qiming Venture Partners",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Yuanhe Holdings",
+          "kind": "Sovereign & state"
+        },
+        {
+          "name": "Herb Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Yirui Star Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Futeng Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Tianwu Technology",
+          "kind": "AI biotech"
+        }
+      ],
+      "url": "https://news.pedaily.cn/202612/573385.shtml",
+      "source_name": "PEdaily (投资界)",
+      "note": "Spun out of protein-AI firm Tianwu in March 2026, which keeps control and the Venus models; more than ten biologics programs. Round size given only as 'over RMB 100M', so amounts left null."
     }
   ]
 }
