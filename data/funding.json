@@ -1,27 +1,7 @@
 {
-  "last_updated": "2026-12-17T13:56:10.159428+00:00",
-  "count": 14,
+  "last_updated": "2026-12-18T13:33:32.948962+00:00",
+  "count": 20,
   "items": [
-    {
-      "id": "602c85cf10",
-      "title": "NSF Graduate Research Fellowship Program (GRFP)",
-      "source": "NSF GRFP",
-      "type": "Fellowship",
-      "url": "https://www.nsfgrfp.org/",
-      "description": "The NSF GRFP recognizes and supports outstanding graduate students in NSF-supported STEM disciplines. Fellows receive a 3-year annual stipend of $37,000 along with a $16,000 cost of education allowance.",
-      "deadline": "October (annually)",
-      "amount": "$37,000/year stipend + $16,000 education allowance",
-      "posted": null,
-      "relevance_score": 8,
-      "tags": [
-        "NSF",
-        "Fellowship",
-        "Graduate",
-        "STEM",
-        "AI",
-        "Biomedical"
-      ]
-    },
     {
       "id": "f98ce4034e",
       "title": "Hertz Graduate Fellowship Award",
@@ -59,6 +39,23 @@
       ]
     },
     {
+      "id": "c9ffebc174",
+      "title": "Fellowship & Fully Funded Graduate School Lists",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/fellowships/",
+      "description": "The Woodrow Wilson Teaching Fellowship was a 3-year fellowship for talented individuals with Science, Technology, Engineering and Math (STEM) backgrounds who are interested in teaching in high-needs secondary schools. Fellows come from a wide range of backgrounds, but share in their commitment to ST",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 2,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
+      ]
+    },
+    {
       "id": "884cab15a2",
       "title": "PhD & Postdoc Transition",
       "source": "HHMI",
@@ -90,6 +87,108 @@
         "HHMI",
         "Biomedical",
         "Life Sciences"
+      ]
+    },
+    {
+      "id": "47ad953502",
+      "title": "32 Summer Fellowships in Europe for U.S. Citizens",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/fellowships/32-summer-fellowships-in-europe-for-u-s-citizens/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
+      ]
+    },
+    {
+      "id": "ab19b612d9",
+      "title": "15 Short-Term International Exchange Fellowships",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/fellowships/15-short-term-international-exchange-fellowships/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
+      ]
+    },
+    {
+      "id": "9d4eabdc7b",
+      "title": "15 Creative Arts Fellowships for Social Justice Activists",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/fellowships/15-creative-arts-fellowships-for-social-justice-activists/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
+      ]
+    },
+    {
+      "id": "e4d123cb57",
+      "title": "20 Fellowships and Grants for Emerging Writers",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/fellowships/12-fellowships-and-grants-for-emerging-writers/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
+      ]
+    },
+    {
+      "id": "9785157f19",
+      "title": "Isabella Wilson on Finding Her Story Through a CIEE Study Abroad Fellowship",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/interviews/isabella-wilson-on-finding-her-story-through-a-ciee-study-abroad-fellowship/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
+      ]
+    },
+    {
+      "id": "937531e614",
+      "title": "Sahana Shah on Applying Twice to Fulbright Spain and Uniting Research with Advocacy",
+      "source": "ProFellow",
+      "type": "Fellowship",
+      "url": "https://www.profellow.com/interviews/sahana-shah-on-applying-twice-to-fulbright-spain-and-using-her-award-to-unite-research-with-advocacy/",
+      "description": "",
+      "deadline": null,
+      "amount": null,
+      "posted": null,
+      "relevance_score": 1,
+      "tags": [
+        "Fellowship",
+        "STEM",
+        "Aggregator"
       ]
     },
     {
