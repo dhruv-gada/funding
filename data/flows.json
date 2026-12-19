@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T21:47:00+00:00",
+  "last_updated": "2026-12-19T14:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -93,9 +93,14 @@
           "label": "GSK buys time-series immune data instead: an exclusive licence to Onyx Bio's longitudinal cohort",
           "amount": "Undisclosed",
           "deal": "p-gsk-onyx"
+        },
+        {
+          "label": "Hospital archives join the data race: Intermountain Health opens 60 years of records and 5M specimens to Noetik",
+          "amount": "Undisclosed",
+          "deal": "p-noetik-intermountain"
         }
       ],
-      "insight": "Isomorphic has now raised $7.1B in six months ($2.1B in May, $5B on Nov 17) without human data, and the buyers have widened from Alphabet, Thrive and sovereign funds (MGX, Temasek, UK Sovereign AI Fund) to generalist growth firms (Greenoaks, Sequoia, a16z). Pharma pays for access, Gulf states offer data, and Alphabet also funds shared cell data with an early-access window, while GSK, Pfizer and Sanofi joined a licensed rival dataset (Cascade). The next step to watch is the first clinical candidate, which is what this price has to be earned against. The open-model alternative is getting funded too: Boltz, whose open structure models compete with AlphaFold-family tools, raised a $110M Series A (Nov 18) led by Bessemer with a16z, also an Isomorphic investor, backing both. Two days after the close, Merck became the fourth big-pharma partner (Nov 19), and the deal lets Isomorphic co-fund development for higher royalties: the first sign the new money may go into sharing clinical risk on partnered drugs, not just its own pipeline. The AlphaFold lineage is also paying off outside Alphabet: Latent Labs, founded by AlphaFold 2 co-developer Simon Kohl and backed by Jeff Dean and Dario Amodei personally, signed AbbVie on Dec 10 for custom models only AbbVie can use, on $75M raised, a fraction of Isomorphic's capital for a similar pharma customer. On Dec 10 DeepMind added the signalling layer, publishing more than 154.6 million kinase-substrate predictions through EMBL-EBI, but under non-commercial terms and without the weights, nine days after CellGemma went out under Apache 2.0: Alphabet gives away what wins academic goodwill and keeps the drug-target-relevant part on a shorter leash, with the commercial route running through Isomorphic. The pharma counter-move got a second form on Dec 16: rather than joining another consortium, GSK licensed exclusive access to a nine-week-old startup's longitudinal immune cohort, betting that repeat measurements on the same people are the input neither AlphaFold's structures nor an open cell atlas can supply."
+      "insight": "Isomorphic has now raised $7.1B in six months ($2.1B in May, $5B on Nov 17) without human data, and the buyers have widened from Alphabet, Thrive and sovereign funds (MGX, Temasek, UK Sovereign AI Fund) to generalist growth firms (Greenoaks, Sequoia, a16z). Pharma pays for access, Gulf states offer data, and Alphabet also funds shared cell data with an early-access window, while GSK, Pfizer and Sanofi joined a licensed rival dataset (Cascade). The next step to watch is the first clinical candidate, which is what this price has to be earned against. The open-model alternative is getting funded too: Boltz, whose open structure models compete with AlphaFold-family tools, raised a $110M Series A (Nov 18) led by Bessemer with a16z, also an Isomorphic investor, backing both. Two days after the close, Merck became the fourth big-pharma partner (Nov 19), and the deal lets Isomorphic co-fund development for higher royalties: the first sign the new money may go into sharing clinical risk on partnered drugs, not just its own pipeline. The AlphaFold lineage is also paying off outside Alphabet: Latent Labs, founded by AlphaFold 2 co-developer Simon Kohl and backed by Jeff Dean and Dario Amodei personally, signed AbbVie on Dec 10 for custom models only AbbVie can use, on $75M raised, a fraction of Isomorphic's capital for a similar pharma customer. On Dec 10 DeepMind added the signalling layer, publishing more than 154.6 million kinase-substrate predictions through EMBL-EBI, but under non-commercial terms and without the weights, nine days after CellGemma went out under Apache 2.0: Alphabet gives away what wins academic goodwill and keeps the drug-target-relevant part on a shorter leash, with the commercial route running through Isomorphic. The pharma counter-move got a second form on Dec 16: rather than joining another consortium, GSK licensed exclusive access to a nine-week-old startup's longitudinal immune cohort, betting that repeat measurements on the same people are the input neither AlphaFold's structures nor an open cell atlas can supply. A day later the sellers widened again: Intermountain Health, a 34-hospital Utah system that already holds equity in Noetik from its 2024 Series A, opened selected de-identified records, pathology images and biospecimens from more than 60 years and over 5 million specimens, with no price stated in either direction. So the three routes to human data are now priced three different ways — open and non-exclusive from research charities, exclusive and undisclosed from a startup cohort, and equity-for-access from a hospital system — and only Noetik's own January GSK deal ($50M of upfront and near-term capital plus annual fees) has put a public number on any of it."
     },
     {
       "id": "c-ailabs",
@@ -5503,6 +5508,27 @@
       "url": "https://news.pedaily.cn/202612/573385.shtml",
       "source_name": "PEdaily (投资界)",
       "note": "Spun out of protein-AI firm Tianwu in March 2026, which keeps control and the Venus models; more than ten biologics programs. Round size given only as 'over RMB 100M', so amounts left null."
+    },
+    {
+      "id": "p-noetik-intermountain",
+      "date": "2026-12-18",
+      "type": "Partnership",
+      "company": "Noetik",
+      "sector": "Foundation models & platforms",
+      "round": "Research collaboration for clinical records, pathology images and biospecimens",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed (no terms or duration given)",
+      "payers": [
+        {
+          "name": "Intermountain Health",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [],
+      "url": "https://finance.yahoo.com/healthcare/articles/noetik-expands-patient-biology-ai-140000802.html",
+      "source_name": "Business Wire (company release)",
+      "note": "No money disclosed in either direction. Intermountain Ventures already backed Noetik's $40M Series A in 2024, so the consideration may be equity and access rather than cash; payer kind left Undisclosed for that reason."
     }
   ]
 }
