@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-20T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 20, 2026",
+  "last_updated": "2026-12-20T22:10:00+00:00",
+  "run_label": "Evening brief · Dec 20, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. No qualifying deals landed overnight, so nothing new to evidence and nothing that dates an existing idea; eleven ideas stay active, one above the six-to-ten band, which is itself the reason not to add a twelfth. The two angles on the bench — a degrader-specific ternary-complex benchmark and a multimodal hospital-archive project — keep waiting for a retirement to open room.",
+  "since_last_run": "No changes to the ideas this run. Nothing qualifying was announced over the weekend, so there is no new evidence to attach and nothing that dates an existing idea; eleven ideas stay active, one above the six-to-ten band, which is itself the reason not to add a twelfth. The two angles on the bench - a degrader-specific ternary-complex benchmark and a multimodal hospital-archive project - keep waiting for a retirement to open room.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
