@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T22:05:00+00:00",
-  "run_label": "Evening brief · Dec 19, 2026",
+  "last_updated": "2026-12-20T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 20, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No ideas added or retired; two were re-evidenced and their dataset links re-checked. Isomorphic's $12M upfront to Captor Therapeutics for degrader chemistry (Dec 17) was added to the dynamics-versus-static-affinity idea, because a transient ternary complex is the hardest version of exactly the question that project asks, and the best-funded single-structure platform has just paid cash for wet-lab chemistry rather than predicting it. The OpenAI Foundation's $200M of TB and newborn grants (Dec 16), which fund AI-designed vaccine candidates and prediction algorithms, was added to the machine-conjecture-triage idea: two frontier-AI nonprofits are now paying academic labs to act on machine-generated proposals without any published measure of novelty. MISATO (CC BY 4.0, 193.2 GB), PLINDER (Apache 2.0 with CC BY and CC BY-SA parts, 400k+ systems), mdCATH (CC BY 4.0, 3.3 TB in the summary table), the Claude Conjectures catalog, the Europe PMC Articles REST API and the InterPro 110.0 release notes all still resolve, and the access wording on the last three was tightened to match what their pages actually say. Eleven ideas stay active, one above the six-to-ten band, so no new idea was added: a degrader-specific ternary-complex benchmark and a multimodal hospital-archive angle both have a case now and stay on the bench until a retirement opens room.",
+  "since_last_run": "No changes to the ideas this run. No qualifying deals landed overnight, so nothing new to evidence and nothing that dates an existing idea; eleven ideas stay active, one above the six-to-ten band, which is itself the reason not to add a twelfth. The two angles on the bench — a degrader-specific ternary-complex benchmark and a multimodal hospital-archive project — keep waiting for a retirement to open room.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",

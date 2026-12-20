@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-19T22:05:00+00:00",
-  "run_label": "Evening brief · Dec 19, 2026",
+  "last_updated": "2026-12-20T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 20, 2026",
   "window_days": 45,
   "analysis": {
     "headline": "Alphabet's Isomorphic Labs paid a small Warsaw-listed degrader company $12M upfront and agreed to fund its research, the first time this year the AI side of a pharma-AI deal is the one writing the cheque — and the OpenAI Foundation put $200M into academic TB and newborn-health R&D, the second frontier-AI nonprofit in a week to fund biology at agency scale.",
-    "summary": "Two qualifying items this run, both of them AI money flowing outward rather than pharma money flowing in. Captor Therapeutics disclosed on Dec 17 a research collaboration with Isomorphic Labs worth $12M upfront in two tranches plus unquantified milestones, with Isomorphic paying the research costs and Captor keeping its own degrader programmes; its shares rose about 16% on the day. And the OpenAI Foundation announced $200M of first grants against tuberculosis and newborn mortality on Dec 16, including $77.2M to a University of Cape Town-led consortium for AI-designed TB vaccine candidates and $37.4M to a Northwestern-led newborn early-warning study. Closed bio × AI venture in the trailing 7 days is about $249M — Terray's $157M Series C and Polyphron's $81.5M Series A (both Dec 16) carry it, with Delightful AI's $12.5M seed now outside the week — and the 45-day disclosed closed total stays at about $5.77B across a window that still begins on Nov 4.",
+    "summary": "Nothing qualifying was announced between yesterday evening and this morning, so the window's two newest items still stand: Captor Therapeutics' Dec 17 research collaboration with Isomorphic Labs, worth $12M upfront in two tranches plus unquantified milestones with Isomorphic paying the research costs, and the OpenAI Foundation's $200M of first grants against tuberculosis and newborn mortality on Dec 16, led by $77.2M to a University of Cape Town consortium for AI-designed TB vaccine candidates. Closed bio × AI venture in the trailing 7 days is about $249M, carried by Terray's $157M Series C and Polyphron's $81.5M Series A (both Dec 16) with Case45's $7.4M and Harbor's $3.4M seeds behind them. The 45-day disclosed closed total stays at about $5.77B, in a window that now starts on Nov 5.",
     "themes": [
       {
         "title": "AI labs move from vendor to drug owner, and design platforms find new kinds of buyers",
@@ -340,13 +340,13 @@
       }
     ],
     "watchlist": [
-      "Whether the Captor terms fill in: the targets, the modality scope, the term, the milestone ladder — Captor's annual report is the likeliest place — and when the second tranche lands.",
+      "Whether the Captor terms fill in: the targets, the modality scope, the term and the milestone ladder — Captor's annual report is the likeliest place — and when the second tranche lands.",
       "Whether other AI platforms start paying outward: watch small listed degrader, peptide and delivery companies for research deals funded by a well-capitalised AI designer rather than by pharma.",
       "Whether anyone puts a number on private biology data, after five agreements since Dec 10 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity.",
       "Whether the frontier-AI nonprofits' money reaches benches: which models the OpenAI Foundation's six grantees actually use, whether Cape Town publishes AI-designed TB antigen candidates, and whether Anthropic names its first Conjectures grantees in January as planned.",
-      "Year-end and J.P. Morgan setup: whether any AI-native drug developer files publicly for a US IPO before the meeting, what the UK's January Mission One call requires of its consortium, and whether milestone cash (after Iambic's second Takeda payment) gets disclosed by any private AI designer."
+      "The holiday lull and the J.P. Morgan setup: whether deal flow stays this thin into the new year, whether any AI-native drug developer files publicly for a US IPO before the meeting, and what the UK's January Mission One call requires of its consortium."
     ],
-    "since_last_run": "Two new items since this morning, both of them AI money going out rather than coming in. Captor Therapeutics × Isomorphic Labs (signed Dec 17, disclosed to the Warsaw exchange and picked up on Dec 18) is the first deal this year in which Isomorphic is the payer: $12M upfront in two tranches, unquantified milestones, and Isomorphic covering the research costs for work on targeted protein degradation whose scope neither side published; Captor's shares rose about 16% on the session. And the OpenAI Foundation's $200M of first High-Burden Diseases grants (Dec 16) was missed by this morning's run: six awards against tuberculosis and newborn mortality, the three reported cheques being $77.2M to a University of Cape Town consortium for AI-designed vaccine candidates, $37.4M to Northwestern for newborn deterioration prediction and $18.6M to Simprints. The Alphabet/Isomorphic, OpenAI and Anthropic movers were rewritten accordingly. No prediction came true or failed. Two standing calls were retired without resolving, to keep the list at six: the one on research-agent deals never disclosing a price (now folded into the data-price call and the watchlist) and the one on a second private designer disclosing a received milestone (kept in the watchlist instead). In their place is a new call that a second AI design company pays a biotech cash upfront for chemistry, lab capability or an asset within four months. The trailing-7-day closed venture total falls from about $262M to about $249M purely because Delightful AI's $12.5M seed (Dec 11) aged out of the week; the 45-day total is unchanged at about $5.77B and nothing left the 45-day window, which still starts on Nov 4. Screened out this run: Lilly's $65M upfront expansion of its PeptiDream display-platform deal (Dec 17), which no source describes as AI or ML work; Chai Discovery's $400M Series C at $3.8B, which resurfaced in a Dec 18 newsletter but dates to July and is already in the money map; Edison Scientific's $70M seed, which several aggregators redated to Dec 18 but was announced in December 2025; and Roche's up-to-$1.05B PathAI purchase, a May deal already in the map."
+    "since_last_run": "A quiet run: no new qualifying deals since yesterday evening, and no change to any existing item's status or terms. Searches across AI drug discovery funding, AI biotech M&A, pharma–AI licensing, protein design and computational biology raises, lab automation, diagnostics AI and the named leaders turned up nothing announced on Dec 19 or the morning of Dec 20; the newest items in the file remain Noetik–Intermountain and Biowings' seed, both from Dec 18. One item aged out as the 45-day window moved to Nov 5: UCB's undisclosed Cradle antibody-design deal (Nov 4), which leaves 96 items. The trailing-7-day closed venture total is unchanged at about $249M because nothing aged in or out of the week, and the 45-day total is unchanged at about $5.77B. No prediction came true or failed, so all six stand unchanged, as do the movers. Screened out this run: Pathos AI's $365M Series D, which an aggregator resurfaced this week but which closed in May 2025; Edison Scientific's $70M seed, redated by several feeds to Dec 18 though it was announced in December 2025; Airfield Bio's $285M Series A (Dec 17), a respiratory antibody raise that no source describes as AI-driven; Amazon's up-to-$100M agreement with Lila Sciences, which covers materials discovery rather than biology; and nPhase's $30M Series D for clinical-trial data software, a November round reported on Dec 2 and outside this run's window."
   },
   "items": [
     {
@@ -3939,47 +3939,6 @@
       "url": "https://biospace.com/press-releases/ispecimen-expands-into-ai-powered-drug-discovery-and-disease-trend-monitoring-with-acquisition-of-foldlab-ai-products",
       "source_name": "BioSpace (GlobeNewswire release)",
       "first_seen": "2026-11-06T21:49:14+00:00"
-    },
-    {
-      "id": "2026-11-04-ucb-cradle",
-      "date": "2026-11-04",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Cradle",
-      "counterparty": "UCB",
-      "amount_usd": null,
-      "amount_label": "Undisclosed",
-      "round": "Strategic collaboration (antibody and biologics engineering)",
-      "valuation_label": null,
-      "investors": [
-        "UCB"
-      ],
-      "area": "AI protein & antibody engineering",
-      "summary": "Amsterdam-based Cradle, which sells an AI protein-engineering platform that learns from each round of lab results, signed a strategic collaboration with Belgian drugmaker UCB. UCB will run Cradle's software on selected antibody and biologics discovery projects, from first hits through lead optimization to preclinical readiness; no financial terms, duration or programs were disclosed.",
-      "why_invested": "UCB's research chief frames AI as a support tool for its scientists, with the payoff coming from pairing model predictions with wet-lab testing to reach better molecules faster. Likely also: UCB is assembling a set of outside AI tools around its in-house digital antibody program (it already licenses XtalPi's Ailux structure software and runs the DARC antibody-AI effort with the University of Southampton) rather than betting on one vendor.",
-      "whats_next": "Watch for which UCB programs (immunology or CNS) move onto the platform, whether the deal is later widened across the biologics pipeline, as Cradle's CEO suggested, and whether any financial terms or a first candidate surface. For Cradle, this is a fourth pharma software deal in 2026 after Bayer (January), Lundbeck (June) and Hansa (October); a new funding round would be the next signal.",
-      "why_it_matters": "Antibody-design AI is turning into licensed software that mid-size pharma rolls out program by program, a recurring-seat model that sits apart from the milestone-heavy drug-discovery deals.",
-      "links": [
-        {
-          "title": "BioSpace (PR Newswire): UCB and Cradle collaboration release",
-          "url": "https://biospace.com/press-releases/ucb-advances-its-digital-antibody-engineering-program-with-new-cradle-collaboration"
-        },
-        {
-          "title": "ADVFN: UCB–Cradle release (wire copy)",
-          "url": "https://uk.advfn.com/stock-market/share-news/UCB-advances-its-digital-antibody-engineering-prog/99625609"
-        },
-        {
-          "title": "Cradle: Bayer three-year platform deal (Jan 2026)",
-          "url": "https://www.cradle.bio/blog/bayer-collaboration"
-        },
-        {
-          "title": "Cradle: Lundbeck CNS antibody deal (Jun 2026)",
-          "url": "https://cradle.bio/blog/lundbeck"
-        }
-      ],
-      "url": "https://biospace.com/press-releases/ucb-advances-its-digital-antibody-engineering-program-with-new-cradle-collaboration",
-      "source_name": "BioSpace (PR Newswire release)",
-      "first_seen": "2026-11-04T13:49:31+00:00"
     }
   ]
 }
