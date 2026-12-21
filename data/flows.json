@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T22:10:00+00:00",
+  "last_updated": "2026-12-21T13:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -196,9 +196,14 @@
           "label": "OpenAI's controlling nonprofit funds academic TB and newborn R&D, including AI-designed vaccine candidates",
           "amount": "$200M in grants",
           "deal": "p-openai-foundation-high-burden"
+        },
+        {
+          "label": "An IND drafted by Claude clears the FDA for Enveda's ENV-096",
+          "amount": "No terms",
+          "deal": null
         }
       ],
-      "insight": "The frontier labs have moved from selling models to pharma, to owning drug programs, to funding the experiments: Anthropic's Dec 17 Conjectures catalog puts up to $100M of grants behind hypotheses its agents generated from public data, while OpenAI's network keeps seeding and buying the companies that turn models into assets. A day before that catalog's first full week, OpenAI's own nonprofit parent did the same thing from the other end, putting $200M into six academic and nonprofit projects on tuberculosis and newborn mortality — AI-designed vaccine candidates at the University of Cape Town ($77.2M), newborn deterioration prediction at Northwestern ($37.4M), offline child screening at Simprints ($18.6M) — with more promised in 2027. Between them the two labs' philanthropic arms are now committing grant money at the scale of a mid-size funding agency, which buys them standing in academic biology that no licensing deal does."
+      "insight": "The frontier labs have moved from selling models to pharma, to owning drug programs, to funding the experiments: Anthropic's Dec 17 Conjectures catalog puts up to $100M of grants behind hypotheses its agents generated from public data, while OpenAI's network keeps seeding and buying the companies that turn models into assets. A day before that catalog's first full week, OpenAI's own nonprofit parent did the same thing from the other end, putting $200M into six academic and nonprofit projects on tuberculosis and newborn mortality — AI-designed vaccine candidates at the University of Cape Town ($77.2M), newborn deterioration prediction at Northwestern ($37.4M), offline child screening at Simprints ($18.6M) — with more promised in 2027. Between them the two labs' philanthropic arms are now committing grant money at the scale of a mid-size funding agency, which buys them standing in academic biology that no licensing deal does. On Dec 18 the loop closed on the paperwork: the FDA cleared Enveda's ENV-096 IND, whose Investigator's Brochure and Module 2 summaries Claude drafted under the October alliance - the first public case of an AI-drafted submission accepted by the agency, and a reference the labs could not buy."
     },
     {
       "id": "c-nvidia",
@@ -340,9 +345,14 @@
           "label": "Takeda releases a second preclinical milestone to Iambic",
           "amount": "$4M of over $1.7B",
           "deal": "p-takeda-iambic"
+        },
+        {
+          "label": "Ipsen licenses a Corellia ADC built on Champions Oncology's patient-derived tumour data",
+          "amount": "Up to $880M",
+          "deal": "p-ipsen-corellia"
         }
       ],
-      "insight": "Some AI-first developers in-license assets from other biotechs (here Alphamab, a Chinese biotech), then raise from pharma to develop them. Investor cash goes to buying drugs as well as building models. The newest variant runs the other way: on Dec 16 Korea's JW Holdings became XtalPi's sales channel rather than its customer, so pharma distribution, not just pharma milestones, now carries an AI platform's revenue. The Dec 17 Takeda milestone shows the same pipe running in reverse and in small amounts: $5M of an above-$1.7B headline has actually reached Iambic in ten months, which is what pharma money looks like when it moves on science rather than on signatures."
+      "insight": "Some AI-first developers in-license assets from other biotechs (here Alphamab, a Chinese biotech), then raise from pharma to develop them. Investor cash goes to buying drugs as well as building models. The newest variant runs the other way: on Dec 16 Korea's JW Holdings became XtalPi's sales channel rather than its customer, so pharma distribution, not just pharma milestones, now carries an AI platform's revenue. The Dec 17 Takeda milestone shows the same pipe running in reverse and in small amounts: $5M of an above-$1.7B headline has actually reached Iambic in ten months, which is what pharma money looks like when it moves on science rather than on signatures. Dec 21 adds a third variant: Champions Oncology spent fifteen years selling patient-derived tumour models as a service, built an AI design arm on the same data, and has now licensed its first ADC to Ipsen for up to $880M - services data converted into an asset sale."
     },
     {
       "id": "c-insilico",
@@ -5581,6 +5591,48 @@
       "url": "https://openaifoundation.org/news/high-burden-diseases",
       "source_name": "OpenAI Foundation",
       "note": "Not a company deal: philanthropic grants to academic and nonprofit groups, so cash and headline are left null to keep them out of the commercial totals."
+    },
+    {
+      "id": "p-ipsen-corellia",
+      "date": "2026-12-21",
+      "type": "Partnership",
+      "company": "Corellia AI",
+      "sector": "Protein & antibody design",
+      "round": "Exclusive worldwide licence to one preclinical antibody-drug conjugate",
+      "cash_usd": null,
+      "headline_usd": 880000000,
+      "amount_label": "Undisclosed upfront · up to $880M with milestones · tiered single-digit royalties",
+      "payers": [
+        {
+          "name": "Ipsen",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug/article_ba07dad9-65d0-591a-a43b-d5f07fa7cbaa.html",
+      "source_name": "Ipsen (company release)",
+      "note": "Corellia AI is Champions Oncology's wholly owned therapeutics arm; the upfront was not quantified, so cash is null."
+    },
+    {
+      "id": "p-msd-evaxion-antigens",
+      "date": "2026-12-21",
+      "type": "Partnership",
+      "company": "Evaxion Biotech",
+      "sector": "Protein & antibody design",
+      "round": "Research collaboration: AI-designed antigens for an undisclosed bacterial pathogen",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed (milestone-driven; Evaxion says its runway into late 2027 is unchanged)",
+      "payers": [
+        {
+          "name": "Merck & Co.",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425036/0/en/evaxion-enters-new-research-collaboration-with-msd-to-leverage-ai-immunology-platform-for-novel-bacterial-vaccine-antigen-designs.html",
+      "source_name": "GlobeNewswire (company release)",
+      "note": "Second Evaxion-MSD collaboration; the first led to the 2025 EVX-B3 licence worth up to $592M in milestones plus royalties. MSD is Merck & Co. outside the US and Canada."
     }
   ]
 }
