@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-21T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 21, 2026",
+  "last_updated": "2026-12-22T13:50:00+00:00",
+  "run_label": "Morning brief · Dec 22, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Two pharma companies bought AI-designed molecules on undisclosed upfronts this morning - Ipsen taking a Corellia ADC against up to $880M of milestones and MSD hiring Evaxion's antigen designers a second time - while Enveda disclosed the first IND whose core documents Claude drafted clearing the FDA.",
-    "summary": "Three qualifying items land this run. Ipsen licensed a preclinical antibody-drug conjugate worldwide from Corellia AI, the therapeutics arm of research-services company Champions Oncology, for an unquantified upfront, up to $880M in milestones and tiered single-digit royalties. MSD signed a second research collaboration with Evaxion, this time to redesign antigens for an undisclosed bacterial pathogen so they can actually be manufactured, with no terms disclosed and no change to Evaxion's runway. And Enveda said on Dec 18 that the FDA cleared ENV-096's IND, whose Investigator's Brochure and Module 2 summaries Claude drafted first - about four hours against roughly three months by hand - with human review catching one unit error. Closed bio x AI venture in the trailing 7 days is about $249M, led by Terray's $157M Series C and Polyphron's $81.5M Series A, and the 45-day disclosed closed total is about $5.77B, in a window that now starts on Nov 6.",
+    "headline": "Christmas week opens quiet: nothing new qualified overnight, so the window's story is still pharma buying AI-designed assets with the upfront left blank - Ipsen's Corellia ADC (up to $880M in milestones) and MSD's second Evaxion antigen deal on Dec 21 - alongside Enveda's IND with Claude-drafted core documents clearing the FDA.",
+    "summary": "No qualifying deal landed between the Dec 21 evening brief and this morning. The most recent moves remain Ipsen's worldwide licence of a preclinical Corellia AI antibody-drug conjugate (unquantified upfront, up to $880M in milestones, single-digit royalties), MSD's second Evaxion collaboration to redesign a hard-to-manufacture bacterial antigen (no terms), and Enveda's ENV-096 IND clearance with Claude-drafted Investigator's Brochure and Module 2 summaries. Closed bio x AI venture in the trailing 7 days is about $246M, led by Terray's $157M Series C and Polyphron's $81.5M Series A, and the 45-day disclosed closed total holds at about $5.77B, in a window that now starts on Nov 7.",
     "themes": [
       {
         "title": "Pharma keeps buying AI-designed assets without saying what it paid",
-        "detail": "Ipsen's Corellia licence and MSD's second Evaxion collaboration both landed this morning with the upfront blank, as did Chugai-Frontier's $20M-of-$1.026B structure a week earlier at the other extreme of disclosure. The pattern across the window is consistent: headline biobucks are published, cash is not. Of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia and MSD-Evaxion - only Chugai-Frontier, Gilead-Genesis and Captor-Isomorphic put a number on the money changing hands now. For a company the size of Champions Oncology ($96M market cap) or Evaxion, that silence is itself informative: Evaxion volunteered that the deal does not change its runway, which is close to saying the upfront is small.",
+        "detail": "Ipsen's Corellia licence and MSD's second Evaxion collaboration both landed on Dec 21 with the upfront blank, as did Chugai-Frontier's $20M-of-$1.026B structure a week earlier at the other extreme of disclosure. The pattern across the window is consistent: headline biobucks are published, cash is not. Of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia and MSD-Evaxion - only Chugai-Frontier, Gilead-Genesis and Captor-Isomorphic put a number on the money changing hands now. For a company the size of Champions Oncology ($96M market cap) or Evaxion, that silence is itself informative: Evaxion volunteered that the deal does not change its runway, which is close to saying the upfront is small.",
         "evidence": [
           "2026-12-21-ipsen-corellia-adc",
           "2026-12-21-msd-evaxion-antigens",
@@ -115,10 +115,9 @@
         "player": "Eli Lilly",
         "kind": "Pharma",
         "direction": "Licensing AI platforms for delivery and biologics, taking equity in AI designers, collecting partner data through free federated models, and now buying research agents pipeline-wide",
-        "detail": "Lilly signed METiS for AI-designed lipid nanoparticles (low double-digit millions upfront, up to $1.1B) and on Dec 1 returned to Biolojic Design, its 2021 diabetes-antibody partner, with an upfront, an equity investment and milestones that may pass $1B for AI-designed multispecific antibodies. Lilly Ventures is also in Fathom Therapeutics' $55M Series A for physics-plus-AI small-molecule design, which added Kos on Nov 6, and Fauna Bio named a second obesity target under a 2023 deal on Nov 11. Biogen copied the METiS delivery deal on Nov 30, a sign Lilly's early platform picks are being followed by peers. On Dec 8 Lilly also joined Epana's $118M launch round and works with it through Catalyze360, adding an AI immunology platform to its list of early equity stakes. On Dec 9 Korea's ABL Bio, whose GrabBody-B brain shuttle Lilly licensed in 2025, joined Lilly TuneLab, contributing antibody data to Lilly's shared models in exchange for access, with no fee reported. On Dec 17 it added a fourth mode: a multi-year collaboration with Edison Scientific to build and deploy scientific agents across its discovery research, including molecule-discovery agents, bespoke models and research benchmarks, with no terms disclosed — so Lilly now buys design platforms, takes equity, trades data for model access and rents agents to work over its own data, all at once.",
+        "detail": "Lilly signed METiS for AI-designed lipid nanoparticles (low double-digit millions upfront, up to $1.1B) and on Dec 1 returned to Biolojic Design, its 2021 diabetes-antibody partner, with an upfront, an equity investment and milestones that may pass $1B for AI-designed multispecific antibodies. Fauna Bio named a second obesity target under a 2023 deal on Nov 11. Biogen copied the METiS delivery deal on Nov 30, a sign Lilly's early platform picks are being followed by peers. On Dec 8 Lilly also joined Epana's $118M launch round and works with it through Catalyze360, adding an AI immunology platform to its list of early equity stakes. On Dec 9 Korea's ABL Bio, whose GrabBody-B brain shuttle Lilly licensed in 2025, joined Lilly TuneLab, contributing antibody data to Lilly's shared models in exchange for access, with no fee reported. On Dec 17 it added a fourth mode: a multi-year collaboration with Edison Scientific to build and deploy scientific agents across its discovery research, including molecule-discovery agents, bespoke models and research benchmarks, with no terms disclosed — so Lilly now buys design platforms, takes equity, trades data for model access and rents agents to work over its own data, all at once.",
         "evidence": [
           "2026-12-01-lilly-biolojic",
-          "2026-11-06-fathom-series-a-kos",
           "2026-11-11-lilly-fauna-second-target",
           "2026-11-30-biogen-metis",
           "2026-12-08-epana-launch",
@@ -225,9 +224,8 @@
         "player": "European early-stage investors",
         "kind": "VC",
         "direction": "Backing data-first, trial-simulation and AI-found drug bets",
-        "detail": "Creandum led Atlas Bio's $10M seed, HV Capital led Rivercell's €22M seed, AVP led WhiteLab's $26M Series B, Asabys led ALLOX's $10.5M seed (Oct 29, now outside the window) and PXN Ventures led adsilico's £10M Series A, so European funds are writing larger early cheques for data-first AI biology and virtual-patient simulation. Greek-American Kos Biotechnology Partners took its first AI-discovery stake on Nov 6, joining Fathom's US Series A. Astanor led Biomatter's $18M Series A on Nov 12, with UVC Partners adding to its stake, for AI enzyme design that already has paying customers. On Nov 12 Norrsken VC and Singular co-led Orakl Oncology's $34M Series A for organoid-based trial prediction, with Bpifrance's Patient Autonome Fund among new backers, and Treehouse Delmar put $5M into Switchpoint Bio's blood-biomarker pre-seed on Nov 11. On Dec 1 Concentric and Columbus Venture Partners co-led a $9M first round for Lausanne's Visium, which sells self-hosted AI agents and antibody-developability models to life-science companies. On Dec 1 Salsano Group, an investment group that also holds OpenAI and Anthropic stakes, backed Cambridge's LinkGevity with an undisclosed sum and agreed to lead its Series A for an AI-found anti-necrosis drug. Belgium's Hummingbird Ventures co-led US-based Epana's $118M launch round (Dec 8), a European fund leading a large US AI-biology cheque.",
+        "detail": "Creandum led Atlas Bio's $10M seed, HV Capital led Rivercell's €22M seed, AVP led WhiteLab's $26M Series B, Asabys led ALLOX's $10.5M seed (Oct 29, now outside the window) and PXN Ventures led adsilico's £10M Series A, so European funds are writing larger early cheques for data-first AI biology and virtual-patient simulation. Astanor led Biomatter's $18M Series A on Nov 12, with UVC Partners adding to its stake, for AI enzyme design that already has paying customers. On Nov 12 Norrsken VC and Singular co-led Orakl Oncology's $34M Series A for organoid-based trial prediction, with Bpifrance's Patient Autonome Fund among new backers, and Treehouse Delmar put $5M into Switchpoint Bio's blood-biomarker pre-seed on Nov 11. On Dec 1 Concentric and Columbus Venture Partners co-led a $9M first round for Lausanne's Visium, which sells self-hosted AI agents and antibody-developability models to life-science companies. On Dec 1 Salsano Group, an investment group that also holds OpenAI and Anthropic stakes, backed Cambridge's LinkGevity with an undisclosed sum and agreed to lead its Series A for an AI-found anti-necrosis drug. Belgium's Hummingbird Ventures co-led US-based Epana's $118M launch round (Dec 8), a European fund leading a large US AI-biology cheque.",
         "evidence": [
-          "2026-11-06-fathom-series-a-kos",
           "2026-11-12-biomatter-series-a",
           "2026-11-12-orakl-oncology-series-a",
           "2026-11-11-switchpoint-bio-pre-seed",
@@ -259,15 +257,6 @@
           "2026-11-09-tourson-pre-a-plus",
           "2026-11-18-xellar-strategic-round",
           "2026-12-14-tongyuankang-angel"
-        ]
-      },
-      {
-        "player": "Third Rock Ventures",
-        "kind": "VC",
-        "direction": "Buying AI-designed molecules from Chinese platforms to seed its own companies",
-        "detail": "Third Rock committed up to about $2.16B, with an undisclosed platform fee upfront, for Funnel Biosciences to design antibodies against targets it nominates; it is the firm's second such deal with a Chinese AI designer after a peptide pact with Perpetual Medicine that has already produced a development candidate. A venture firm acting like a pharma licensee is new on this map.",
-        "evidence": [
-          "2026-11-06-third-rock-funnel"
         ]
       },
       {
@@ -369,7 +358,7 @@
       "Whether anyone puts a number on private biology data, after six agreements since Dec 10 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity.",
       "The holiday lull and the J.P. Morgan setup: whether anything else lands in the last week of December, whether an AI-native drug developer files publicly for a US IPO before the meeting, and what the UK's January Mission One call requires of its consortium."
     ],
-    "since_last_run": "Quiet evening: nothing new qualified after this morning's brief, and no tracked item changed status or terms. The file still holds 95 items and none aged out (the 45-day window starts Nov 6). All six predictions and the watchlist stand unchanged; none came true or failed. Movers are unchanged. Checked and screened out: Amgen's deal with Soufflé Therapeutics (Dec 21; $500M upfront, a planned $150M-$200M equity stake and up to $6.35B in milestones for cell-targeted siRNA delivery), the largest biotech deal of the day but one whose release never mentions AI or computational design; GenScript's 13% share jump in Hong Kong on a trade-press report of a tenfold 2027 capacity build tied to AI-discovery demand, which is a stock move rather than a deal; AbInitio Bio's undisclosed follow-on from Tekedia Capital for biomanufacturing prediction models (Dec 9), too old for this window and without a figure; and Genentech-Caris, Scala Biodesign's Series A and Aureka's Series B, which searches resurfaced but which date from December 2025, March 2026 and August 2026. Searches this run covered AI drug discovery funding, AI biotech M&A, pharma-AI partnerships and licensing, protein design and computational biology raises, lab automation, genomics and virtual-cell models, US and Hong Kong IPO filings, Chinese AI-pharma deals and the named leaders. Expect the holiday lull to deepen until J.P. Morgan week in January."
+    "since_last_run": "Quiet overnight: nothing new qualified after the Dec 21 evening brief, and no tracked item changed status or terms. Two items aged out of the 45-day window, which now starts on Nov 7: Third Rock's up-to-$2.16B antibody design deal with Funnel Biosciences and Kos joining Fathom's $55M Series A (both Nov 6). With its only in-window move gone, Third Rock Ventures drops off the movers list, and the Fathom references come out of the Eli Lilly and European early-stage investor entries; the file now holds 93 items. All six predictions and the watchlist stand; none came true or failed. Checked and screened out: Current Research Labs, reported by Forbes on Dec 18 to be in talks to raise at least $200M at a $2.5B valuation, whose team includes RFdiffusion alumni but whose stated work is general machine learning rather than biology; Merda Biopharma's RMB 80M+ A2 round for an LDH inhibitor, an XtalPi incubatee with no AI angle of its own; TeraVax's AI immune-database collaboration with UNC (Dec 8, no terms, outside this run's window); AilsynBio's cumulative fundraising total, which adds no new round to its Hansoh deal already in the file; and Earendil's $1.5B Genentech collaboration, which searches resurfaced but which dates from September. Bio-IT World's Dec 22 money roundup carried no AI-biology round that is not already tracked. Searches this run covered AI drug discovery funding, AI biotech M&A, pharma-AI partnerships and licensing, protein design and computational biology raises, lab automation, genomics and virtual-cell models, US and Hong Kong IPO filings, Chinese AI-pharma deals and the named leaders. Expect little until J.P. Morgan week in January."
   },
   "items": [
     {
@@ -3843,89 +3832,6 @@
       "url": "https://www.sec.gov/Archives/edgar/data/0001697862/000110465926124060/tm2629301d2_ex99-1.htm",
       "source_name": "argenx (SEC 6-K)",
       "first_seen": "2026-11-09T22:03:21+00:00"
-    },
-    {
-      "id": "2026-11-06-third-rock-funnel",
-      "date": "2026-11-06",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Funnel Biosciences",
-      "counterparty": "Third Rock Ventures",
-      "amount_usd": 2160000000,
-      "amount_label": "Undisclosed platform-access fee · up to ~$2.16B",
-      "round": "Multi-target research collaboration",
-      "valuation_label": null,
-      "investors": [
-        "Third Rock Ventures"
-      ],
-      "area": "AI antibody design (China)",
-      "summary": "Funnel Biosciences, a Beijing AI antibody designer co-founded in February 2026 by former MSD researcher Jintan Liu and computational biophysicist Mingchen Chen, will design biologics against several targets picked by Boston venture firm Third Rock. Funnel gets an undisclosed platform-access fee and up to about $2.16B in total if the programs advance; Endpoints and pharmaphorum reported it on Nov 9 and 10.",
-      "why_invested": "Stated by Funnel: its epitope-first generative design, refined with physics-based energy scoring, is meant to crack hard targets such as multi-pass membrane proteins where animal immunisation and phage display struggle, and Third Rock brings translation and company-building. Likely: Third Rock wants de novo antibodies for hard targets to seed its own new companies, sourced from a fast, lower-cost Chinese design shop rather than built in-house.",
-      "whats_next": "No targets, rights split or timelines were disclosed. Watch for the first development candidate (Third Rock's earlier peptide pact with Shanghai's Perpetual Medicine produced one in under 18 months), a Third Rock company launched around a Funnel antibody, Funnel's own first financing, and any US scrutiny of China-sourced biologics.",
-      "why_it_matters": "A US venture firm, not a pharma, is now signing pharma-style biobucks deals with Chinese AI designers to stock its company-creation pipeline, so China's AI biologics shops have a second kind of Western buyer.",
-      "links": [
-        {
-          "title": "Endpoints: Third Rock enters $2B partnership with AI-focused Chinese biotech",
-          "url": "https://endpoints.news/third-rock-enters-2b-partnership-with-ai-focused-chinese-biotech/"
-        },
-        {
-          "title": "pharmaphorum: Third Rock in $2bn drug-hunting pact with China's Funnel",
-          "url": "https://pharmaphorum.com/news/third-rock-2bn-drug-hunting-pact-chinas-funnel"
-        },
-        {
-          "title": "VCBeat: Funnel announces multi-target AI antibody collaboration with Third Rock",
-          "url": "https://www.vcbeathealth.com/article/64158"
-        }
-      ],
-      "url": "https://endpoints.news/third-rock-enters-2b-partnership-with-ai-focused-chinese-biotech/",
-      "source_name": "Endpoints News",
-      "first_seen": "2026-11-10T21:51:52+00:00"
-    },
-    {
-      "id": "2026-11-06-fathom-series-a-kos",
-      "date": "2026-11-06",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "Fathom Therapeutics",
-      "counterparty": "Sutter Hill Ventures (lead); Kos Biotechnology Partners joins",
-      "amount_usd": null,
-      "amount_label": "Undisclosed (Kos stake in a $55M Series A)",
-      "round": "Series A (extension)",
-      "valuation_label": null,
-      "investors": [
-        "Sutter Hill Ventures",
-        "Kos Biotechnology Partners (Kos BioVentures)",
-        "Lilly Ventures",
-        "Chemistry",
-        "Alexandria Venture Investments",
-        "NY Ventures"
-      ],
-      "area": "Physics-based simulation + AI / small-molecule design",
-      "summary": "Fathom Therapeutics (formerly Atommap), whose team includes people behind the Anton molecular-dynamics supercomputer, designs small molecules with its Microcosmos platform, which mixes quantum chemistry, physics-based simulation of protein motion and machine learning. Greek-American fund Kos Biotechnology Partners said on Nov 6 it has joined Fathom's Sutter Hill-led Series A, now put at $55M; Kos's own cheque was not disclosed.",
-      "why_invested": "Kos says it is betting that simulation-plus-AI raises discovery productivity and opens targets that static-structure methods cannot reach; earlier backers include Lilly Ventures, which ties a large pharma to the approach.",
-      "whats_next": "Fathom hired Bret Williams (ex-Magnet Biomedicine, Relay, Sanofi) as CSO on Oct 29 to turn Microcosmos designs into named programs, so watch for its first disclosed targets, a first pharma partnership, and a Series B once programs reach candidate stage.",
-      "why_it_matters": "A second physics-first chemistry bet in two days (after Potential Sciences) suggests investors now see simulated molecular dynamics, not just more lab data, as a way to beat static structure models on hard targets.",
-      "links": [
-        {
-          "title": "PR Newswire: Kos Biotechnology Partners invests in Fathom Therapeutics",
-          "url": "https://www.prnewswire.com/news-releases/kos-biotechnology-partners-announces-investment-in-fathom-therapeutics-to-advance-novel-ai-driven-drug-discovery-platform-302931959.html"
-        },
-        {
-          "title": "PR Newswire: Fathom names Bret Williams CSO, notes $55M Series A with Lilly Ventures",
-          "url": "https://www.prnewswire.com/news-releases/fathom-therapeutics-appoints-bret-williams-as-chief-scientific-officer-to-translate-microcosmos-insights-into-a-therapeutic-portfolio-302923780.html"
-        },
-        {
-          "title": "Pulse: Fathom's original $47M Series A led by Sutter Hill (April)",
-          "url": "https://www.pulse.bot/venture-capital/news/fathom-therapeutics-scores-47-million-series-a-4768524d-f805-4e7b-aac4-b46bf3276bc1/"
-        },
-        {
-          "title": "BioWorld: Financing supports Fathom's Microcosmos engine",
-          "url": "https://www.bioworld.com/articles/730719-financing-supports-fathom-therapeutics-microcosmos-drug-design-engine"
-        }
-      ],
-      "url": "https://www.prnewswire.com/news-releases/kos-biotechnology-partners-announces-investment-in-fathom-therapeutics-to-advance-novel-ai-driven-drug-discovery-platform-302931959.html",
-      "source_name": "PR Newswire",
-      "first_seen": "2026-11-06T21:49:14+00:00"
     }
   ]
 }
