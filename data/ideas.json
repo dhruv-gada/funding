@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T13:50:00+00:00",
-  "run_label": "Morning brief · Dec 22, 2026",
+  "last_updated": "2026-12-22T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 22, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run: no new deals landed overnight, so no idea gained evidence and none went stale.",
+  "since_last_run": "Updated one idea, added none and retired none. 'Will it get into the cell?' (cyclic-peptide-permeability) gains Insilico's Dec 22 launch of its Peptide42 design engine and LifeStar3 automated peptide lab as evidence, since the new stack screens for binding while permeability still has to be predicted; its two dataset links (CycPeptMPDB and the LiteFold Hugging Face mirror) were re-checked and still resolve. The Corellia terms update does not bear on any current idea.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -423,18 +423,19 @@
       "id": "cyclic-peptide-permeability",
       "status": "Active",
       "first_seen": "2026-11-10T13:58:23+00:00",
-      "updated": "2026-12-17T14:05:00+00:00",
+      "updated": "2026-12-22T21:55:00+00:00",
       "title": "Will it get into the cell? Permeability prediction for cyclic peptides tested on unseen chemistry",
       "kind": "Benchmark",
       "area": "Macrocyclic peptides / ADME prediction",
       "difficulty": "Starter",
       "question": "How far do cyclic-peptide permeability models fall when the test peptides come from scaffolds and source papers the model never saw, and does conformer information beat plain 2D descriptors once the split is honest?",
-      "why_now": "argenx agreed on Nov 9 to pay $550M in cash, up to about $1.15B, for Unnatural Products, whose machine-learning-guided macrocyclic peptides are meant to work as pills, and in October Zealand paid Generate $30M upfront of about $1.2B for AI-designed obesity proteins. Crossing the membrane is the main obstacle for oral and intracellular peptide drugs, and published models are mostly scored on random or diversity-based splits rather than on new chemical series, so the reported accuracy may not survive the way these companies would actually use it. A third signal on Nov 11: Boltz, the open structure-model company, said it is training the ADMET models in its BoltzMol-1 product on Excelra's curated GOSTAR measurements, including Caco-2 permeability, and claims gains on unfamiliar chemistry. That is the same out-of-distribution test this project runs, but on small molecules and with a commercial dataset; an open, honest-split result on peptides would show whether such claims carry over. A fourth signal on Nov 13: Hansoh signed Hong Kong spin-off AilsynBio, for up to RMB317M plus royalties, to find oral cyclic peptides with AI, so two buyers in one week are paying for exactly the class where permeability decides success. The argenx deal closed on Dec 16, so Unnatural Products is now argenx's cyclic peptide hub in Santa Cruz rather than an independent platform, and the permeability question moves inside a large immunology developer that has to make oral peptides work in the clinic.",
+      "why_now": "argenx agreed on Nov 9 to pay $550M in cash, up to about $1.15B, for Unnatural Products, whose machine-learning-guided macrocyclic peptides are meant to work as pills, and in October Zealand paid Generate $30M upfront of about $1.2B for AI-designed obesity proteins. Crossing the membrane is the main obstacle for oral and intracellular peptide drugs, and published models are mostly scored on random or diversity-based splits rather than on new chemical series, so the reported accuracy may not survive the way these companies would actually use it. A third signal on Nov 11: Boltz, the open structure-model company, said it is training the ADMET models in its BoltzMol-1 product on Excelra's curated GOSTAR measurements, including Caco-2 permeability, and claims gains on unfamiliar chemistry. That is the same out-of-distribution test this project runs, but on small molecules and with a commercial dataset; an open, honest-split result on peptides would show whether such claims carry over. A fourth signal on Nov 13: Hansoh signed Hong Kong spin-off AilsynBio, for up to RMB317M plus royalties, to find oral cyclic peptides with AI, so two buyers in one week are paying for exactly the class where permeability decides success. The argenx deal closed on Dec 16, so Unnatural Products is now argenx's cyclic peptide hub in Santa Cruz rather than an independent platform, and the permeability question moves inside a large immunology developer that has to make oral peptides work in the clinic. A fifth signal on Dec 22: Insilico Medicine launched Peptide42, an AI cyclic peptide design engine with multi-parameter ADMET optimisation, and LifeStar3, an automated display-screening lab, and says it will nominate peptide candidates in 2027. Its lab screens for binding; permeability still has to be predicted, which is the step this benchmark tests.",
       "evidence": [
         "2026-11-09-argenx-unnatural-products",
         "2026-10-13-zealand-generate",
         "2026-11-11-excelra-boltz-gostar",
-        "2026-11-13-hansoh-ailsynbio"
+        "2026-11-13-hansoh-ailsynbio",
+        "2026-12-22-insilico-cyclic-peptide-platform"
       ],
       "datasets": [
         {

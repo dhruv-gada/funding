@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T13:50:00+00:00",
+  "last_updated": "2026-12-22T21:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -390,7 +390,7 @@
           "deal": "p-hansa-insilico"
         }
       ],
-      "insight": "About $6.3B in headline value but only about $152M in disclosed upfront cash, which shows how far pharma–AI deals are back-loaded; the newest step, Luoxin (Nov 13), is a Chinese mid-size pharma signing on before any money is fixed. On Dec 3 the same model reached biologics buyers: Hansa Biopharma signed Insilico's Generative Biologics platform to design therapeutic enzymes, a first enzyme licensee, terms undisclosed."
+      "insight": "About $6.3B in headline value but only about $152M in disclosed upfront cash, which shows how far pharma–AI deals are back-loaded; the newest step, Luoxin (Nov 13), is a Chinese mid-size pharma signing on before any money is fixed. On Dec 3 the same model reached biologics buyers: Hansa Biopharma signed Insilico's Generative Biologics platform to design therapeutic enzymes, a first enzyme licensee, terms undisclosed. On Dec 22 Insilico added a cyclic peptide design engine and automated display-screening lab, pointing to peptide candidates in 2027, a second asset class to license on the same model."
     },
     {
       "id": "c-sovereign",
@@ -5601,7 +5601,7 @@
       "round": "Exclusive worldwide licence to one preclinical antibody-drug conjugate",
       "cash_usd": null,
       "headline_usd": 880000000,
-      "amount_label": "Undisclosed upfront · up to $880M with milestones · tiered single-digit royalties",
+      "amount_label": "Upfront + first development milestone $45M combined · up to $880M with milestones · tiered single-digit royalties",
       "payers": [
         {
           "name": "Ipsen",
@@ -5611,7 +5611,7 @@
       "participants": [],
       "url": "https://www.thecanadianpressnews.ca/globenewswire_press_releases/ipsen-strengthens-oncology-pipeline-through-exclusive-licensing-agreement-with-corellia-to-advance-differentiated-antibody-drug/article_ba07dad9-65d0-591a-a43b-d5f07fa7cbaa.html",
       "source_name": "Ipsen (company release)",
-      "note": "Corellia AI is Champions Oncology's wholly owned therapeutics arm; the upfront was not quantified, so cash is null."
+      "note": "Corellia AI is Champions Oncology's wholly owned therapeutics arm. Per Champions' 8-K, the upfront and an initial development milestone total $45M if the milestone is met; the upfront alone is not split out, so cash is null. Signed Dec 18, announced Dec 21."
     },
     {
       "id": "p-msd-evaxion-antigens",
