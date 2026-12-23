@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 22, 2026",
+  "last_updated": "2026-12-23T14:10:00+00:00",
+  "run_label": "Morning brief · Dec 23, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Updated one idea, added none and retired none. 'Will it get into the cell?' (cyclic-peptide-permeability) gains Insilico's Dec 22 launch of its Peptide42 design engine and LifeStar3 automated peptide lab as evidence, since the new stack screens for binding while permeability still has to be predicted; its two dataset links (CycPeptMPDB and the LiteFold Hugging Face mirror) were re-checked and still resolve. The Corellia terms update does not bear on any current idea.",
+  "since_last_run": "No changes to the ideas this run: no new deal qualified overnight, so no idea gained evidence, none was added and none was retired.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
