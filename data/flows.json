@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:58:00+00:00",
+  "last_updated": "2026-12-24T22:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -350,9 +350,14 @@
           "label": "Ipsen licenses a Corellia ADC built on Champions Oncology's patient-derived tumour data",
           "amount": "Up to $880M",
           "deal": "p-ipsen-corellia"
+        },
+        {
+          "label": "Pfizer buys HitGen's bundled libraries, automation and AI optimisation by the programme",
+          "amount": "Undisclosed upfront · over $250M per programme",
+          "deal": "p-pfizer-hitgen"
         }
       ],
-      "insight": "Some AI-first developers in-license assets from other biotechs (here Alphamab, a Chinese biotech), then raise from pharma to develop them. Investor cash goes to buying drugs as well as building models. The newest variant runs the other way: on Dec 16 Korea's JW Holdings became XtalPi's sales channel rather than its customer, so pharma distribution, not just pharma milestones, now carries an AI platform's revenue. The Dec 17 Takeda milestone shows the same pipe running in reverse and in small amounts: $5M of an above-$1.7B headline has actually reached Iambic in ten months, which is what pharma money looks like when it moves on science rather than on signatures. Dec 21 adds a third variant: Champions Oncology spent fifteen years selling patient-derived tumour models as a service, built an AI design arm on the same data, and has now licensed its first ADC to Ipsen for up to $880M - services data converted into an asset sale."
+      "insight": "Some AI-first developers in-license assets from other biotechs (here Alphamab, a Chinese biotech), then raise from pharma to develop them. Investor cash goes to buying drugs as well as building models. The newest variant runs the other way: on Dec 16 Korea's JW Holdings became XtalPi's sales channel rather than its customer, so pharma distribution, not just pharma milestones, now carries an AI platform's revenue. The Dec 17 Takeda milestone shows the same pipe running in reverse and in small amounts: $5M of an above-$1.7B headline has actually reached Iambic in ten months, which is what pharma money looks like when it moves on science rather than on signatures. Dec 21 adds a third variant: Champions Oncology spent fifteen years selling patient-derived tumour models as a service, built an AI design arm on the same data, and has now licensed its first ADC to Ipsen for up to $880M - services data converted into an asset sale. Dec 23 adds a fourth: Pfizer's HitGen collaboration prices an AI optimisation engine as one leg of a chemistry service, per programme and with no upfront disclosed, which is what pharma pays when it wants capacity rather than a stake."
     },
     {
       "id": "c-insilico",
@@ -600,6 +605,27 @@
     }
   ],
   "deals": [
+    {
+      "id": "p-pfizer-hitgen",
+      "date": "2026-12-23",
+      "type": "Partnership",
+      "company": "HitGen",
+      "sector": "Small molecule & peptide design",
+      "round": "Multi-target research collaboration and licence, induced-proximity drugs",
+      "cash_usd": null,
+      "headline_usd": 250000000,
+      "amount_label": "Undisclosed upfront · more than $250M per programme in milestones · tiered royalties",
+      "payers": [
+        {
+          "name": "Pfizer",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact",
+      "source_name": "Fierce Biotech",
+      "note": "Headline is per programme, not per deal; number of targets and programmes undisclosed. HitGen contributes its DNA-encoded libraries, proximity chemistry and HAILO, its AI plus automation optimisation engine; Pfizer has used its libraries since 2017."
+    },
     {
       "id": "p-sanofi-earendil",
       "date": "2026-01-05",

@@ -1,0 +1,462 @@
+{
+  "last_updated": "2026-12-24T22:05:00+00:00",
+  "run_label": "Evening brief · Dec 24, 2026",
+  "analysis": {
+    "headline": "Pfizer ended the holiday lull by renting chemistry rather than buying a model: an induced-proximity collaboration with Chengdu's HitGen worth more than $250M per programme, with the upfront undisclosed like almost every pharma-AI deal this month.",
+    "summary": "One qualifying deal landed since the Dec 23 evening brief: Pfizer's Dec 23 research collaboration and licence with HitGen covering several undisclosed induced-proximity targets, with more than $250M of milestones and royalties per programme and no upfront figure given. That makes seven of the eleven pharma licences and research deals signed in the window with the cash left blank. Closed bio x AI venture dated in the last seven days stays at about $7M (Case45's $7.4M seed), and the 45-day disclosed closed total holds at about $5.77B, still dominated by Isomorphic's $5B round.",
+    "themes": [
+      {
+        "title": "Pharma keeps buying AI-designed chemistry and saying as little as it can about the cash",
+        "detail": "Pfizer's HitGen collaboration (Dec 23) publishes a per-programme ceiling above $250M and no upfront at all, which is the month's pattern in its purest form. Ipsen's Corellia licence and MSD's second Evaxion collaboration landed on Dec 21 the same way; Champions Oncology's 8-K has since narrowed the Corellia figure only to $45M for the upfront and first development milestone combined, about 5% of the $880M headline, without saying how much arrives at signing. Of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia, MSD-Evaxion and now Pfizer-HitGen - only Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B) and Captor-Isomorphic ($12M) put a firm number on the money changing hands now, and Corellia's came only because the sum is material to a small listed parent. HitGen is listed in Shanghai, so its filings may yet name a figure; Evaxion volunteered instead that its deal does not change its runway, which is close to saying the upfront is small.",
+        "evidence": [
+          "2026-12-23-pfizer-hitgen",
+          "2026-12-21-ipsen-corellia-adc",
+          "2026-12-21-msd-evaxion-antigens",
+          "2026-12-14-chugai-frontier-medicines",
+          "2026-12-16-gsk-onyx-bio",
+          "2026-12-17-captor-isomorphic"
+        ]
+      },
+      {
+        "title": "Design models are being bought to fix manufacturability, not just to invent",
+        "detail": "MSD's brief to Evaxion is to make known-protective antigens soluble enough to produce while keeping their fold and immune recognition - a production problem, not a discovery one. Biowings' Dec 18 seed was pitched the same way by its investors, who said the thing AI has to fix in biologics is developability: activity, stability and half-life, with the company reporting affinity, blocking and melting-temperature gains across 222 mutants of a partnered ophthalmic biologic. Lundbeck's Converge Bio deal covers humanization, cross-reactivity and developability rather than de novo design, and Corellia's pitch for its ADC is therapeutic index rather than novelty of target. The commercial value is drifting from 'design something new' toward 'make the thing we already like survive manufacturing and the clinic'. Insilico's Dec 22 peptide lab points the same way from the seller's side: it pairs a design engine with display screens and ADMET optimisation because, for macrocycles, getting a binder is the easy part and getting one that crosses membranes is what buyers pay for.",
+        "evidence": [
+          "2026-12-21-msd-evaxion-antigens",
+          "2026-12-18-biowings-seed",
+          "2026-12-10-lundbeck-converge-bio",
+          "2026-12-21-ipsen-corellia-adc",
+          "2026-12-22-insilico-cyclic-peptide-platform"
+        ]
+      },
+      {
+        "title": "Frontier models move into the regulatory paperwork",
+        "detail": "Enveda's Dec 18 disclosure is the first public case of an IND clearing the FDA whose Investigator's Brochure and Module 2 summaries were drafted by a frontier model, with Enveda's own teams reviewing and finding a single unit-conversion error. It sits on top of a window already full of money for the post-discovery layer: Valkai's more than $250M for agents that run dossiers, pharmacovigilance and trial design, Tacit Labs' $48M for testing where frontier models fail at development steps, and Harbor's $3.4M seed for agents doing trial source-data verification. Discovery deals are still where the headline numbers are, but the documented time savings are landing in the paperwork.",
+        "evidence": [
+          "2026-12-18-enveda-ai-ind",
+          "2026-12-09-valkai-series-c",
+          "2026-12-10-tacit-labs-series-a",
+          "2026-12-14-harbor-seed"
+        ]
+      },
+      {
+        "title": "AI labs and their platforms are on both sides of the cheque, while pharma buys the model as one leg of a service",
+        "detail": "Isomorphic paying Captor $12M upfront and covering joint research costs (Dec 17) still stands as the clearest case of an AI designer buying chemistry rather than selling design. Around it, Anthropic's up-to-$100M Conjectures grants and the OpenAI Foundation's $200M of disease grants have the frontier labs funding outside biology directly, while Enveda's IND shows what the labs get back: a named reference case in a regulated filing. Pfizer-HitGen marks the opposite end of the same market. HitGen sells libraries, automated synthesis and testing, and an AI optimisation engine as one bundle, per programme; the design model is a component, not the asset, and it carries no equity and no named upfront. The money now runs in at least four directions - pharma buying designed assets, pharma renting bundled chemistry-plus-model capacity, AI platforms buying wet-lab capability, and AI labs paying academics to test what their models propose.",
+        "evidence": [
+          "2026-12-17-captor-isomorphic",
+          "2026-12-23-pfizer-hitgen",
+          "2026-12-17-anthropic-conjectures",
+          "2026-12-16-openai-foundation-high-burden",
+          "2026-12-18-enveda-ai-ind"
+        ]
+      }
+    ],
+    "movers": [
+      {
+        "player": "OpenAI",
+        "kind": "AI lab",
+        "direction": "From models to owning life-sciences workflows, to backing clinical-asset buyers, and now to funding academic disease R&D through its controlling nonprofit",
+        "detail": "OpenAI bought Orchestra Bio to put pharma-operations agents into Rosalind and is an investor in Chai, which added Roche on Nov 5 after GSK in October and Gilead on Dec 8. It also works with Formation Bio (with Sanofi), which raised a $600M drug-acquisition fund (Oct 28, now outside the 45-day window). Alumni keep spinning out bio companies: Kevin Weil's Warp launched with $215M and Miles Wang was reported to be raising about $200M (both Oct 22, now outside the 45-day window). Its startup fund led Biossil's $153M round at a reported $1B, and Biossil has started buying shelved clinical drugs (Theriva's SYN-004 on Nov 2). Another alumna is now signing deals: Fidji Simo's ChronicleBio landed its first drug partner on Nov 12, Prolong, which will fund a trial of PP-007 in ME/CFS patients chosen by ChronicleBio's models. On Nov 20 it published MedChemBench, a 99-problem medicinal-chemistry test on which its newest models score about 84%, while noting the result does not show the models can find new drugs. In a Nov 24 preprint it reported that GPT-6.2 helped design proteins tested with Onava: 35 of 322 de novo designs bound their targets and 128 of 182 antibody redesigns kept binding, a capability claim rather than a deal. Its research partners are now raising on that work: Tacit Labs, which co-wrote OpenAI's 750-task LifeSciBench in June, raised a $48M Series A from Sequoia and a16z on Dec 10. Its people also invest personally: Fidji Simo, who runs OpenAI's applications business, is an angel in Gamow Labs' $13.5M pre-seed (Dec 9), whose genome-reading prototype was built on an OpenAI reasoning model. Its nonprofit parent moved too: on Dec 16 the OpenAI Foundation announced its first $200M of High-Burden Diseases grants, six awards across tuberculosis and newborn mortality, with $77.2M to a University of Cape Town consortium for AI-designed TB vaccine candidates, $37.4M to a Northwestern-led newborn early-warning study and $18.6M to the UK nonprofit Simprints for offline child-identification and malnutrition screening. It follows $100M for Alzheimer's in April and $125M in September for building and sharing medical research datasets, and the Foundation says more TB and newborn grants, plus other qualifying diseases, come in 2027.",
+        "evidence": [
+          "2026-11-12-chroniclebio-prolong",
+          "2026-12-08-gilead-chai",
+          "2026-12-09-gamow-labs-pre-seed",
+          "2026-12-10-tacit-labs-series-a",
+          "2026-12-16-openai-foundation-high-burden"
+        ]
+      },
+      {
+        "player": "Anthropic",
+        "kind": "AI lab",
+        "direction": "From selling Claude to pharma to owning drug programs, and now to funding academic biology directly with up to $100M of grants against hypotheses its own agents generated",
+        "detail": "Anthropic's S-1 (Oct 26) frames drug discovery and model-run labs as core uses and names Novo Nordisk, BMS, AbbVie and Sanofi as customers. It disclosed buying Mithril Medicine in July (after Coefficient Bio this spring), is taking its rare-disease antibodies toward candidates in 2027, and its drug R&D head describes two to five active preclinical programs; its Anthology Fund joined Basecamp's $140M. The $70 to $78 range (up to $64.4B plus a $26B private placement) puts it at up to about $1.02T on outstanding shares or about $1.4T fully diluted, and Bloomberg reported orders at about six times the shares on offer by Nov 12; on Nov 18 Anthropic confirmed a price of $83 a share, above the range, selling 980M shares for $81.3B gross, with Nasdaq trading from Nov 19. Per Forbes (Nov 11) it now runs a San Francisco wet lab and intends to hand clinical trials to pharma partners rather than run them itself. Generate Biomedicines' Q3 report (Nov 12) lists a research collaboration with Anthropic on agentic CAR-T design, terms undisclosed. ANT began trading on Nov 19: the first trade was $111.50 and it closed at $97.17, about 17% above the offer price. On Nov 30 The Information reported that Anthropic is trying to license or buy unpublished biotech data (failed experiments, shelved programs, tissue and imaging data, cell-response readouts) to train its models, and that it has research partnerships with six life-sciences groups; leaders at Noetik and Kanvas and DCVC's Jason Pontin were reported as wary or opposed, fearing they would be training a future competitor. No deal, counterparty or price has been named. The S-1, Mithril and Generate CAR-T items (Oct 26–27) have now aged out of the 45-day window; no new Anthropic bio deal has been recorded since, so the evidence now points to deals around it: Salsano, an Anthropic shareholder, backing LinkGevity (Dec 1), Novo Nordisk naming Anthropic among the AI partners for its Waltham lab (Dec 2), and Delightful AI's seed (Dec 11) for selling failed-experiment data to frontier labs. GSK's Onyx Bio licence (Dec 16) is the first disclosed pharma purchase of exclusive longitudinal human data since that report, which sets a competing bidder, if not yet a price, against the frontier labs' own data hunt. On Dec 17 it went a step further and published Claude Conjectures, an open catalog of machine-generated biology hypotheses with up to $100M in grants, $120,000 cash and $100,000 of Claude credits a project, for outside labs to test them, taking no IP and no editorial say, with its own lab reporting early support for four, including a family of programmable gene editors. Its grant programme no longer stands alone: the OpenAI Foundation's $200M of disease grants, announced a day earlier, means two frontier-AI nonprofits are now funding outside biology labs in the same week, from different ends — Anthropic paying to test machine-generated hypotheses, OpenAI's foundation paying for AI-built tools against diseases with no commercial market. On Dec 18 the alliance produced its first regulatory result: Enveda said the FDA cleared the IND for ENV-096, its oral candidate for alcohol-associated liver disease, after Claude drafted the Investigator's Brochure and the Module 2 summaries from the underlying study reports, with Enveda's clinical and quality teams reviewing them and catching one unit-conversion error. Enveda puts the Module 2 first draft at about four hours against roughly three months by hand, and dosing began on Dec 1. It is the first public case of an AI-drafted IND clearing the agency, and it gives Anthropic something its pharma sales pitch did not have: a named sponsor, a real submission and a regulator that accepted it.",
+        "evidence": [
+          "2026-12-01-linkgevity-salsano",
+          "2026-12-02-novo-waltham-ai-lab",
+          "2026-12-11-delightful-ai-seed",
+          "2026-12-16-openai-foundation-high-burden",
+          "2026-12-17-anthropic-conjectures",
+          "2026-12-18-enveda-ai-ind"
+        ]
+      },
+      {
+        "player": "Microsoft & Oracle (and clinical-simulation startups)",
+        "kind": "Big tech",
+        "direction": "Into clinical development through pharma partnerships, with venture money now funding patient simulation too",
+        "detail": "Microsoft is testing digital patient twins and synthetic control arms with Boehringer Ingelheim, and Oracle signed a term sheet with AstraZeneca to use hospital data and AI for trial recruitment. Cloud vendors are pitching at the trial stage, while Google's Isomorphic stays in discovery. Specialists are taking the same tools to smaller sponsors: Unlearn's Nov 12 digital-twin analysis for Structure Therapeutics' oral GLP-1. Venture money is following them: BostonGene's $90M Series B-2 (Dec 2) funds a tumour-and-immune simulation engine that partners already use to plan Phase Ib and expansion cohorts. Agent makers are taking the same job to small biotechs: Noah AI (Dec 3) will pick indications and design early trials for two HiFiBiO programs.",
+        "evidence": [
+          "2026-11-12-unlearn-structure-twins",
+          "2026-12-02-bostongene-series-b2",
+          "2026-12-03-noah-ai-hifibio"
+        ]
+      },
+      {
+        "player": "Alphabet / Isomorphic Labs (and Meta)",
+        "kind": "Big tech",
+        "direction": "Converting the AlphaFold lead into $5B of fresh capital and a fourth big-pharma partner, giving away the cell layer free and the signalling layer on non-commercial terms — and now spending some of that capital buying chemistry from a small listed biotech",
+        "detail": "Isomorphic closed a $5B Series C on Nov 17 (Greenoaks and Sequoia co-led; Alphabet kept investing), six months after $2.1B, with the money earmarked for its IsoDDE engine, biologics, partner research and its own clinical development. It also has a data-access roadmap with Abu Dhabi's health department, and with Google DeepMind and Meta put $300M into Biohub's $1.8B open cell-data coalition, reportedly with a one-year head start on the data. On Nov 19 Merck signed it for one oncology small-molecule target using Merck's proprietary data, with an upfront, milestones and royalties (amounts undisclosed) and an option for Isomorphic to co-fund development for higher royalties, its first new partner since the raise. On Dec 1 Google DeepMind released CellGemma, an open-weights (Apache 2.0) model that predicts how cells respond to gene knockouts and drugs, so Alphabet now funds the data coalition, sells drug design through Isomorphic and gives away the cell-response layer. On Dec 10 it went a layer deeper with AlphaFold Kinome, built with EMBL-EBI and the Francis Crick Institute: more than 154.6 million predictions of which kinase modifies which protein site, free to academics but licensed for non-commercial use only, with the weights held back until the peer-reviewed paper. Read together with CellGemma's Apache 2.0 release nine days earlier, Alphabet is giving the open layer away where it builds goodwill and fencing it where it bears directly on drug targets. On Dec 17 the direction of payment reversed for the first time: Isomorphic agreed to pay Captor Therapeutics $12M upfront in two tranches, plus undisclosed milestones, and to fund the joint research, for a collaboration on targeted protein degradation whose scope neither side published. Degraders are the case where a single predicted structure helps least — the molecule has to hold a target and an E3 ligase together in a short-lived complex — so the deal reads as Isomorphic buying bench experience it cannot generate from public structures, on terms far smaller than the undisclosed upfronts it collects from pharma.",
+        "evidence": [
+          "2026-10-08-isomorphic-series-c-talks",
+          "2026-11-19-merck-isomorphic",
+          "2026-12-01-deepmind-cellgemma",
+          "2026-12-10-deepmind-alphafold-kinome",
+          "2026-12-17-captor-isomorphic"
+        ]
+      },
+      {
+        "player": "NVIDIA",
+        "kind": "Big tech",
+        "direction": "In the cap tables of AI designers that pharma keeps paying, now beside quant funds, and inside lab instruments",
+        "detail": "NVentures joined Basecamp's $140M Series C, NVIDIA-backed Iambic raised $172.5M in its IPO (with the overallotment), and Danaher is building NVIDIA computing and BioNeMo models into its lab instruments. NVIDIA rarely leads, but it now spans model companies, public drug developers and lab hardware. It is also supplying compute in kind to Biohub's virtual-cell coalition. Its two Oct 15 deals (Iambic's IPO and the Danaher instrument tie-up) aged out of the 45-day window this run; its remaining in-window link is as an anchor in Anthropic's $26B private placement alongside the IPO. NVIDIA is also a named backer of Genesis Molecular AI, which won a wider Gilead deal on Dec 2 ($25M upfront, up to $1.3B), so pharma money is now flowing to another company in its portfolio. On Dec 2 it also released two open 5-billion-parameter CodonFM RNA models built with Arc Institute, keeping its free-model push alongside its cap-table bets. On Dec 16 it joined Terray's $157M Series C alongside Jane Street, XTX and Balyasny, adding a third portfolio company (with Genesis and Iambic) that pharma or public markets are already paying.",
+        "evidence": [
+          "2026-12-02-gilead-genesis-expansion",
+          "2026-12-16-terray-series-c"
+        ]
+      },
+      {
+        "player": "Eli Lilly",
+        "kind": "Pharma",
+        "direction": "Licensing AI platforms for delivery and biologics, taking equity in AI designers, collecting partner data through free federated models, and now buying research agents pipeline-wide",
+        "detail": "Lilly signed METiS for AI-designed lipid nanoparticles (low double-digit millions upfront, up to $1.1B) and on Dec 1 returned to Biolojic Design, its 2021 diabetes-antibody partner, with an upfront, an equity investment and milestones that may pass $1B for AI-designed multispecific antibodies. Fauna Bio named a second obesity target under a 2023 deal on Nov 11. Biogen copied the METiS delivery deal on Nov 30, a sign Lilly's early platform picks are being followed by peers. On Dec 8 Lilly also joined Epana's $118M launch round and works with it through Catalyze360, adding an AI immunology platform to its list of early equity stakes. On Dec 9 Korea's ABL Bio, whose GrabBody-B brain shuttle Lilly licensed in 2025, joined Lilly TuneLab, contributing antibody data to Lilly's shared models in exchange for access, with no fee reported. On Dec 17 it added a fourth mode: a multi-year collaboration with Edison Scientific to build and deploy scientific agents across its discovery research, including molecule-discovery agents, bespoke models and research benchmarks, with no terms disclosed — so Lilly now buys design platforms, takes equity, trades data for model access and rents agents to work over its own data, all at once.",
+        "evidence": [
+          "2026-12-01-lilly-biolojic",
+          "2026-11-11-lilly-fauna-second-target",
+          "2026-11-30-biogen-metis",
+          "2026-12-08-epana-launch",
+          "2026-12-09-abl-bio-lilly-tunelab",
+          "2026-12-17-lilly-edison"
+        ]
+      },
+      {
+        "player": "AstraZeneca",
+        "kind": "Pharma",
+        "direction": "Spreading AI bets from discovery through preclinical safety to trials, and now locking in five-year access to oncology patient data",
+        "detail": "AstraZeneca signed insitro for MASH and cardiomyopathy targets, a term sheet with Oracle for AI trial recruitment (starting in Abu Dhabi with M42), a research deal with Tremont AI for AI-read preclinical toxicology (Oct 28, now outside the 45-day window), invested in Multiply Labs' $75M round, partners with Pathos on an ER PROTAC and is exploring up to 30 trials in Abu Dhabi by 2030. On Nov 18 it disclosed a renewal of its Tempus AI oncology data and model collaboration for 2027–2031, about $200M in fees with a $32M yearly minimum.",
+        "evidence": [
+          "2026-11-18-astrazeneca-tempus-renewal"
+        ]
+      },
+      {
+        "player": "Bristol Myers Squibb",
+        "kind": "Pharma",
+        "direction": "Buying equity and access in AI for neurology and trial planning, and now renting autonomous lab capacity",
+        "detail": "BMS led Pathos's $237M Series E, with Alzheimer's as the first focus, and is using Anthropic's Claude to assess early trial plans, with wider work planned for 2027. On Dec 8 it signed Medra to run AI-planned robotic protein production and analytics across its discovery teams, terms undisclosed, adding a make-and-test layer to its design and compute deals.",
+        "evidence": [
+          "2026-12-08-medra-bms"
+        ]
+      },
+      {
+        "player": "argenx",
+        "kind": "Pharma",
+        "direction": "Closing an ML-guided oral peptide buyout and widening AI antibody design in-house",
+        "detail": "After more than two years of collaboration and a minority stake, argenx is paying $550M in cash and up to $595M in milestones for Unnatural Products, which will become its peptide discovery hub. It follows the $2.2B Forte Biosciences purchase in July, which was not an AI deal. On Nov 17 it widened its licence to Cradle's AI protein-engineering software to more antibody programs and scientists after a first phase of lead optimisation, on undisclosed terms, so it is adding AI on both its new peptide side and its core antibody side. The deal completed on Dec 16: Unnatural Products is now a wholly owned subsidiary trading as UNP, an argenx company, keeping its team and leadership in Santa Cruz, which becomes argenx's cyclic peptide hub, with UNP running discovery and argenx taking development and commercialisation.",
+        "evidence": [
+          "2026-11-17-argenx-cradle-expansion",
+          "2026-11-09-argenx-unnatural-products"
+        ]
+      },
+      {
+        "player": "Pfizer",
+        "kind": "Pharma",
+        "direction": "Renting AI-assisted chemistry, shared training data and outside design models by the programme, rather than owning AI companies",
+        "detail": "Pfizer buys capacity, not equity. On Dec 23 it signed HitGen for an undisclosed number of induced-proximity targets, paying an undisclosed upfront against more than $250M of milestones and royalties per programme, and taking any candidate into development itself; HitGen's contribution bundles its DNA-encoded libraries, proximity chemistry and HAILO, its AI-plus-automation optimisation engine. It has used HitGen's libraries since 2017 and belongs to the six-pharma DEL alliance now extended to 2030, so the deal widens a standing supplier relationship rather than starting one, and it follows its two Arvinas degrader deals (2018 and 2021) and the 2024 Triana molecular-glue collaboration. Elsewhere in the window it appears as a customer: Boltz names it among the users of its paid design models (Nov 18) and it was one of eight large partners Chai counted when it signed Gilead (Dec 8). Its late-October moves - running Edison Scientific's Kosmos agent on internal data, and joining GSK and Sanofi in Parse and Nomic's Cascade dataset - have aged out of the window. Still no AI equity stake or acquisition.",
+        "evidence": [
+          "2026-12-23-pfizer-hitgen",
+          "2026-11-18-boltz-series-a",
+          "2026-12-08-gilead-chai"
+        ]
+      },
+      {
+        "player": "Other big & mid-size pharma (Roche, GSK, Astellas, Boehringer, UCB, Pierre Fabre, Hansoh, Luoxin, AbbVie, Novo Nordisk, Merck, MSD, Vertex, Biogen, Gilead, Hansa, Lundbeck, Chugai, Ipsen)",
+        "kind": "Pharma",
+        "direction": "Licensing AI design platforms across their pipelines rather than building them",
+        "detail": "Roche signed Chai (Nov 5) to use Chai-3 and its protein-design software across several discovery programs, a month after GSK widened its own Chai deal following lab tests; UCB signed Cradle (Nov 4), joining Bayer, Lundbeck and Hansa as Cradle customers this year, and argenx widened its own Cradle use on Nov 17. GSK joined the Cascade immune-data consortium (Oct 29, now outside the window), and Boehringer went to Microsoft for trial twins. Pierre Fabre added XtalPi on Nov 9 for de novo small molecules in oncology, on undisclosed terms. Chinese pharma is on the same path: Hansoh signed AilsynBio on Nov 13 for AI-found oral cyclic peptides, up to RMB317M plus royalties, keeping target choice and IP, and Luoxin followed with a non-binding Insilico cooperation for digestive and metabolic disease (filed Nov 13), with no money attached yet. Venture arms are buying in earlier as well: AbbVie Ventures joined PsiThera's $25M on Nov 10 and took a board seat, backing oral small molecules aimed at immune targets AbbVie now hits with antibodies. Novo Nordisk went downstream on Nov 18, pairing its cardiometabolic trial data with nference's real-world health data and AI for precision-trial design, plus a framework to start new AI-native companies. Merck joined the list on Nov 19, hiring Isomorphic's IsoDDE engine for one oncology small-molecule target on its own data, keeping development and sales in-house. Vertex renewed Genomics' human-genetics target platform on Nov 18 for four more years (up to more than $220M plus royalties), and Astellas added Korea's Bionsight on Nov 19 for an AI-designed autoimmune small molecule. Biogen joined on Nov 30, licensing METiS's AI lipid-nanoparticle design for muscle delivery (about $500M in milestones, tiered royalties), the second big drugmaker on that platform after Lilly. Gilead followed on Dec 2 by widening its Genesis Molecular AI collaboration to five small-molecule targets ($25M upfront, up to $1.3B in milestones), its second step with the same partner after the original three-target deal. At the small end, an unnamed top-15 drugmaker started a paid pilot with BullFrog AI on Dec 2 to rank causal drivers of inflammatory disease, with expansion left to a joint review of the results. Novo Nordisk also built rather than licensed on Dec 2, opening a $250M Waltham facility with an autonomous AI lab and the first Novo Horizon incubator, which will give Boston-area startups lab space and early-stage capital from Q1 2027. Hansa Biopharma, a Swedish enzyme specialist, signed Insilico on Dec 3 to design new therapeutic enzymes for its autoimmune pipeline, with no terms disclosed. Gilead moved again on Dec 8, signing Chai Discovery to use its Chai-3 antibody design models across early research after testing them on targets and epitopes it chose, terms undisclosed; with Genesis six days earlier, it now licenses both small-molecule and antibody design from AI startups rather than building either. AbbVie is also a named customer of Valkai's development agents, which raised more than $250M (disclosed Dec 9) and say they serve half of the top-10 pharma companies. AbbVie then made its own design move on Dec 10, signing Latent Labs for its antibody models and agents plus versions built for AbbVie's exclusive use in immunology, neuroscience and oncology, terms undisclosed; with Iambic (September) for small molecules, it now licenses design for both drug classes. Lundbeck added a second antibody-AI vendor on Dec 10, signing Converge Bio for lead optimization across its biologics pipeline (terms undisclosed) on top of its Cradle work, a sign pharma is spreading design work across several vendors rather than standardising on one. Chugai joined on Dec 14, licensing AI-guided covalent oncology small molecules from Frontier Medicines against several undisclosed targets ($20M upfront, up to $1.026B with milestones and royalties), with Frontier finding the leads and Chugai developing and selling them. GSK moved again on Dec 16, licensing exclusive access to Onyx Bio's longitudinal immune cohort data to train AI models of immune change over time, with joint data generation to follow and no terms disclosed: its third distinct AI-data or AI-design position this quarter after the Cascade consortium and its widened Chai deal, and the first of them bought from a company nine weeks out of stealth. Takeda showed what the other end of these contracts looks like on Dec 17, when Iambic said a second preclinical milestone in their February collaboration released a $4M payment, after $1M earlier in the year, in a deal whose success payments could pass $1.7B: among the clearest public evidence that a 2026 AI discovery pact is paying out on preclinical results rather than on signing alone. Two more joined on Dec 21, both without naming an upfront. Ipsen licensed a preclinical antibody-drug conjugate worldwide from Corellia AI - Champions Oncology's design arm, which builds ADCs from its parent's patient-derived tumour models - against up to $880M in milestones and tiered single-digit royalties, taking over all development from IND-enabling studies on; it is Ipsen's latest preclinical ADC option after Foreseen and Sutro, and the first bought from an AI design platform. MSD signed its second research collaboration with Evaxion, applying the Danish company's AI-Immunology platform to redesign antigens for an undisclosed bacterial pathogen that cannot currently be produced solubly; the first collaboration led to MSD licensing EVX-B3 in 2025 against up to $592M of milestones plus royalties, so this is a repeat customer buying a second look at the same platform. Ipsen's Corellia licence now has a partial price: the upfront and first development milestone come to $45M of the $880M headline, per Champions Oncology's 8-K.",
+        "evidence": [
+          "2026-12-10-lundbeck-converge-bio",
+          "2026-12-10-abbvie-latent-labs",
+          "2026-12-09-valkai-series-c",
+          "2026-12-08-gilead-chai",
+          "2026-12-03-hansa-insilico-enzymes",
+          "2026-12-02-novo-waltham-ai-lab",
+          "2026-12-02-bullfrog-ai-top15-pharma-pilot",
+          "2026-12-02-gilead-genesis-expansion",
+          "2026-11-30-biogen-metis",
+          "2026-11-13-luoxin-insilico",
+          "2026-11-19-astellas-bionsight",
+          "2026-11-18-vertex-genomics-extension",
+          "2026-11-19-merck-isomorphic",
+          "2026-11-18-novo-nference",
+          "2026-11-10-psithera-financing",
+          "2026-11-13-hansoh-ailsynbio",
+          "2026-11-09-pierre-fabre-xtalpi",
+          "2026-12-14-chugai-frontier-medicines",
+          "2026-12-16-gsk-onyx-bio",
+          "2026-12-17-iambic-takeda-milestone",
+          "2026-12-21-ipsen-corellia-adc",
+          "2026-12-21-msd-evaxion-antigens"
+        ]
+      },
+      {
+        "player": "Flagship Pioneering",
+        "kind": "VC",
+        "direction": "Merging its US AI platforms into fewer pipeline companies and exporting its company factory to the UK for its patient data",
+        "detail": "Flagship merged Cellarity, Etiome and Empress (together $374M raised) into Etcelera with no new capital disclosed (Oct 29, now outside the window), spun Cellarity's sickle cell drug into its own company, and is lining up a big-pharma alliance for the combined platform. On Nov 16 it committed an initial £100M (~$132M) to its first origination lab outside Massachusetts, in London, to build AI-native biotechs around NHS data with partners including UK Biobank, the Crick and the MHRA, and hopes to draw £500M or more from others. On Nov 11 it also merged Valo Health and Montai Therapeutics under the Valo name and CEO Brian Alexander, combining causal-biology AI with Montai's chemistry platform around a Phase 1 ulcerative colitis drug; no terms or new money were disclosed.",
+        "evidence": [
+          "2026-11-16-flagship-uk-origination-lab",
+          "2026-11-11-valo-montai-merger"
+        ]
+      },
+      {
+        "player": "Generalist growth, software & quant VCs (Sequoia, Greenoaks, a16z, Index, Thrive, Bessemer, Insight, Chemistry, Jane Street, XTX, Balyasny)",
+        "kind": "VC",
+        "direction": "Bringing software-scale cheques to AI drug design, open-model platforms, and now to agents built on frontier models for drug discovery and development",
+        "detail": "Greenoaks and Sequoia co-led Isomorphic's $5B Series C on Nov 17, with Andreessen Horowitz joining as a new investor and Thrive, which led the $2.1B Series B in May, returning. These funds usually back software and frontier AI labs, so their entry treats AI drug design as a platform business rather than a pipeline bet. On Nov 18 Bessemer led Boltz's $110M Series A, with a16z, a seed co-lead, investing again; both firms pitch it as a usage-priced software business whose open models already reach top-20 pharma, the same platform logic they apply to coding tools. Insight Partners co-led Leash Biosciences' $11M with Innovation Endeavors on Nov 24, a smaller cheque with the same software logic: Leash sells lab-measured training environments to AI agent builders rather than drugs. Former Bessemer, a16z and Index partners at Chemistry closed a $500M second fund on Nov 30 that lists drug discovery as one of four areas, treating it as part of physical AI and robotics; it has not yet named a bio investment. The same funds moved downstream on Dec 9: Sequoia, Index and a16z (which says it led the Series C) have put more than $250M into Valkai at a reported $1.5B, backing agents that handle trial design, regulatory filings and safety reporting for pharma rather than molecule design, on the argument that AI-made candidates will otherwise queue up in development. A day later Sequoia and a16z co-led Tacit Labs' $48M Series A (Dec 10), a year-old lab that adapts OpenAI's and Anthropic's general models to drug work; two agent deals in two days from the same funds suggest they see agents on top of frontier models, not new bio models, as the next platform. a16z's speedrun programme also joined Delightful AI's $12.5M seed (Dec 11, led by Nava Ventures), a third bet in three days on the layer that grades and trains general models on scientific work. On Dec 16 the trading firms showed up in size: Jane Street, XTX Ventures, Balyasny and Maverick all took part in Terray's $157M Series C led by Apandion, with Perceptive and Madrona alongside, and Oak HC/FT led Polyphron's $81.5M. Four rounds in eight days (Valkai, Tacit, Delightful, Terray) say non-life-science capital is now setting the price in this field, whether the asset is an agent layer or a measurement platform.",
+        "evidence": [
+          "2026-12-11-delightful-ai-seed",
+          "2026-12-10-tacit-labs-series-a",
+          "2026-12-09-valkai-series-c",
+          "2026-11-18-boltz-series-a",
+          "2026-10-08-isomorphic-series-c-talks",
+          "2026-11-24-leash-bio-financing",
+          "2026-11-30-chemistry-second-fund",
+          "2026-12-16-terray-series-c",
+          "2026-12-16-polyphron-series-a"
+        ]
+      },
+      {
+        "player": "European early-stage investors",
+        "kind": "VC",
+        "direction": "Backing data-first, trial-simulation and AI-found drug bets",
+        "detail": "Creandum led Atlas Bio's $10M seed, HV Capital led Rivercell's €22M seed, AVP led WhiteLab's $26M Series B, Asabys led ALLOX's $10.5M seed (Oct 29, now outside the window) and PXN Ventures led adsilico's £10M Series A, so European funds are writing larger early cheques for data-first AI biology and virtual-patient simulation. Astanor led Biomatter's $18M Series A on Nov 12, with UVC Partners adding to its stake, for AI enzyme design that already has paying customers. On Nov 12 Norrsken VC and Singular co-led Orakl Oncology's $34M Series A for organoid-based trial prediction, with Bpifrance's Patient Autonome Fund among new backers, and Treehouse Delmar put $5M into Switchpoint Bio's blood-biomarker pre-seed on Nov 11. On Dec 1 Concentric and Columbus Venture Partners co-led a $9M first round for Lausanne's Visium, which sells self-hosted AI agents and antibody-developability models to life-science companies. On Dec 1 Salsano Group, an investment group that also holds OpenAI and Anthropic stakes, backed Cambridge's LinkGevity with an undisclosed sum and agreed to lead its Series A for an AI-found anti-necrosis drug. Belgium's Hummingbird Ventures co-led US-based Epana's $118M launch round (Dec 8), a European fund leading a large US AI-biology cheque.",
+        "evidence": [
+          "2026-11-12-biomatter-series-a",
+          "2026-11-12-orakl-oncology-series-a",
+          "2026-11-11-switchpoint-bio-pre-seed",
+          "2026-12-01-visium-first-round",
+          "2026-12-01-linkgevity-salsano",
+          "2026-12-08-epana-launch"
+        ]
+      },
+      {
+        "player": "Crossover & sovereign funds",
+        "kind": "Public-market / sovereign",
+        "direction": "Positioning for AI-biotech IPOs, late rounds and data partnerships",
+        "detail": "ARK and Duquesne indicated about 40% of Iambic's IPO, ARK, Janus Henderson and Driehaus took part in Recursion's $200M follow-on, CPP Investments is in Hexagon's Series C, the UK's Sovereign AI fund co-led Potential Sciences' seed and added supercomputer time, the Abu Dhabi Investment Council and Duke's endowment joined Biossil's $153M round, Abu Dhabi is offering its health data to AI drug companies, and the US Energy Department pledged more than $500M over five years to Biohub's open cell-data effort. Aramco's venture arm Prosperity7 joined INFevo's Chinese virtual-cell Pre-A (more than RMB 100M) on Nov 16. MGX, Temasek and the UK Sovereign AI Fund all returned for Isomorphic's $5B Series C (Nov 17). IQT, the US intelligence community's venture arm, backed Tesorai's $5.3M proteomics-data seed on Nov 18. Oman's sovereign fund led MegaRobo's round of nearly $200M (Nov 19) for AI-run robotic labs, the first Gulf-led lab-automation deal in the window. Perceptive Advisors co-led and BVF Partners joined Epana's $118M launch on Dec 8, crossover money going into an AI-first company before it has named a drug.",
+        "evidence": [
+          "2026-11-16-infevo-pre-a",
+          "2026-10-08-isomorphic-series-c-talks",
+          "2026-11-18-tesorai-seed",
+          "2026-11-19-megarobo-funding",
+          "2026-12-08-epana-launch"
+        ]
+      },
+      {
+        "player": "Chinese state-linked capital",
+        "kind": "Crossover & sovereign",
+        "direction": "Funding domestic AI protein design and, now, the human-tissue data that feeds it",
+        "detail": "China Life Capital led BioGeometry's Series A+ (Oct 28, now outside the 45-day window), taking its Series A past $100M, with China Development Venture Capital and the Shanghai biomedical fund alongside; the company targets bispecific antibody INDs in 2027. Hong Kong is adding a partnership track: BioMap, hosted with support from the Hong Kong Investment Corporation, announced ten named collaborations on Nov 12 (HKU, Harbour BioMed, Revvity, Temasek Life Sciences Laboratory and others) with no disclosed money. Shanghai's state tech investor led the first of Tourson Intelligence's two Pre-A rounds (several hundred million yuan combined, Nov 9), with MegaRobo joining the second, a second state-led bet on a Chinese AI protein designer in two weeks. Shanghai's state investment manager (Shanghai Guotou Xiandao) joined a drugmaker fund, CSPC Guofang, in Xellar's strategic round of tens of millions of yuan (Nov 18) for organ-on-chip data paired with AI, so state money is now paying for the human-tissue data layer as well as the models. On Dec 14 the same pattern reached antibody design: Tongyuankang Biopharma, eighteen months old, closed an angel round above RMB 100M from nine investors including Quzhou's city investment vehicle, Shenzhen Capital Group, Nanjing Innovation Investment and Zhejiang University's technology arm, with the money going to an AI-native design-and-test loop and to manufacturing.",
+        "evidence": [
+          "2026-11-12-biomap-hk-partners",
+          "2026-11-09-tourson-pre-a-plus",
+          "2026-11-18-xellar-strategic-round",
+          "2026-12-14-tongyuankang-angel"
+        ]
+      },
+      {
+        "player": "Chinese venture firms & AI incubators (Qiming, HongShan, Shunwei, Legend, IDG, Haohe, Huagai, XtalPi)",
+        "kind": "VC",
+        "direction": "Incubating domestic copies of US AI-bio models: virtual cells and agent-run clinical development",
+        "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. They follow Golden Tripod's place in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C (Nov 9). Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab. Haohe Capital extended the pattern into manufacturing on Nov 27, leading Liying Bio's Series A+ of more than RMB 100M for AI protein design tied to cell-free expression and GMP production, with a Shenzhen district state group alongside. Huagai Capital joined late in November, leading a more-than-RMB 100M angel round on Nov 26 for Beijing's GeneSight, with iFlytek Ventures among seven backers, for a virtual-cell model trained on patient-sample rather than cell-line perturbations, making four Chinese virtual-cell rounds in under two weeks. Virtual-cell companies are now also tying up with domestic tool makers: Vitaura (FreeS Fund and Baidu among its backers) signed MGI Tech on Dec 9 to produce perturbation data at scale, terms undisclosed. On Dec 14 Huakong Fund, which also backed INFevo, joined Kangjun, Zero One, Kaitai and Qiji in Baiyao Technology's two latest rounds (amounts undisclosed), the fifth Chinese virtual-cell company to raise in about a month and the third to pair its model with an in-house data lab. XtalPi moved from incubator to exporter on Dec 16, giving Korea's JW Holdings a five-year exclusive on sales of its autonomous lab systems to Korean pharma, battery and materials customers after JW Pharmaceutical twice expanded an installation of its own; no terms were disclosed. Qiming led again on Dec 18, putting more than RMB 100M of seed money into Biowings, the biologics company Shanghai protein-AI firm Tianwu spun out in March, with Yuanhe, Herb Capital, Yirui Star and Futeng joining and Tianwu keeping control — model company upstairs, venture-funded asset company below.",
+        "evidence": [
+          "2026-12-14-baiyao-two-rounds",
+          "2026-12-09-vitaura-mgi",
+          "2026-11-26-genesight-angel",
+          "2026-11-16-catax-ai-seed",
+          "2026-11-16-infevo-pre-a",
+          "2026-11-09-tourson-pre-a-plus",
+          "2026-11-09-sanyou-series-c",
+          "2026-11-19-yuanshi-pre-a",
+          "2026-11-18-onex-intelligence-first-round",
+          "2026-11-27-liying-bio-series-a-plus",
+          "2026-12-16-xtalpi-jw-holdings",
+          "2026-12-18-biowings-seed"
+        ]
+      },
+      {
+        "player": "AI platforms buying tool makers (Astromech–Form Bio, Schrödinger–ENPICOM)",
+        "kind": "AI biotech",
+        "direction": "Buying smaller AI tool makers to own more of the design workflow, in stock (private) or cash (listed)",
+        "detail": "Astromech, co-founded by George Church and Ben Lamm and reportedly valued at $3.8B after raising $60M, agreed on Nov 17 to absorb Form Bio's IP, contracts and team for $230M in stock. The combined company pairs cross-species evolutionary models with vector and construct design for human gene therapies and animal health, and inherits Form Bio's pharma users including Eli Lilly. Schrödinger followed on Nov 25 with a cash bolt-on at the listed end, paying about €22M for ENPICOM's antibody sequencing-analytics software to sit in front of its physics-based biologics tools.",
+        "evidence": [
+          "2026-11-25-schrodinger-enpicom",
+          "2026-11-17-astromech-form-bio"
+        ]
+      },
+      {
+        "player": "Public data holders and health systems (Cancer Research Horizons & Royal Surrey NHS, EMBL-EBI & the Crick, Intermountain Health)",
+        "kind": "Public & non-profit data holders",
+        "direction": "Licensing decade-deep archives to AI builders without exclusivity — and, where a system already holds equity, without a disclosed price at all",
+        "detail": "The biggest linked imaging and outcome collections are not in pharma's hands. On Dec 10 Cancer Research Horizons, Cancer Research UK's commercial arm, and Royal Surrey NHS Foundation Trust licensed the OPTIMAM mammography database, more than 10 million images from over 740,000 women with linked screening histories and outcomes, to Partex.AI for an oncology foundation model, non-exclusively and with no disclosed fee, in a resource Royal Surrey says more than 100 academic and commercial groups have already used. The same week EMBL-EBI and the Francis Crick Institute put out AlphaFold Kinome with Google DeepMind, more than 154.6 million kinase-site predictions free to academics but licensed for non-commercial use only, with weights held back pending peer review. Public holders are setting the terms on which commercial AI gets human data, and so far those terms are shared access rather than exclusivity, the opposite of what GSK bought from Onyx Bio and what frontier labs are reportedly chasing. The newest seller is a hospital system rather than a research charity: on Dec 18 Intermountain Health, 34 hospitals and about 400 clinics in Utah, agreed to give Noetik selected de-identified records, pathology images and biospecimens across cancer, liver and inflammatory disease from an archive of more than 60 years and over 5 million specimens, with no terms stated and Intermountain Ventures already on the cap table from Noetik's 2024 Series A. That is a third model alongside the two above: not open non-exclusive licensing and not GSK-style exclusivity, but access traded for a shareholding, which leaves no public price for the data at all and gives the system a stake in whatever the models earn.",
+        "evidence": [
+          "2026-12-10-partex-optimam",
+          "2026-12-10-deepmind-alphafold-kinome",
+          "2026-12-16-gsk-onyx-bio",
+          "2026-12-18-noetik-intermountain"
+        ]
+      },
+      {
+        "player": "UK government (UKRI, Mission One)",
+        "kind": "Sovereign & state",
+        "direction": "Paying for the pre-competitive layer — open data, shared models and tools — rather than backing individual companies",
+        "detail": "The UK's Sovereign AI fund has been taking equity and giving compute all autumn: it co-led Potential Sciences' seed with supercomputer time, and returned for Isomorphic's $5B Series C. On Dec 17 it switched register and committed £34.5M through UKRI to a single UK-led consortium building open datasets, AI models and tools for preclinical discovery, towards a 100-day target by 2030, with the funding call detailed in January and a Mission One Council seated from Wellcome, Boltz, Recursion, the MHRA and EMBL-EBI. That sits alongside Boehringer's £150M UK AI expansion and Flagship's UK origination lab, and it is the first money in this tracker aimed squarely at assets nobody will own.",
+        "evidence": [
+          "2026-12-17-uk-mission-one",
+          "2026-10-08-isomorphic-series-c-talks",
+          "2026-11-16-flagship-uk-origination-lab"
+        ]
+      }
+    ],
+    "predictions": [
+      {
+        "call": "At least one more OpenAI or DeepMind alumni bio startup announces a $100M+ launch round",
+        "timeframe": "Next 3 months",
+        "confidence": "High",
+        "based_on": "Latent Labs (AbbVie, Dec 10), Warp ($215M), Tacit Labs ($48M), Gamow Labs' pre-seed with OpenAI and Meta angels, and the pace of frontier-lab alumni spinouts through the autumn"
+      },
+      {
+        "call": "A buyer of private biology data - pharma or an AI company - discloses a price for it (an upfront, a fee or a named equity stake), rather than leaving terms blank as GSK-Onyx, Vitaura-MGI, Partex-OPTIMAM and Noetik-Intermountain all do",
+        "timeframe": "Next 4 months",
+        "confidence": "Medium",
+        "based_on": "Six data agreements since Dec 10 and not one disclosed number, set against the one priced comparison in this space, Noetik's January GSK deal at $50M of upfront and near-term capital plus annual fees"
+      },
+      {
+        "call": "Pharma-AI discovery licensing deals (not outright acquisitions) keep upfronts below about 5% of headline value, or leave them undisclosed altogether",
+        "timeframe": "Ongoing",
+        "confidence": "High",
+        "based_on": "Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B), Hansoh-AilsynBio (RMB317M total), Biossil-Theriva ($350K of about $91M), Takeda-Iambic (milestones paid so far total $5M against a headline above $1.7B), Ipsen-Corellia, where the upfront plus the first development milestone come to only $45M of $880M, and Pfizer-HitGen, which publishes a per-programme ceiling above $250M and no upfront at all"
+      },
+      {
+        "call": "Another AI-native drug developer files publicly for a US IPO",
+        "timeframe": "By end of Q1 2027",
+        "confidence": "Medium",
+        "based_on": "Iambic's October Nasdaq debut at $16 a share after an AI-designer IPO drought, Insilico's Hong Kong listing, and the J.P. Morgan week window in January"
+      },
+      {
+        "call": "A second sponsor publicly says a frontier model drafted core documents in a regulatory submission that a regulator accepted",
+        "timeframe": "Next 6 months",
+        "confidence": "Medium",
+        "based_on": "Enveda's ENV-096 IND clearance with Claude-drafted Investigator's Brochure and Module 2 summaries (2026-12-18-enveda-ai-ind), its stated intent to push AI drafting further into each filing, and the funding behind regulatory and development agents at Valkai (more than $250M) and Harbor"
+      },
+      {
+        "call": "A second AI design company pays cash upfront to a biotech for chemistry, lab capability or an asset - rather than being paid for design work - in a deal above $5M",
+        "timeframe": "Next 4 months",
+        "confidence": "Medium",
+        "based_on": "Isomorphic's $12M upfront to Captor with research costs covered (2026-12-17-captor-isomorphic), Pathos AI's $125M upfront to Alphamab, Biossil's purchase of Theriva's shelved enzymes, Boltz's data licence from Excelra and Schrodinger's cash purchase of ENPICOM: the best-funded AI platforms have more capital than wet-lab history, and degraders, peptides and delivery are where public structures help least"
+      }
+    ],
+    "watchlist": [
+      "Whether HitGen discloses the Pfizer upfront in a Shanghai filing or its annual report, and whether it ever names a target or programme count - the first chance to see what a bundled chemistry-plus-model deal is actually worth in cash.",
+      "Whether MSD or Evaxion ever name an upfront or a pathogen, and whether the second collaboration converts into a second licence the way EVX-B3 did.",
+      "How far AI drafting goes into filings after Enveda's cleared IND: whether another sponsor says the same, whether Enveda pushes into Module 3 and clinical sections, and whether the FDA says anything about AI-assisted submissions.",
+      "Whether anyone puts a number on private biology data, after six agreements since Dec 10 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity.",
+      "Whether Insilico names a first cyclic peptide target or partner for its new Peptide42 and LifeStar3 stack, and whether its 2027 peptide candidates come with permeability or oral-exposure data rather than binding alone."
+    ],
+    "since_last_run": "One new deal: Pfizer's Dec 23 research collaboration and licence with HitGen for induced-proximity drugs against several undisclosed targets, worth more than $250M per programme in milestones and royalties with the upfront undisclosed (2026-12-23-pfizer-hitgen). It is a borderline-scope item kept in: Fierce's coverage describes only DNA-encoded libraries, while HitGen's own framing and the Chinese coverage put its HAILO engine - AI molecular generation and activity prediction wired to automated synthesis and testing - at the centre of the optimisation work, so the AI is one leg of a bundled chemistry service rather than the product. The file grows to 95 items; nothing aged out, because the 45-day window still starts on Nov 9, and the Nov 9 items leave tomorrow. Changed in the analysis: the headline and summary, the cash-disclosure theme and the AI-labs theme (both now cite HitGen), the Pfizer mover, the third prediction (widened to cover deals that disclose no upfront at all) and a new first watchlist item on whether HitGen's Shanghai filings name a figure. No prediction came true or failed. Checked and screened out: Biod's $2.6M pre-Series A bridge (Dec 23), a Korean vector-vaccine developer whose own sources treat AI antigen design as a complement to its vector platform, and which is veterinary; a Boston Business Journal review of 2026 biotech funding and a Citeline December financing roundup, both commentary rather than deals; and the UniXell Parkinson's cell therapy, which searches surfaced in connection with the Dec 23 Westlake-DAMO report but which is a separate July 2026 FDA clearance with no AI or big-tech involvement in its sources - the Westlake and Alibaba DAMO claim still has no English-language confirmation and stays on the watch list rather than the deal list. Searches resurfaced older tracked or out-of-window items: Chai's rounds, Genentech-Caris (Dec 2025), Automata, Opentrons and Airfield Bio. Searches covered AI drug discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein design and foundation-model raises, lab automation, clinical-trial AI, Hong Kong and Nasdaq listings, Chinese and Korean AI-pharma financing, NVIDIA's venture activity and the named leaders. Expect quiet until J.P. Morgan week in mid-January."
+  },
+  "item_ids": [
+    "2026-12-23-pfizer-hitgen",
+    "2026-12-22-insilico-cyclic-peptide-platform",
+    "2026-12-21-msd-evaxion-antigens",
+    "2026-12-21-ipsen-corellia-adc",
+    "2026-12-18-noetik-intermountain",
+    "2026-12-18-enveda-ai-ind",
+    "2026-12-18-biowings-seed",
+    "2026-12-17-uk-mission-one",
+    "2026-12-17-lilly-edison",
+    "2026-12-17-iambic-takeda-milestone",
+    "2026-12-17-case45-seed",
+    "2026-12-17-captor-isomorphic",
+    "2026-12-17-anthropic-conjectures",
+    "2026-12-16-xtalpi-jw-holdings",
+    "2026-12-16-terray-series-c",
+    "2026-12-16-polyphron-series-a",
+    "2026-12-16-openai-foundation-high-burden",
+    "2026-12-16-gsk-onyx-bio",
+    "2026-12-15-ibex-proscia-bird",
+    "2026-12-15-deepcyte-xellar",
+    "2026-12-14-tongyuankang-angel",
+    "2026-12-14-harbor-seed",
+    "2026-12-14-chugai-frontier-medicines",
+    "2026-12-14-baiyao-two-rounds",
+    "2026-12-11-delightful-ai-seed",
+    "2026-12-10-tacit-labs-series-a",
+    "2026-12-10-resverlogix-ai-biomarker",
+    "2026-12-10-partex-optimam",
+    "2026-12-10-lundbeck-converge-bio",
+    "2026-12-10-deepmind-alphafold-kinome",
+    "2026-12-10-abbvie-latent-labs",
+    "2026-12-09-vitaura-mgi",
+    "2026-12-09-valkai-series-c",
+    "2026-12-09-gamow-labs-pre-seed",
+    "2026-12-09-abl-bio-lilly-tunelab",
+    "2026-12-08-medra-bms",
+    "2026-12-08-gilead-chai",
+    "2026-12-08-epana-launch",
+    "2026-12-03-oncopeptides-mavatar",
+    "2026-12-03-noah-ai-hifibio",
+    "2026-12-03-hansa-insilico-enzymes",
+    "2026-12-02-talus-bio-financing",
+    "2026-12-02-novo-waltham-ai-lab",
+    "2026-12-02-gilead-genesis-expansion",
+    "2026-12-02-bullfrog-ai-top15-pharma-pilot",
+    "2026-12-02-bostongene-series-b2",
+    "2026-12-01-visium-first-round",
+    "2026-12-01-scry-bio-pre-seed",
+    "2026-12-01-linkgevity-salsano",
+    "2026-12-01-lilly-biolojic",
+    "2026-12-01-deepmind-cellgemma",
+    "2026-11-30-chemistry-second-fund",
+    "2026-11-30-biogen-metis",
+    "2026-11-27-liying-bio-series-a-plus",
+    "2026-11-26-genesight-angel",
+    "2026-11-25-schrodinger-enpicom",
+    "2026-11-24-leash-bio-financing",
+    "2026-11-19-yuanshi-pre-a",
+    "2026-11-19-merck-isomorphic",
+    "2026-11-19-megarobo-funding",
+    "2026-11-19-astellas-bionsight",
+    "2026-11-18-xellar-strategic-round",
+    "2026-11-18-vertex-genomics-extension",
+    "2026-11-18-tesorai-seed",
+    "2026-11-18-onex-intelligence-first-round",
+    "2026-11-18-novo-nference",
+    "2026-11-18-boltz-series-a",
+    "2026-11-18-astrazeneca-tempus-renewal",
+    "2026-11-17-astromech-form-bio",
+    "2026-11-17-argenx-cradle-expansion",
+    "2026-10-08-isomorphic-series-c-talks",
+    "2026-11-16-infevo-pre-a",
+    "2026-11-16-flagship-uk-origination-lab",
+    "2026-11-16-catax-ai-seed",
+    "2026-11-13-luoxin-insilico",
+    "2026-11-13-hansoh-ailsynbio",
+    "2026-11-12-unlearn-structure-twins",
+    "2026-11-12-orakl-oncology-series-a",
+    "2026-11-12-chroniclebio-prolong",
+    "2026-11-12-biomatter-series-a",
+    "2026-11-12-biomap-hk-partners",
+    "2026-11-11-valo-montai-merger",
+    "2026-11-11-switchpoint-bio-pre-seed",
+    "2026-11-11-lilly-fauna-second-target",
+    "2026-11-11-excelra-boltz-gostar",
+    "2026-11-10-rakovina-artemis-ai-licence",
+    "2026-11-10-psithera-financing",
+    "2026-11-10-proximal-ventures-fund",
+    "2026-11-10-iorganbio-mitsui",
+    "2026-11-09-tourson-pre-a-plus",
+    "2026-11-09-sanyou-series-c",
+    "2026-11-09-quanome-qai-labs",
+    "2026-11-09-pierre-fabre-xtalpi",
+    "2026-11-09-deeplife-3billion",
+    "2026-11-09-argenx-unnatural-products"
+  ]
+}

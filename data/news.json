@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-24T13:58:00+00:00",
-  "run_label": "Morning brief · Dec 24, 2026",
+  "last_updated": "2026-12-24T22:05:00+00:00",
+  "run_label": "Evening brief · Dec 24, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Christmas Eve morning brings no new AI-biology deal, and with Terray's $157M and Polyphron's $81.5M rounds now past the seven-day mark, December's money story is the stack of pharma licences paying mostly in milestones.",
-    "summary": "No funding round, acquisition, partnership or IPO at the AI-biology intersection was announced between the Dec 23 evening brief and this morning, and no tracked deal changed terms. Closed bio x AI venture dated in the last seven days falls to about $7M (Case45's $7.4M seed; Biowings' seed has no exact size) now that the Dec 16 rounds have aged out. The 45-day disclosed closed total holds at about $5.77B, dominated by Isomorphic's $5B round, in a window that now starts on Nov 9.",
+    "headline": "Pfizer ended the holiday lull by renting chemistry rather than buying a model: an induced-proximity collaboration with Chengdu's HitGen worth more than $250M per programme, with the upfront undisclosed like almost every pharma-AI deal this month.",
+    "summary": "One qualifying deal landed since the Dec 23 evening brief: Pfizer's Dec 23 research collaboration and licence with HitGen covering several undisclosed induced-proximity targets, with more than $250M of milestones and royalties per programme and no upfront figure given. That makes seven of the eleven pharma licences and research deals signed in the window with the cash left blank. Closed bio x AI venture dated in the last seven days stays at about $7M (Case45's $7.4M seed), and the 45-day disclosed closed total holds at about $5.77B, still dominated by Isomorphic's $5B round.",
     "themes": [
       {
-        "title": "Pharma keeps buying AI-designed assets and saying as little as it can about the cash",
-        "detail": "Ipsen's Corellia licence and MSD's second Evaxion collaboration both landed on Dec 21 with the upfront blank; Champions Oncology's 8-K has since narrowed the Corellia figure only to $45M for the upfront and first development milestone combined, about 5% of the $880M headline, still without saying how much arrives at signing. The pattern across the window is consistent: headline biobucks are published, cash is not. Of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia and MSD-Evaxion - only Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B) and Captor-Isomorphic ($12M) put a firm number on the money changing hands now, and Corellia's came only because the sum is material to a small listed parent. Evaxion volunteered that its deal does not change its runway, which is close to saying the upfront is small.",
+        "title": "Pharma keeps buying AI-designed chemistry and saying as little as it can about the cash",
+        "detail": "Pfizer's HitGen collaboration (Dec 23) publishes a per-programme ceiling above $250M and no upfront at all, which is the month's pattern in its purest form. Ipsen's Corellia licence and MSD's second Evaxion collaboration landed on Dec 21 the same way; Champions Oncology's 8-K has since narrowed the Corellia figure only to $45M for the upfront and first development milestone combined, about 5% of the $880M headline, without saying how much arrives at signing. Of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia, MSD-Evaxion and now Pfizer-HitGen - only Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B) and Captor-Isomorphic ($12M) put a firm number on the money changing hands now, and Corellia's came only because the sum is material to a small listed parent. HitGen is listed in Shanghai, so its filings may yet name a figure; Evaxion volunteered instead that its deal does not change its runway, which is close to saying the upfront is small.",
         "evidence": [
+          "2026-12-23-pfizer-hitgen",
           "2026-12-21-ipsen-corellia-adc",
           "2026-12-21-msd-evaxion-antigens",
           "2026-12-14-chugai-frontier-medicines",
           "2026-12-16-gsk-onyx-bio",
-          "2026-12-18-noetik-intermountain",
           "2026-12-17-captor-isomorphic"
         ]
       },
@@ -40,10 +40,11 @@
         ]
       },
       {
-        "title": "AI labs and their platforms are now on both sides of the cheque",
-        "detail": "Isomorphic paying Captor $12M upfront and covering joint research costs (Dec 17) still stands as the clearest case of an AI designer buying chemistry rather than selling design. Around it, Anthropic's up-to-$100M Conjectures grants and the OpenAI Foundation's $200M of disease grants have the frontier labs funding outside biology directly, while Enveda's IND shows what the labs get back in return: a named reference case in a regulated filing. Set against the pharma deals above, the money now runs in three directions at once - pharma buying designed assets, AI platforms buying wet-lab capability, and AI labs paying academics to test what their models propose.",
+        "title": "AI labs and their platforms are on both sides of the cheque, while pharma buys the model as one leg of a service",
+        "detail": "Isomorphic paying Captor $12M upfront and covering joint research costs (Dec 17) still stands as the clearest case of an AI designer buying chemistry rather than selling design. Around it, Anthropic's up-to-$100M Conjectures grants and the OpenAI Foundation's $200M of disease grants have the frontier labs funding outside biology directly, while Enveda's IND shows what the labs get back: a named reference case in a regulated filing. Pfizer-HitGen marks the opposite end of the same market. HitGen sells libraries, automated synthesis and testing, and an AI optimisation engine as one bundle, per programme; the design model is a component, not the asset, and it carries no equity and no named upfront. The money now runs in at least four directions - pharma buying designed assets, pharma renting bundled chemistry-plus-model capacity, AI platforms buying wet-lab capability, and AI labs paying academics to test what their models propose.",
         "evidence": [
           "2026-12-17-captor-isomorphic",
+          "2026-12-23-pfizer-hitgen",
           "2026-12-17-anthropic-conjectures",
           "2026-12-16-openai-foundation-high-burden",
           "2026-12-18-enveda-ai-ind"
@@ -157,9 +158,10 @@
       {
         "player": "Pfizer",
         "kind": "Pharma",
-        "direction": "Renting AI scientists, shared training data and outside design models rather than owning AI companies",
-        "detail": "Pfizer's two late-October moves, running Edison Scientific's Kosmos agent on its internal data and joining GSK and Sanofi as a founding partner in Parse and Nomic's Cascade immune-perturbation dataset (both Oct 29, terms undisclosed), have now aged out of the 45-day window. Inside the window it shows up as a customer rather than an owner: Boltz names Pfizer among the users of its paid design models (Series A, Nov 18), and it is one of the eight big partners Chai counted when it signed Gilead (Dec 8). It has made no AI equity or acquisition move in the window.",
+        "direction": "Renting AI-assisted chemistry, shared training data and outside design models by the programme, rather than owning AI companies",
+        "detail": "Pfizer buys capacity, not equity. On Dec 23 it signed HitGen for an undisclosed number of induced-proximity targets, paying an undisclosed upfront against more than $250M of milestones and royalties per programme, and taking any candidate into development itself; HitGen's contribution bundles its DNA-encoded libraries, proximity chemistry and HAILO, its AI-plus-automation optimisation engine. It has used HitGen's libraries since 2017 and belongs to the six-pharma DEL alliance now extended to 2030, so the deal widens a standing supplier relationship rather than starting one, and it follows its two Arvinas degrader deals (2018 and 2021) and the 2024 Triana molecular-glue collaboration. Elsewhere in the window it appears as a customer: Boltz names it among the users of its paid design models (Nov 18) and it was one of eight large partners Chai counted when it signed Gilead (Dec 8). Its late-October moves - running Edison Scientific's Kosmos agent on internal data, and joining GSK and Sanofi in Parse and Nomic's Cascade dataset - have aged out of the window. Still no AI equity stake or acquisition.",
         "evidence": [
+          "2026-12-23-pfizer-hitgen",
           "2026-11-18-boltz-series-a",
           "2026-12-08-gilead-chai"
         ]
@@ -325,13 +327,13 @@
         "call": "A buyer of private biology data - pharma or an AI company - discloses a price for it (an upfront, a fee or a named equity stake), rather than leaving terms blank as GSK-Onyx, Vitaura-MGI, Partex-OPTIMAM and Noetik-Intermountain all do",
         "timeframe": "Next 4 months",
         "confidence": "Medium",
-        "based_on": "Five data agreements since Dec 10 and not one disclosed number, set against the one priced comparison in this space, Noetik's January GSK deal at $50M of upfront and near-term capital plus annual fees"
+        "based_on": "Six data agreements since Dec 10 and not one disclosed number, set against the one priced comparison in this space, Noetik's January GSK deal at $50M of upfront and near-term capital plus annual fees"
       },
       {
-        "call": "Pharma-AI discovery licensing deals (not outright acquisitions) keep upfronts below about 5% of headline value",
+        "call": "Pharma-AI discovery licensing deals (not outright acquisitions) keep upfronts below about 5% of headline value, or leave them undisclosed altogether",
         "timeframe": "Ongoing",
         "confidence": "High",
-        "based_on": "Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B), Hansoh-AilsynBio (RMB317M total), Biossil-Theriva ($350K of about $91M), Takeda-Iambic (milestones paid so far total $5M against a headline above $1.7B), and Ipsen-Corellia, where even the upfront plus the first development milestone come to only $45M of $880M"
+        "based_on": "Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B), Hansoh-AilsynBio (RMB317M total), Biossil-Theriva ($350K of about $91M), Takeda-Iambic (milestones paid so far total $5M against a headline above $1.7B), Ipsen-Corellia, where the upfront plus the first development milestone come to only $45M of $880M, and Pfizer-HitGen, which publishes a per-programme ceiling above $250M and no upfront at all"
       },
       {
         "call": "Another AI-native drug developer files publicly for a US IPO",
@@ -353,15 +355,56 @@
       }
     ],
     "watchlist": [
+      "Whether HitGen discloses the Pfizer upfront in a Shanghai filing or its annual report, and whether it ever names a target or programme count - the first chance to see what a bundled chemistry-plus-model deal is actually worth in cash.",
       "Whether MSD or Evaxion ever name an upfront or a pathogen, and whether the second collaboration converts into a second licence the way EVX-B3 did.",
       "How far AI drafting goes into filings after Enveda's cleared IND: whether another sponsor says the same, whether Enveda pushes into Module 3 and clinical sections, and whether the FDA says anything about AI-assisted submissions.",
       "Whether anyone puts a number on private biology data, after six agreements since Dec 10 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity.",
-      "Whether Insilico names a first cyclic peptide target or partner for its new Peptide42 and LifeStar3 stack, and whether its 2027 peptide candidates come with permeability or oral-exposure data rather than binding alone.",
-      "Whether the Westlake University and Alibaba DAMO Academy stem-cell Parkinson's IND gets an English-language confirmation, a drug name or a company formed around it - that would make DAMO's virtual stem-cell models the first Chinese big-tech biology model tied to a cleared US trial."
+      "Whether Insilico names a first cyclic peptide target or partner for its new Peptide42 and LifeStar3 stack, and whether its 2027 peptide candidates come with permeability or oral-exposure data rather than binding alone."
     ],
-    "since_last_run": "Quiet again: nothing qualifying was announced between the Dec 23 evening brief and the Dec 24 morning run, and no tracked item changed status or terms. The main number that moved is mechanical: Terray's $157M Series C and Polyphron's $81.5M Series A (both Dec 16) have dropped out of the dashboard's seven-day venture count, which falls from about $246M to about $7M. Correction to the last brief: the Nov 9 items stay one more run, because the 45-day window now starts on Nov 9; they leave tomorrow. The file still holds 94 items. Themes, movers, all six predictions and the watchlist stand; none came true or failed. Checked and screened out: Medaa Bio's (默达生物) RMB 80M-plus A2 round, an XtalPi-incubated small-molecule company whose Dec 9 financing report makes no AI claim; Sana Biotechnology's $100M raise (cell therapy, no AI angle); BionIT Labs' €6.7M Series A (prosthetics); and a Dec 23 commentary on investors bidding up lab-tools stocks on the AI drug discovery thesis, which reports no deal. Searches resurfaced older items already handled - Chai's $130M and $400M rounds, the Biohub's $1.8B virtual-cell initiative (October), Bayer-Cradle (January) and 10x Science's seed (April). No English-language confirmation yet of the Westlake-DAMO Parkinson's IND. Searches covered AI drug discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein design and virtual-cell raises, lab automation, clinical-trial AI, Hong Kong IPOs, Chinese and Korean AI-pharma financing, NVIDIA's venture activity and the named leaders. Expect the holiday lull to hold until J.P. Morgan week in mid-January."
+    "since_last_run": "One new deal: Pfizer's Dec 23 research collaboration and licence with HitGen for induced-proximity drugs against several undisclosed targets, worth more than $250M per programme in milestones and royalties with the upfront undisclosed (2026-12-23-pfizer-hitgen). It is a borderline-scope item kept in: Fierce's coverage describes only DNA-encoded libraries, while HitGen's own framing and the Chinese coverage put its HAILO engine - AI molecular generation and activity prediction wired to automated synthesis and testing - at the centre of the optimisation work, so the AI is one leg of a bundled chemistry service rather than the product. The file grows to 95 items; nothing aged out, because the 45-day window still starts on Nov 9, and the Nov 9 items leave tomorrow. Changed in the analysis: the headline and summary, the cash-disclosure theme and the AI-labs theme (both now cite HitGen), the Pfizer mover, the third prediction (widened to cover deals that disclose no upfront at all) and a new first watchlist item on whether HitGen's Shanghai filings name a figure. No prediction came true or failed. Checked and screened out: Biod's $2.6M pre-Series A bridge (Dec 23), a Korean vector-vaccine developer whose own sources treat AI antigen design as a complement to its vector platform, and which is veterinary; a Boston Business Journal review of 2026 biotech funding and a Citeline December financing roundup, both commentary rather than deals; and the UniXell Parkinson's cell therapy, which searches surfaced in connection with the Dec 23 Westlake-DAMO report but which is a separate July 2026 FDA clearance with no AI or big-tech involvement in its sources - the Westlake and Alibaba DAMO claim still has no English-language confirmation and stays on the watch list rather than the deal list. Searches resurfaced older tracked or out-of-window items: Chai's rounds, Genentech-Caris (Dec 2025), Automata, Opentrons and Airfield Bio. Searches covered AI drug discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein design and foundation-model raises, lab automation, clinical-trial AI, Hong Kong and Nasdaq listings, Chinese and Korean AI-pharma financing, NVIDIA's venture activity and the named leaders. Expect quiet until J.P. Morgan week in mid-January."
   },
   "items": [
+    {
+      "id": "2026-12-23-pfizer-hitgen",
+      "date": "2026-12-23",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "HitGen",
+      "counterparty": "Pfizer",
+      "amount_usd": 250000000,
+      "amount_label": "Undisclosed upfront · more than $250M per programme in research, development and sales milestones · tiered royalties",
+      "round": "Multi-target research collaboration and licence (induced proximity)",
+      "valuation_label": null,
+      "investors": [
+        "Pfizer"
+      ],
+      "area": "DEL + AI molecular optimisation for induced-proximity drugs",
+      "summary": "Chengdu-listed HitGen (SHA: 688222) signed a research collaboration and licence with Pfizer covering an undisclosed number of targets for induced-proximity drugs - degraders and molecular glues that bring two proteins together rather than blocking one. HitGen runs discovery through candidate delivery using its DNA-encoded library collection, its targeted-proximity chemistry and HAILO, its optimisation engine that pairs AI molecular generation and activity prediction with automated synthesis and testing; Pfizer takes any candidate from there into development, manufacturing and sale. The upfront was not disclosed; HitGen says milestones and royalties could exceed $250M for each programme that works.",
+      "why_invested": "Pfizer's stated interest is reaching targets that conventional inhibitors cannot, and extending proximity chemistry past degradation into glues and other induced-proximity designs; its CEO-level rationale was not given, but HitGen's chief executive framed the modality as a route to difficult targets with a better safety and efficacy margin. Likely also: Pfizer has used HitGen's libraries since 2017 and renewed a shared DEL alliance with five other large drugmakers through 2030, so this is cheaper than rebuilding library and optimisation capacity in-house, and it buys chemistry per programme rather than equity.",
+      "whats_next": "Neither company named a target, an indication or a programme count, so the first visible step is a nominated preclinical candidate and whatever upfront HitGen discloses in its Shanghai filings or annual report. Watch whether HitGen breaks out any payment, whether more of its deals route through HAILO rather than DEL screening alone, and whether Pfizer's proximity portfolio - after its two Arvinas deals and the 2024 Triana glue collaboration - adds further outside chemistry.",
+      "why_it_matters": "The AI layer is now being sold as part of a chemistry service rather than as the product: Pfizer is paying for libraries, automation and a design model bundled together, per programme, with no equity and no disclosed cash.",
+      "links": [
+        {
+          "title": "Fierce Biotech: Pfizer taps HitGen in a $250M-per-programme induced-proximity pact",
+          "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact"
+        },
+        {
+          "title": "Contract Pharma: HitGen pairs with Pfizer on a multi-target collaboration",
+          "url": "https://www.contractpharma.com/breaking-news/hitgen-pairs-with-pfizer-on-multi-target-collaboration/"
+        },
+        {
+          "title": "FLCube: deal summary naming the DEL, TPD and HAILO platforms",
+          "url": "https://flcube.com/hitgen-and-pfizer-sign-research-collaboration-and-license-agreement-del-tpd-and-hailo-platforms-co-discover-preclinical-candidates-at-over-usd-250-million-per-program/"
+        },
+        {
+          "title": "VCBeat: HitGen's Pfizer deal and the six-pharma DEL alliance extended to 2030",
+          "url": "https://www.vcbeathealth.com/article/66875"
+        }
+      ],
+      "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact",
+      "source_name": "Fierce Biotech",
+      "first_seen": "2026-12-24T22:05:00+00:00"
+    },
     {
       "id": "2026-12-22-insilico-cyclic-peptide-platform",
       "date": "2026-12-22",
