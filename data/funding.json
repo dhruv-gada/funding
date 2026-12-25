@@ -1,7 +1,27 @@
 {
-  "last_updated": "2026-12-24T14:35:09.559928+00:00",
-  "count": 20,
+  "last_updated": "2026-12-25T14:28:40.192043+00:00",
+  "count": 14,
   "items": [
+    {
+      "id": "602c85cf10",
+      "title": "NSF Graduate Research Fellowship Program (GRFP)",
+      "source": "NSF GRFP",
+      "type": "Fellowship",
+      "url": "https://www.nsfgrfp.org/",
+      "description": "The NSF GRFP recognizes and supports outstanding graduate students in NSF-supported STEM disciplines. Fellows receive a 3-year annual stipend of $37,000 along with a $16,000 cost of education allowance.",
+      "deadline": "October (annually)",
+      "amount": "$37,000/year stipend + $16,000 education allowance",
+      "posted": null,
+      "relevance_score": 8,
+      "tags": [
+        "NSF",
+        "Fellowship",
+        "Graduate",
+        "STEM",
+        "AI",
+        "Biomedical"
+      ]
+    },
     {
       "id": "f98ce4034e",
       "title": "Hertz Graduate Fellowship Award",
@@ -39,57 +59,6 @@
       ]
     },
     {
-      "id": "c9ffebc174",
-      "title": "Fellowship & Fully Funded Graduate School Lists",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/",
-      "description": "The Woodrow Wilson Teaching Fellowship was a 3-year fellowship for talented individuals with Science, Technology, Engineering and Math (STEM) backgrounds who are interested in teaching in high-needs secondary schools. Fellows come from a wide range of backgrounds, but share in their commitment to ST",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 2,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
-      ]
-    },
-    {
-      "id": "4e469f41ad",
-      "title": "Ultimate List of Public Service Fellowships for Recent Graduates",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/ultimate-list-public-service-fellowships-recent-graduates/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 2,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
-      ]
-    },
-    {
-      "id": "da69b30c27",
-      "title": "27 Remote Fellowships for Young Professionals and Recent Graduates",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/remote-fellowships-for-young-professionals-and-recent-graduates/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 2,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
-      ]
-    },
-    {
       "id": "884cab15a2",
       "title": "PhD & Postdoc Transition",
       "source": "HHMI",
@@ -121,57 +90,6 @@
         "HHMI",
         "Biomedical",
         "Life Sciences"
-      ]
-    },
-    {
-      "id": "f8097e341d",
-      "title": "24 Social Impact Fellowships for Mid-Career Professionals",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/25-social-impact-fellowships-for-mid-career-professionals/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 1,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
-      ]
-    },
-    {
-      "id": "a273807a41",
-      "title": "16 Teaching Abroad Fellowships",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/teaching-abroad-fellowships/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 1,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
-      ]
-    },
-    {
-      "id": "2feaedd5cf",
-      "title": "40 Social Impact Fellowships for U.S. and Global Changemakers",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/40-social-impact-fellowships-for-u-s-and-global-changemakers/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 1,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
       ]
     },
     {
@@ -327,23 +245,6 @@
         "HHMI",
         "Biomedical",
         "Life Sciences"
-      ]
-    },
-    {
-      "id": "5235308f67",
-      "title": "60 Alternatives to the Fulbright U.S. Student Grant for International Study and Research",
-      "source": "ProFellow",
-      "type": "Fellowship",
-      "url": "https://www.profellow.com/fellowships/fulbright-us-student-grant-alternatives/",
-      "description": "",
-      "deadline": null,
-      "amount": null,
-      "posted": null,
-      "relevance_score": 0,
-      "tags": [
-        "Fellowship",
-        "STEM",
-        "Aggregator"
       ]
     }
   ]
