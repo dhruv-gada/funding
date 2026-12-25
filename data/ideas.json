@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25T13:55:00+00:00",
-  "run_label": "Morning brief · Dec 25, 2026",
+  "last_updated": "2026-12-25T21:50:00+00:00",
+  "run_label": "Evening brief · Dec 25, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. Nothing qualifying was announced overnight, so no idea gained new evidence. Two active ideas cite deals that aged out of the 45-day deal window this morning - virtual-cell-scaling-test cites DeepLife's target-selection deal with 3billion, and cyclic-peptide-permeability cites argenx's $550M Unnatural Products purchase - but both still rest on several in-window deals, so neither was weakened enough to retire, and their evidence lists keep the older ids as the record of what first made them timely. Eleven ideas stay active and two stay retired; both retirements are recent enough to keep on the page.",
+  "since_last_run": "No changes to the ideas this run. No qualifying deal was announced on Christmas Day, so no idea gained new evidence and none went stale; eleven ideas stay active and two stay retired.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
