@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-25T21:50:00+00:00",
-  "run_label": "Evening brief · Dec 25, 2026",
+  "last_updated": "2026-12-26T13:50:00+00:00",
+  "run_label": "Morning brief · Dec 26, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Christmas Day brought no new bio x AI deal, the third straight quiet brief, so the 45-day picture is unchanged: Isomorphic's $5B round is roughly five-sixths of the disclosed closed money and pharma's December deals stay milestone-heavy with thin or undisclosed upfronts.",
-    "summary": "Nothing qualifying has been announced since Pfizer's Dec 23 induced-proximity collaboration with HitGen (more than $250M per programme in milestones, no upfront disclosed), which remains the newest deal in the file. The 45-day disclosed closed total holds at about $5.77B, of which roughly $5B is Isomorphic's Series C; closed venture dated in the last seven days is zero, and the file holds 89 items. Expect the lull to last until J.P. Morgan week in mid-January.",
+    "headline": "A fourth straight quiet brief: no new bio x AI deal since Pfizer's Dec 23 HitGen collaboration, and the four oldest items have now aged out, leaving 85 deals in which Isomorphic's $5B round is still about five-sixths of the disclosed closed money.",
+    "summary": "Nothing qualifying was announced over the Christmas break, so Pfizer-HitGen (more than $250M per programme in milestones, no upfront disclosed) remains the newest deal in the file. Four items dated Nov 10 - Rakovina's Artemis licence, Psithera's financing, Proximal Ventures' fund and iOrganBio-Mitsui - fell out of the 45-day window this morning, taking the file from 89 items to 85; the disclosed closed total for the window is about $5.74B, of which roughly $5B is Isomorphic's Series C, and closed venture dated in the last seven days is zero. The next real test is J.P. Morgan week in mid-January.",
     "themes": [
       {
         "title": "Pharma keeps buying AI-designed chemistry and saying as little as it can about the cash",
@@ -185,7 +185,6 @@
           "2026-11-18-vertex-genomics-extension",
           "2026-11-19-merck-isomorphic",
           "2026-11-18-novo-nference",
-          "2026-11-10-psithera-financing",
           "2026-11-13-hansoh-ailsynbio",
           "2026-12-14-chugai-frontier-medicines",
           "2026-12-16-gsk-onyx-bio",
@@ -356,7 +355,7 @@
       "Whether anyone puts a number on private biology data, after six agreements since Dec 10 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity.",
       "Whether Insilico names a first cyclic peptide target or partner for its new Peptide42 and LifeStar3 stack, and whether its 2027 peptide candidates come with permeability or oral-exposure data rather than binding alone."
     ],
-    "since_last_run": "Quiet again: no qualifying bio x AI funding round, acquisition, partnership, licence or listing was announced between this morning's brief and this evening, so no item was added or changed and none aged out (the oldest items, dated Nov 10, stay inside the 45-day window until tomorrow). The headline and summary are reworded to reflect a third consecutive quiet brief; themes, movers, all six predictions and the watchlist stand unchanged, and no prediction came true or failed. Checked and screened out: Mistral AI's new Mistral Discovery science unit (announced Dec 23), a team of about a dozen researchers spanning physics, materials, chemistry, biology and maths with no money attached and no drug-discovery focus; RunYoung Tech's raise of more than RMB 300M led by Ant Group, which is brain-computer-interface neurotech rather than biology AI; Genentech's up-to-$1.1B collaboration with Caris, which resurfaced in search but dates from December 2025; Omabit's $2M seed, which dates from October; and the Dec 21-23 rounds on a biotech funding tracker (PeptiOrigin, Veminsyn, Chance Pharmaceuticals and others), none of which carries an AI angle in its listing. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein-design raises, lab automation, genomics and clinical-trial AI, Hong Kong listings, Chinese and Korean AI-pharma financing and the named leaders."
+    "since_last_run": "Quiet for the fourth brief running: no qualifying bio x AI funding round, acquisition, partnership, licence or listing was announced between last night's brief and this morning, so no item was added or had its status changed. Four items aged out of the 45-day window (2026-11-10-rakovina-artemis-ai-licence, 2026-11-10-psithera-financing, 2026-11-10-proximal-ventures-fund, 2026-11-10-iorganbio-mitsui), dropping the file from 89 items to 85 and the window's disclosed closed total from about $5.77B to about $5.74B; the Psithera reference was removed from the pharma movers entry. Headline and summary are rewritten for the ageing-out and the fourth quiet brief; themes, movers, all six predictions and the watchlist stand, and no prediction came true or failed. Checked and screened out as out of window or out of scope: Roche's $55M upfront to Manifold Bio for AI-designed brain shuttles (up to $2B in milestones), which resurfaced at the top of a deals feed but was signed in November 2025; ByteDance's Anew Labs spin-out and its reported $290M first round at about $1.5B, which closed in September; iSpecimen's $4.5M purchase of Foldlab AI's protein-target and disease-trend products (Nov 5, $750K cash at closing); Scala Biodesign's $16M Series A, from April; Actyon Discovery's three-year computational-chemistry collaboration with the National Cancer Institute's drug discovery facility (Dec 1, no money, no commercial terms); and Boltz's $110M Series A and Terray's $157M Series C, both already in the file. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation, genomics and clinical-trial AI, the named leaders, Chinese AI-pharma financing, and three independent deal trackers, none of which lists anything dated Dec 24-26."
   },
   "items": [
     {
@@ -3567,142 +3566,6 @@
       "url": "https://aninews.in/news/business/excelras-gostar8482-powers-boltzs-ai-models-for-drug-discovery20261111102611/",
       "source_name": "ANI (PRNewswire)",
       "first_seen": "2026-11-11T13:54:00+00:00"
-    },
-    {
-      "id": "2026-11-10-rakovina-artemis-ai-licence",
-      "date": "2026-11-10",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Artemis Therapeutics",
-      "counterparty": "Rakovina Therapeutics",
-      "amount_usd": null,
-      "amount_label": "C$1M in Rakovina shares (two tranches, up to ~9.9% of shares)",
-      "round": "Exclusive platform licence",
-      "valuation_label": null,
-      "investors": [
-        "Rakovina Therapeutics"
-      ],
-      "area": "AI small-molecule design (DNA-damage response oncology)",
-      "summary": "Vancouver-listed Rakovina Therapeutics took an exclusive worldwide licence to private Artemis Therapeutics' Artemis.AI design platform for its DNA-damage-response cancer targets, paying only in stock worth a deemed C$1M across two tranches and no cash, royalties or milestones. It is a related-party deal because insiders overlap, and it still needs TSX Venture Exchange acceptance.",
-      "why_invested": "Stated: Rakovina says exclusivity plus future platform upgrades gives it a durable edge in DDR oncology and points to the Artemis team's record of licensed candidates and two CACHE challenge wins. Likely: a cash-light micro-cap is swapping equity for AI design capacity it could not build itself.",
-      "whats_next": "TSXV must accept the share issuance; Artemis has 60 days to opt into co-developing any compound Rakovina designates, and the licence turns non-exclusive if Rakovina runs no platform program for 18 months. Watch its brain-penetrant ATR inhibitor data at the Society for Neuro-Oncology meeting.",
-      "why_it_matters": "At the small end of the market, AI design platforms are being paid for in stock rather than cash, the same pattern as iSpecimen's FoldLab buy last week.",
-      "links": [
-        {
-          "title": "GlobeNewswire: Rakovina secures exclusive licence to Artemis.AI",
-          "url": "https://www.globenewswire.com/news-release/2026/11/10/3399648/0/en/rakovina-therapeutics-secures-exclusive-worldwide-licence-to-artemis-ai-platform-for-dna-damage-response-oncology-drug-discovery.html"
-        }
-      ],
-      "url": "https://www.globenewswire.com/news-release/2026/11/10/3399648/0/en/rakovina-therapeutics-secures-exclusive-worldwide-licence-to-artemis-ai-platform-for-dna-damage-response-oncology-drug-discovery.html",
-      "source_name": "GlobeNewswire",
-      "first_seen": "2026-11-11T13:54:00+00:00"
-    },
-    {
-      "id": "2026-11-10-psithera-financing",
-      "date": "2026-11-10",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "PsiThera",
-      "counterparty": "AbbVie Ventures (new investor; no round lead named)",
-      "amount_usd": 25000000,
-      "amount_label": "$25M",
-      "round": "Private financing (series not disclosed)",
-      "valuation_label": null,
-      "investors": [
-        "AbbVie Ventures",
-        "Lumination Capital",
-        "Samsara BioCapital",
-        "Lightstone Ventures"
-      ],
-      "area": "ML + physics small-molecule design (protein motion, oral immunology)",
-      "summary": "PsiThera, the former Psivant spun out of Roivant, designs oral small molecules for immune targets usually hit with injected antibodies, using its QUAISAR platform, which pairs machine learning with physics-based simulation of how proteins move to expose short-lived binding pockets. It added $25M from new backers AbbVie Ventures and Lumination Capital plus its Series A co-leads Samsara and Lightstone, about eleven months after a $47.5M Series A.",
-      "why_invested": "No investor rationale was published beyond AbbVie Ventures taking a board seat. Likely: AbbVie, whose immunology franchise is built on injected TNF-class antibodies, wants an early look at oral drugs that could match them, and the company's claim of going from hit to lead optimization on TNFα in about four months is the kind of speed a pharma venture arm pays to watch from inside.",
-      "whats_next": "The company plans to name a development candidate for its oral TNFα inhibitor and start IND-enabling work, and to push its oral TL1A molecules into lead optimization; an IL-6 program is earlier. Watch for the TNFα candidate nomination, whether AbbVie's stake turns into an option or licence, and a larger Series B once IND studies start.",
-      "why_it_matters": "A third protein-motion, physics-plus-ML chemistry company has drawn fresh money in a week (after Fathom and Potential Sciences), and this time a top pharma venture arm is on the board, a sign that simulation-led design is being backed for specific pills against validated immune targets rather than as a platform pitch.",
-      "links": [
-        {
-          "title": "Startup Researcher: PsiThera raises $25M for oral immunology drugs (Nov 10)",
-          "url": "https://www.startupresearcher.com/news/psithera-raises-25-million-for-oral-immunology-therapies"
-        },
-        {
-          "title": "BioPharma Dive: PsiThera's 2025 launch from Psivant and its AI approach to protein motion",
-          "url": "https://www.biopharmadive.com/news/psithera-psivant-therapeutics-immune-ai-design-small-molecules/807475/"
-        },
-        {
-          "title": "BioBucks: 2026 biotech funding tracker entry (Nov 10)",
-          "url": "https://www.biobucks.co/biotech-vc-funding-tracker-2026"
-        }
-      ],
-      "url": "https://www.startupresearcher.com/news/psithera-raises-25-million-for-oral-immunology-therapies",
-      "source_name": "Startup Researcher",
-      "first_seen": "2026-11-14T21:55:00+00:00"
-    },
-    {
-      "id": "2026-11-10-proximal-ventures-fund",
-      "date": "2026-11-10",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "Proximal Ventures",
-      "counterparty": "SignalFire, Kleiner Perkins, Bertelsmann Healthcare Investments (LPs)",
-      "amount_usd": null,
-      "amount_label": "$27.5M debut fund (LP commitments)",
-      "round": "Debut venture fund",
-      "valuation_label": null,
-      "investors": [
-        "SignalFire",
-        "Kleiner Perkins",
-        "Bertelsmann Healthcare Investments",
-        "Nan Li",
-        "Zavain Dar",
-        "Amy Abernethy"
-      ],
-      "area": "AI for drug-development services",
-      "summary": "Former SignalFire principal Sahir Raoof closed a $27.5M first fund for pre-seed and seed startups using AI to automate the tools, infrastructure and outsourced services pharma buys for drug development, writing $500K to $1.5M cheques. It has six companies so far, including ChronicleBio, co-founded by former OpenAI executive Fidji Simo.",
-      "why_invested": "Stated by Raoof: pharma has long outsourced development services, and AI can deliver much of that work faster and cheaper, a pattern he compares to AI in legal and finance services. Likely for the LPs: SignalFire and Kleiner get early sight of companies they could lead later, and the Dimension founders and former FDA official Amy Abernethy add regulatory and techbio networks.",
-      "whats_next": "Watch the remaining portfolio names as they are disclosed, which services they target (CRO work, regulatory writing, trial operations), and whether SignalFire or Kleiner lead their Series A rounds. Not counted in the venture total because it is fund capital, not money raised by a company.",
-      "why_it_matters": "Specialist seed money is now forming around AI for the unglamorous development-services layer rather than molecule design, matching Formation Bio's and Biossil's bet that the bottleneck is downstream.",
-      "links": [
-        {
-          "title": "TechCrunch: Proximal Ventures raises debut fund for AI in drug development",
-          "url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/"
-        }
-      ],
-      "url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/",
-      "source_name": "TechCrunch",
-      "first_seen": "2026-11-10T21:51:52+00:00"
-    },
-    {
-      "id": "2026-11-10-iorganbio-mitsui",
-      "date": "2026-11-10",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "iORGANBIO",
-      "counterparty": "Mitsui Chemicals (321Catalyst)",
-      "amount_usd": null,
-      "amount_label": "Undisclosed (corporate venture investment)",
-      "round": "Strategic investment",
-      "valuation_label": null,
-      "investors": [
-        "Mitsui Chemicals (321Catalyst)"
-      ],
-      "area": "Autonomous lab for human cells and organoids",
-      "summary": "iORGANBIO, a North Carolina startup founded in 2024, makes human cells and organoids that drug companies use to test candidates, running production through a closed loop of AI, single-cell analysis and robotics. Mitsui Chemicals invested through its 321Catalyst venture fund on undisclosed terms, and the two will work together on culture conditions using Mitsui's materials and its InnoCell plates.",
-      "why_invested": "Likely: Mitsui gets a showcase and a data feedback loop for its cell-culture materials inside an automated cell factory, plus a stake in human-cell models that could stand in for some animal testing. The release frames the work around better cell uniformity and cell types that have been hard to produce.",
-      "whats_next": "The companies say only that they will explore joint development, with no timelines, milestones or definitive agreements. Watch for named pharma customers, organoid-based safety or efficacy assays, and whether a priced round follows this strategic cheque.",
-      "why_it_matters": "Closed-loop automation is spreading from chemistry and protein testing into making the human cells drugs are tested on, and materials suppliers are now buying positions in it.",
-      "links": [
-        {
-          "title": "GlobeNewswire: iORGANBIO and Mitsui Chemicals collaborate on AI-driven cell and organoid manufacturing",
-          "url": "https://www.globenewswire.com/news-release/2026/11/10/3399347/0/en/iorganbio-and-mitsui-chemicals-collaborate-to-advance-ai-driven-human-cell-and-organoid-manufacturing.html"
-        },
-        {
-          "title": "Manila Times: wire copy of the same release",
-          "url": "https://www.manilatimes.net/2026/11/10/tmt-newswire/globenewswire/iorganbio-and-mitsui-chemicals-collaborate-to-advance-ai-driven-human-cell-and-organoid-manufacturing/2466276"
-        }
-      ],
-      "url": "https://www.globenewswire.com/news-release/2026/11/10/3399347/0/en/iorganbio-and-mitsui-chemicals-collaborate-to-advance-ai-driven-human-cell-and-organoid-manufacturing.html",
-      "source_name": "GlobeNewswire",
-      "first_seen": "2026-11-10T13:58:23+00:00"
     }
   ]
 }
