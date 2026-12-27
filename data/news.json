@@ -1,39 +1,38 @@
 {
-  "last_updated": "2026-12-27T14:10:00+00:00",
-  "run_label": "Morning brief · Dec 27, 2026",
+  "last_updated": "2026-12-27T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 27, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Christmas passed without a single qualifying deal, so Pfizer's milestone-only HitGen collaboration and Korea's 2027 AI-bio budget still stand as the newest moves, and closed venture in the last seven days is zero for the second week running.",
-    "summary": "Nothing in scope was announced on Dec 25, 26 or 27: no round, no licence, no acquisition and no filing. Four items from Nov 11 aged out of the 45-day window this morning (Valo's merger with Montai, Lilly's second Fauna target, Switchpoint Bio's pre-seed and Boltz's Excelra licence), taking the file from 87 items to 83 with no additions to offset them. The window's disclosed closed total is unchanged at about $5.74B, roughly $5B of which is Isomorphic's Series C; closed venture dated in the last seven days is zero, and the last fortnight's seven closed rounds come to about $249M, led by Terray's $157M and Polyphron's $81.5M. J.P. Morgan week in mid-January is the next real test, and the file is likely to keep shrinking until it.",
+    "headline": "The one deal this window has a disclosed upfront in it, and pharma did not pay it: Formation Bio put $30M of its own fund into a cathepsin K inhibitor Medivir had taken as far as it could, while the ten pharma-AI agreements signed since Dec 8 still mostly name no cash at all.",
+    "summary": "Formation Bio's Dec 22 licence of MIV-711 from Medivir - $30M at signing, up to $397.5M in all, plus royalties and half of any priority review voucher proceeds - is the only qualifying deal added since the last brief, and nothing in scope is dated Dec 25, 26 or 27. It takes the file to 84 items. Closed venture dated in the last seven days is still zero, the third week running; the last fortnight's seven closed rounds come to about $249M, led by Terray's $157M and Polyphron's $81.5M, and the window's disclosed closed venture total is unchanged at about $5.74B, roughly $5B of it Isomorphic's Series C. The newest money in the window is therefore flowing out of an AI developer rather than into one.",
     "themes": [
       {
-        "title": "Pharma keeps buying AI-designed chemistry and saying as little as it can about the cash",
-        "detail": "Pfizer's HitGen collaboration (Dec 23) publishes a per-programme ceiling above $250M and no upfront at all, which is the month's pattern in its purest form. Ipsen's Corellia licence and MSD's second Evaxion collaboration landed on Dec 21 the same way; Champions Oncology's 8-K has since narrowed the Corellia figure only to $45M for the upfront and first development milestone combined, about 5% of the $880M headline, without saying how much arrives at signing. Of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia, MSD-Evaxion, Pfizer-HitGen and now Lilly-Dong-A ST - only Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B) and Captor-Isomorphic ($12M) put a firm number on money changing hands now, and Corellia's came only because the sum is material to a small listed parent. HitGen is listed in Shanghai, so its filings may yet name a figure; Evaxion volunteered instead that its deal does not change its runway, which is close to saying the upfront is small.",
+        "title": "The disclosed cash is moving the wrong way down the chain",
+        "detail": "Formation Bio is an AI-native developer and it has just published a real number: $30M at signing for MIV-711, about 7.5% of the $397.5M headline, drawn from the $600M fund it raised in October to buy 10-15 clinical programmes. Isomorphic did the same thing nine days earlier, paying Captor $12M upfront with research costs covered. Set that against the pharma side of the same window and the asymmetry is hard to miss: of the licensing and research deals signed since Dec 8 - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Noetik-Intermountain, Lilly-Edison, Ipsen-Corellia, MSD-Evaxion, Pfizer-HitGen and Lilly-Dong-A ST - only Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B) and Captor-Isomorphic put a firm figure on money changing hands now. Pfizer's HitGen collaboration publishes a per-programme ceiling above $250M and no upfront whatsoever; Champions Oncology's 8-K has narrowed the Ipsen-Corellia figure only to $45M for the upfront and first development milestone combined, about 5% of the $880M headline. The best-capitalised AI companies are the ones writing cheques that clear.",
         "evidence": [
+          "2026-12-22-formation-bio-medivir",
+          "2026-12-17-captor-isomorphic",
           "2026-12-23-pfizer-hitgen",
           "2026-12-21-ipsen-corellia-adc",
-          "2026-12-21-msd-evaxion-antigens",
           "2026-12-14-chugai-frontier-medicines",
-          "2026-12-16-gsk-onyx-bio",
-          "2026-12-17-captor-isomorphic",
-          "2026-12-24-dong-a-st-lilly-tunelab"
+          "2026-12-02-gilead-genesis-expansion"
         ]
       },
       {
         "title": "Models in exchange for data is now a standing channel, not a one-off",
-        "detail": "Lilly has signed two Korean developers into TuneLab in sixteen days - ABL Bio on Dec 9 and Dong-A ST on Dec 24 - and pays neither of them. Both hand proprietary research data to models Lilly owns and controls, under federated training that keeps raw results and structures in-house, and both say the point is killing weak candidates before the bench work. Set that beside the six data agreements since Dec 10 that disclosed no price at all (GSK-Onyx Bio, Noetik-Intermountain, Partex-OPTIMAM among them) and the direction is consistent: the holders of training data are being paid in access, tooling or nothing, while the deals that still carry cash are the ones where a molecule changes hands. Korea's budget is the first public answer to that trade.",
+        "detail": "Lilly has signed two Korean developers into TuneLab in sixteen days - ABL Bio on Dec 9 and Dong-A ST on Dec 24 - and pays neither of them. Both hand proprietary research data to models Lilly owns and controls, under federated training on NVIDIA FLARE that keeps raw results and structures in-house, and both say the point is killing weak candidates before the bench work; Dong-A ST's stated focus is ADME, toxicity and PK prediction, with no performance figures disclosed. Set that beside the six data agreements since Dec 10 that disclosed no price at all (GSK-Onyx Bio, Noetik-Intermountain, Partex-OPTIMAM among them) and the direction is consistent: the holders of training data are being paid in access, tooling or nothing, while the deals that still carry cash are the ones where a molecule changes hands - which is exactly what Formation paid Medivir for.",
         "evidence": [
           "2026-12-24-dong-a-st-lilly-tunelab",
           "2026-12-09-abl-bio-lilly-tunelab",
           "2026-12-16-gsk-onyx-bio",
           "2026-12-18-noetik-intermountain",
           "2026-12-10-partex-optimam",
-          "2026-12-23-korea-msit-bio-rd-2027"
+          "2026-12-22-formation-bio-medivir"
         ]
       },
       {
         "title": "States are now funding the shared layer, and starting to fund the loop",
-        "detail": "Three governments have moved inside three weeks and none of them bought equity. The UK's £34.5M Mission One award (Dec 17) pays for open datasets, models and tools towards a 100-day preclinical target. Seoul's 2027 plan (Dec 23) goes further in kind if not in scale: 42.0 billion won for two AI-bio hubs and a cancer foundation model, 57.8 billion won for bio data including an antibody-focused data centre, and a next-generation hub told to demonstrate models designing candidates, robots testing them and the models retraining on the results. That is public money aimed at the automation loop rather than at datasets alone, and it reads as a reply to Korean pharma renting foreign models for free - which is exactly what ABL Bio and Dong-A ST have just done.",
+        "detail": "Three governments have moved inside three weeks and none of them bought equity. The UK's £34.5M Mission One award (Dec 17) pays for open datasets, models and tools towards a 100-day preclinical target. Seoul's 2027 plan (Dec 23) goes further in kind if not in scale: 873.6 billion won in all, up about 15%, including 16 billion won each for an AI-autonomous-experiment drug hub and an AI precision medicine hub, 10 billion won for a cancer immunity foundation model and 57.8 billion won for a new AI bio-data programme with an antibody-focused data centre. That is public money aimed at the design-test-retrain loop rather than at datasets alone, and it reads as a reply to Korean pharma renting foreign models for free - which is what ABL Bio and Dong-A ST have just done. A National Assembly Futures Institute report picked up on Dec 26 sizes the global AI drug discovery market at $1.86B in 2024 against $6.89B by 2029, which is the number the budget is being argued against.",
         "evidence": [
           "2026-12-23-korea-msit-bio-rd-2027",
           "2026-12-17-uk-mission-one",
@@ -44,12 +43,13 @@
       },
       {
         "title": "Frontier models move into the regulatory paperwork",
-        "detail": "Enveda's Dec 18 disclosure is the first public case of an IND clearing the FDA whose Investigator's Brochure and Module 2 summaries were drafted by a frontier model, with Enveda's own teams reviewing and finding a single unit-conversion error. It sits on top of a window already full of money for the post-discovery layer: Valkai's more than $250M for agents that run dossiers, pharmacovigilance and trial design, Tacit Labs' $48M for testing where frontier models fail at development steps, and Harbor's $3.4M seed for agents doing trial source-data verification. Discovery deals are still where the headline numbers are, but the documented time savings are landing in the paperwork.",
+        "detail": "Enveda's Dec 18 disclosure is the first public case of an IND clearing the FDA whose Investigator's Brochure and Module 2 summaries were drafted by a frontier model, with Enveda's own teams reviewing and finding a single unit-conversion error. It sits on top of a window already full of money for the post-discovery layer: Valkai's more than $250M for agents that run dossiers, pharmacovigilance and trial design, Tacit Labs' $48M for testing where frontier models fail at development steps, and Harbor's $3.4M seed for agents doing trial source-data verification. Formation Bio belongs to the same wager from the asset side - it is buying a drug on the claim that its systems and its people get it through the clinic faster than Medivir could - and that claim will be tested by a trial start date, not a model card.",
         "evidence": [
           "2026-12-18-enveda-ai-ind",
           "2026-12-09-valkai-series-c",
           "2026-12-10-tacit-labs-series-a",
-          "2026-12-14-harbor-seed"
+          "2026-12-14-harbor-seed",
+          "2026-12-22-formation-bio-medivir"
         ]
       }
     ],
@@ -160,7 +160,7 @@
         "player": "Pfizer",
         "kind": "Pharma",
         "direction": "Renting AI-assisted chemistry, shared training data and outside design models by the programme, rather than owning AI companies",
-        "detail": "Pfizer buys capacity, not equity. On Dec 23 it signed HitGen for an undisclosed number of induced-proximity targets, paying an undisclosed upfront against more than $250M of milestones and royalties per programme, and taking any candidate into development itself; HitGen's contribution bundles its DNA-encoded libraries, proximity chemistry and HAILO, its AI-plus-automation optimisation engine. It has used HitGen's libraries since 2017 and belongs to the six-pharma DEL alliance now extended to 2030, so the deal widens a standing supplier relationship rather than starting one, and it follows its two Arvinas degrader deals (2018 and 2021) and the 2024 Triana molecular-glue collaboration. Elsewhere in the window it appears as a customer: Boltz names it among the users of its paid design models (Nov 18) and it was one of eight large partners Chai counted when it signed Gilead (Dec 8). Its late-October moves - running Edison Scientific's Kosmos agent on internal data, and joining GSK and Sanofi in Parse and Nomic's Cascade dataset - have aged out of the window. Still no AI equity stake or acquisition.",
+        "detail": "Pfizer buys capacity, not equity. On Dec 23 it signed HitGen for an undisclosed number of induced-proximity targets, paying an undisclosed upfront against more than $250M of milestones and royalties per programme, and taking any candidate into development itself; HitGen's contribution bundles its DNA-encoded libraries, proximity chemistry and HAILO, its AI-plus-automation optimisation engine. It has used HitGen's libraries since 2017 and belongs to the six-pharma DEL alliance now extended to 2030, so the deal widens a standing supplier relationship rather than starting one, and it follows its two Arvinas degrader deals (2018 and 2021) and the 2024 Triana molecular-glue collaboration. Elsewhere in the window it appears as a customer: Boltz names it among the users of its paid design models (Nov 18) and it was one of eight large partners Chai counted when it signed Gilead (Dec 8). Its late-October moves - running Edison Scientific's Kosmos agent on internal data, and joining GSK and Sanofi in Parse and Nomic's Cascade dataset - have aged out of the window. Still no AI equity stake or acquisition. As of Dec 22 the contrast is sharper: an AI developer a fraction of Pfizer's size (Formation Bio) disclosed a $30M upfront for a single mid-stage asset in the same week Pfizer disclosed none for a multi-target chemistry and AI collaboration.",
         "evidence": [
           "2026-12-23-pfizer-hitgen",
           "2026-11-18-boltz-series-a",
@@ -193,6 +193,17 @@
           "2026-12-17-iambic-takeda-milestone",
           "2026-12-21-ipsen-corellia-adc",
           "2026-12-21-msd-evaxion-antigens"
+        ]
+      },
+      {
+        "player": "AI-native developers buying other people's drugs (Formation Bio, Isomorphic Labs, CataX AI)",
+        "kind": "AI biotech",
+        "direction": "Paying cash for shelved or stalled clinical assets and chemistry, rather than waiting to be paid for design work",
+        "detail": "Formation Bio put $30M at signing into Medivir's MIV-711 on Dec 22 - up to $397.5M with milestones, plus royalties and half of any priority review voucher proceeds - and parked it in a new subsidiary, Greenpoint Bio, funded from the $600M development fund it raised in October against a target of 10-15 programmes. Isomorphic paid Captor $12M upfront with research costs covered on Dec 17. Qiming's November seed for CataX AI funds the same model in Shanghai at a tenth of the size. These are the only firm upfronts in the window outside Chugai-Frontier and Gilead-Genesis, and all of them run from an AI company to a conventional biotech: the capital is flowing from the companies with models to the companies with molecules.",
+        "evidence": [
+          "2026-12-22-formation-bio-medivir",
+          "2026-12-17-captor-isomorphic",
+          "2026-11-16-catax-ai-seed"
         ]
       },
       {
@@ -322,19 +333,19 @@
         "call": "A buyer of private biology data - pharma or an AI company - discloses a price for it (an upfront, a fee or a named equity stake), rather than leaving terms blank as GSK-Onyx, Vitaura-MGI, Partex-OPTIMAM, Noetik-Intermountain and both Lilly TuneLab tie-ups all do",
         "timeframe": "Next 4 months",
         "confidence": "Medium",
-        "based_on": "Eight data or data-for-access agreements since Dec 9 and not one disclosed number, set against the one priced comparison in this space, Noetik's January GSK deal at $50M of upfront and near-term capital plus annual fees"
+        "based_on": "Nine data or data-for-access agreements since Dec 9 and not one disclosed number, set against the one priced comparison in this space, Noetik's January GSK deal at $50M of upfront and near-term capital plus annual fees"
       },
       {
         "call": "Pharma-AI discovery licensing deals (not outright acquisitions) keep upfronts below about 5% of headline value, or leave them undisclosed altogether",
         "timeframe": "Ongoing",
         "confidence": "High",
-        "based_on": "Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B), Hansoh-AilsynBio (RMB317M total), Biossil-Theriva ($350K of about $91M), Takeda-Iambic (milestones paid so far total $5M against a headline above $1.7B), Ipsen-Corellia, where the upfront plus the first development milestone come to only $45M of $880M, and Pfizer-HitGen, which publishes a per-programme ceiling above $250M and no upfront at all"
+        "based_on": "Chugai-Frontier ($20M of $1.026B), Gilead-Genesis ($25M of $1.3B), Hansoh-AilsynBio (RMB317M total), Biossil-Theriva ($350K of about $91M), Takeda-Iambic (milestones paid so far total $5M against a headline above $1.7B), Ipsen-Corellia, where the upfront plus the first development milestone come to only $45M of $880M, and Pfizer-HitGen, which publishes a per-programme ceiling above $250M and no upfront at all. Formation-Medivir sits just above the line at 7.5%, and runs the other way: an AI company paying a biotech"
       },
       {
         "call": "Lilly signs at least two more TuneLab members, and at least one more Korean one, without disclosing a fee to any of them",
         "timeframe": "Next 3 months",
         "confidence": "High",
-        "based_on": "ABL Bio (Dec 9) and Dong-A ST (Dec 24) sixteen days apart, both with no terms, Korean coverage counting five or more Korean members against more than 125 participants overall, and Lilly's Catalyze360 route of equity-and-access before any paid licence"
+        "based_on": "ABL Bio (Dec 9) and Dong-A ST (Dec 24) sixteen days apart, both with no terms, Korean coverage counting five or more Korean members against more than 125 participants overall, and Lilly's Catalyze360 route of equity-and-access before any paid licence - a route Daim Bio took on Dec 23 for an Alzheimer's candidate with no AI component and no disclosed terms"
       },
       {
         "call": "Another AI-native drug developer files publicly for a US IPO",
@@ -349,22 +360,61 @@
         "based_on": "Enveda's ENV-096 IND clearance with Claude-drafted Investigator's Brochure and Module 2 summaries (2026-12-18-enveda-ai-ind), its stated intent to push AI drafting further into each filing, and the funding behind regulatory and development agents at Valkai (more than $250M) and Harbor"
       },
       {
-        "call": "A second AI design company pays cash upfront to a biotech for chemistry, lab capability or an asset - rather than being paid for design work - in a deal above $5M",
-        "timeframe": "Next 4 months",
+        "call": "A company whose product is molecule or protein design - Isomorphic, Chai, Boltz, Terray, Latent Labs or a peer - pays more than $25M in cash upfront for an outside asset, platform or wet-lab business, rather than the $12M-scale option fees seen so far",
+        "timeframe": "Next 5 months",
         "confidence": "Medium",
-        "based_on": "Isomorphic's $12M upfront to Captor with research costs covered (2026-12-17-captor-isomorphic), Pathos AI's $125M upfront to Alphamab, Biossil's purchase of Theriva's shelved enzymes, Boltz's data licence from Excelra and Schrodinger's cash purchase of ENPICOM: the best-funded AI platforms have more capital than wet-lab history, and degraders, peptides and delivery are where public structures help least"
+        "based_on": "Replaces the earlier call that a second AI company would pay cash upfront for an asset above $5M, which Formation Bio's $30M for MIV-711 settled on Dec 22 - though Formation designs trials, not molecules, so the question of whether the design houses themselves start buying is still open. Behind it: Isomorphic's $12M to Captor with research costs covered, Pathos AI's $125M upfront to Alphamab, Biossil's purchase of Theriva's shelved enzymes, Boltz's data licence from Excelra and Schrödinger's cash purchase of ENPICOM, against roughly $5B of fresh capital at Isomorphic alone"
       }
     ],
     "watchlist": [
       "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
-      "Whether HitGen discloses the Pfizer upfront in a Shanghai filing or its annual report, and whether it ever names a target or programme count - the first chance to see what a bundled chemistry-plus-model deal is actually worth in cash.",
-      "How fast TuneLab's Korean cohort grows after ABL Bio and Dong-A ST, and whether Lilly ever turns membership into option or licence rights, which is when the free trade stops being free.",
-      "The January call details for Korea's two AI-bio hubs, its antibody data centre and the lab-in-the-loop demonstration, alongside UKRI's Mission One call - specifically whether either sets open access terms or a measurable cycle-time target.",
-      "Whether anyone puts a number on private biology data, after nine agreements since Dec 9 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity."
+      "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M.",
+      "Whether another asset comes out of Formation's $600M fund inside a quarter, and whether anyone else copies the shelved-asset-plus-AI-development model at scale.",
+      "Whether HitGen discloses the Pfizer upfront in a Shanghai filing or its annual report, and whether it ever names a target or programme count.",
+      "How fast TuneLab's Korean cohort grows after ABL Bio and Dong-A ST, and whether Lilly ever turns membership into option or licence rights, which is when the free trade stops being free."
     ],
-    "since_last_run": "A quiet run: no qualifying funding, licensing, acquisition or listing news is dated Dec 25, 26 or 27, so no item was added and none changed status. The only movement is at the back of the window: the four items dated Nov 11 - Valo Health's merger with Montai Therapeutics, Lilly's second target under its Fauna Bio deal, Switchpoint Bio's pre-seed and Boltz's GOSTAR data licence from Excelra - fell outside the 45 days and were dropped, so the file goes from 87 items to 83. The Flagship, Lilly and European early-stage mover entries lost those ids from their evidence lists; their text is unchanged because the deals still happened, they are just no longer inside the window. Themes, movers and predictions carry over from last night; no prediction came true or failed. Checked and screened out: Gilead's $80M option exercise to buy a Tentarix immuno-oncology subsidiary (announced Dec 21, closed Dec 17), which is a multispecific-biologics programme with no AI or computational-design claim in the release; Innovent's RMB 1.5B purchase of Puhe Biopharma (Dec 20-21), a small-molecule R&D acquisition with no AI angle; Edison Scientific's $70M seed, which is dated Dec 2025 and resurfaced in a syndicated repost this week; Generate Biomedicines' Nasdaq filing, which is from February; Oura's $625M purchase of Counsel Health (Dec 17), virtual care rather than bio; and the Dec 24-25 Chinese rounds in the funding trackers (a brain-computer interface developer and a sleep-health app), neither in scope. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation and clinical-trial AI, genomics and foundation-model raises, IPO and S-1 filings, the named leaders, Korean and Chinese AI-pharma coverage, and six deal, M&A and funding trackers."
+    "since_last_run": "One deal added, and it is not a new one: Formation Bio's exclusive worldwide licence to Medivir's MIV-711 (2026-12-22-formation-bio-medivir) was announced on Dec 22 and missed by the Dec 27 morning run; it is caught here. $30M at signing, up to $397.5M with development, regulatory and commercial milestones, tiered mid-single to low-double-digit royalties, half of any priority review voucher proceeds to Medivir, and the asset housed in a new Formation subsidiary, Greenpoint Bio. The file goes from 83 items to 84; nothing aged out, since the window's back edge sits on Nov 12 and those items are still inside it. A prediction resolved: the call that a second AI company would pay more than $5M in cash upfront for an outside asset came true with this deal, in its weaker reading - Formation Bio develops drugs with AI rather than designing molecules with it, so it has been replaced by a tighter call that names the design houses (Isomorphic, Chai, Boltz, Terray, Latent Labs) and a $25M threshold. A new mover entry, 'AI-native developers buying other people's drugs', collects Formation, Isomorphic-Captor and CataX AI, and the lead theme has been rewritten around the direction the disclosed cash is travelling: out of AI companies, not into them. Nothing qualifying is dated Dec 25, 26 or 27. Checked and screened out: Daim Bio's Dec 23 collaboration with Lilly Catalyze R&D Solutions on the Alzheimer's candidate DM3159, which has no AI or computational component in any account of it and no disclosed terms; Lantern Pharma's Dec 23 S-1, a resale registration for warrant shares worth about $4.25M if exercised, not a capital raise; ReviR's Dec 21 completion of Phase 1 dosing for RTX-117, a clinical milestone from the existing XtalPi collaboration rather than a deal; Ansa Biotechnologies' $71.5M Series C and Refeyn's $32M+ Series C, both instruments and synthesis with no AI claim at the core; Rivercell's $25M virtual-cell seed, which is dated Oct 7 and resurfaced this week in syndication; and the eight $20M+ AI rounds in the Dec 20-27 funding trackers, none of them bio. A National Assembly Futures Institute forecast reported on Dec 26 - $1.86B in 2024 to $6.89B by 2029, 29.9% compound growth - was added to the money map's market context. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation and clinical-trial AI, foundation-model and virtual-cell raises, IPO and S-1 filings, the named leaders, Korean and Chinese AI-pharma coverage, and six deal, M&A and funding trackers."
   },
   "items": [
+    {
+      "id": "2026-12-24-dong-a-st-lilly-tunelab",
+      "date": "2026-12-24",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "Dong-A ST",
+      "counterparty": "Eli Lilly (TuneLab)",
+      "amount_usd": null,
+      "amount_label": "No terms disclosed (no fee, upfront or milestone reported; duration not given)",
+      "round": null,
+      "valuation_label": null,
+      "investors": [],
+      "area": "ADME, toxicity and PK prediction (federated models)",
+      "summary": "Dong-A ST, the Korean mid-size pharma, said it has joined Lilly TuneLab, the programme that lets outside companies use AI models Lilly trained on its own preclinical data. The models predict absorption, distribution, metabolism, excretion, toxicity and in vivo pharmacokinetics, and Dong-A ST plans to use them to rank and drop candidates earlier. TuneLab runs on NVIDIA's open-source FLARE federated-learning framework, so participants train the shared models on their own data without sending raw results or compound structures outside their walls. No money is reported to move in either direction.",
+      "why_invested": "Dong-A ST's R&D head frames it as buying access to a large pharma's training data without exposing its own oncology and immunology datasets, and as a way to cut time and cost by killing weak candidates before the bench work. Likely for Lilly: each member adds another proprietary data stream to models Lilly keeps control of, and the cost of admission - free access - is trivial next to what the aggregate dataset is worth. Dong-A ST already runs an in-house platform, AIDDP, with group IT affiliate DAI and works with Korean designer Galux, so this fills the developability layer rather than replacing anything.",
+      "whats_next": "Watch whether Dong-A ST attributes any candidate decision to TuneLab predictions, whether Lilly ever converts membership into option or licence rights, and how fast the Korean cohort grows - Dong-A ST follows ABL Bio by about two weeks and Korean coverage has counted five or more Korean members against more than 125 participants overall. Nothing here touches Dong-A ST's earnings.",
+      "why_it_matters": "The free-models-for-data trade is becoming a standing pharma channel rather than a one-off: Lilly has now signed two Korean developers inside three weeks and still pays nobody for the training signal it collects.",
+      "links": [
+        {
+          "title": "Herald Business (Korean): what Dong-A ST gets, FLARE federated training, executive rationale",
+          "url": "https://biz.heraldcorp.com/article/10979594"
+        },
+        {
+          "title": "eToday/BioS (Korean): announcement, ADME-tox-PK use and Catalyze360 context",
+          "url": "https://www.etoday.co.kr/news/view/2665074"
+        },
+        {
+          "title": "NewDaily (Korean): confirmation that no financial or contract terms were disclosed",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450183.amp.html"
+        },
+        {
+          "title": "Lilly: TuneLab launch release (background)",
+          "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-launches-tunelab-platform-give-biotechnology-companies"
+        }
+      ],
+      "url": "https://biz.heraldcorp.com/article/10979594",
+      "source_name": "Herald Business",
+      "first_seen": "2026-12-26T22:10:00+00:00"
+    },
     {
       "id": "2026-12-23-pfizer-hitgen",
       "date": "2026-12-23",
@@ -407,6 +457,37 @@
       "first_seen": "2026-12-24T22:05:00+00:00"
     },
     {
+      "id": "2026-12-23-korea-msit-bio-rd-2027",
+      "date": "2026-12-23",
+      "type": "Launch",
+      "status": "Announced",
+      "company": "Ministry of Science and ICT (Korea), 2027 bio and medical technology plan",
+      "counterparty": "Korean government",
+      "amount_usd": null,
+      "amount_label": "KRW 873.6B total bio and medical R&D for 2027, of which KRW 42.0B for three new AI drug-development and precision-medicine projects and KRW 57.8B for an AI bio-data programme",
+      "round": "National research budget",
+      "valuation_label": null,
+      "investors": [],
+      "area": "Public AI-for-biology funding",
+      "summary": "Korea's science ministry confirmed an 873.6 billion won bio and medical R&D plan for 2027, up about 15% on this year. Inside it, 42.0 billion won goes to three new AI drug-development and precision-medicine projects - 16.0 billion won each for two AI-bio research hubs and 10.0 billion won for a foundation model aimed at treatment strategies for hard-to-treat cancers - and a separate 57.8 billion won funds an AI bio-data programme covering data analysis, validation of an AI drug-development platform and an antibody-focused AI bio-data centre. The next-generation drug research hub is to demonstrate a closed loop in which models design candidates, robots test them and the models retrain on the results.",
+      "why_invested": "Stated: speed and cost in drug development, with AI design and automated testing run as one circuit rather than as separate steps, plus national capacity in bio data. Likely: Korea is reacting to its own pharma companies renting foreign models - ABL Bio and now Dong-A ST have both joined Lilly's TuneLab for nothing but their data - and is buying domestic model and data infrastructure so that the training signal, and the antibody data in particular, stays inside the country.",
+      "whats_next": "The call details and host institutions for the two AI-bio hubs and the cancer foundation model decide whether this money builds shared assets or subsidises incumbents; watch for whether the antibody data centre sets open or restricted access terms, and whether the lab-in-the-loop demonstration comes with a measurable cycle-time target. Korean budget lines are often re-cut before disbursement, so treat the split as a plan, not a spend.",
+      "why_it_matters": "A third government in a month has chosen to fund the data-and-tools layer directly, and Korea is the first to tie that money to a working design-test-retrain loop rather than to datasets alone.",
+      "links": [
+        {
+          "title": "Asia Economy (English): ministry plan, total budget and the AI drug-development line",
+          "url": "https://view.asiae.co.kr/en/article/2026122310575030533"
+        },
+        {
+          "title": "Digital Today (English): project-by-project split, AI bio-data programme and the lab-in-the-loop demonstration",
+          "url": "https://www.digitaltoday.co.kr/en/view/143219/south-korea-to-invest-873-6-billion-won-in-bio-and-health-r-d-next-year-to-speed-ai-drug-and-brain-tech"
+        }
+      ],
+      "url": "https://view.asiae.co.kr/en/article/2026122310575030533",
+      "source_name": "Asia Economy",
+      "first_seen": "2026-12-26T22:10:00+00:00"
+    },
+    {
       "id": "2026-12-22-insilico-cyclic-peptide-platform",
       "date": "2026-12-22",
       "type": "Launch",
@@ -440,6 +521,47 @@
       "url": "https://www.prnewswire.com/news-releases/insilico-medicine-unveils-the-automated-ai-driven-infrastructure-for-cyclic-peptide-engineering-design-and-production-302973593.html",
       "source_name": "PR Newswire (company release)",
       "first_seen": "2026-12-22T21:55:00+00:00"
+    },
+    {
+      "id": "2026-12-22-formation-bio-medivir",
+      "date": "2026-12-22",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "Formation Bio",
+      "counterparty": "Medivir (OsteoCat Therapeutics)",
+      "amount_usd": 397500000,
+      "amount_label": "$30M upfront · up to $367.5M in development, regulatory and commercial milestones · tiered royalties",
+      "round": "Exclusive worldwide in-licence of MIV-711, taken into a new subsidiary (Greenpoint Bio)",
+      "valuation_label": null,
+      "investors": [
+        "Formation Bio"
+      ],
+      "area": "AI-run clinical development of in-licensed assets",
+      "summary": "Formation Bio, the New York developer that runs trials with its own AI systems and houses each programme in a separate company, licensed worldwide rights to MIV-711, an oral cathepsin K inhibitor owned by Medivir's subsidiary OsteoCat Therapeutics. The asset goes into a newly formed Formation subsidiary, Greenpoint Bio, which funds and runs it across all indications. Medivir takes $30M at signing and is eligible for up to $367.5M in development, regulatory and commercial milestones plus tiered royalties on net sales; its board intends to pass the upfront, less about $200K of deal costs, to its own shareholders.",
+      "why_invested": "Formation's chief executive framed MIV-711 as acting on the biology underneath musculoskeletal disease rather than on symptoms. Medivir's chief executive said the drug needed a partner with trial capability to move at all. Likely also: the drug is cheap relative to its stage - it has already been through a 244-patient Phase 2a in knee osteoarthritis, which improved joint structure but did not beat placebo on pain - and that mixed readout is what makes a mid-stage asset affordable for a buyer whose claimed edge is running the next trial faster and choosing the indication better. Formation is spending from the $600M development fund it raised in October to buy 10-15 such programmes.",
+      "whats_next": "Formation has not named the large musculoskeletal indication it intends to take into late-stage trials, citing competition, so the first visible steps are that disclosure, a trial design and a start date, alongside continued work in osteogenesis imperfecta and Perthes disease, both of which carry FDA orphan and rare paediatric designations. Watch whether Greenpoint raises outside money of its own, whether Formation says anything measurable about how its systems picked the indication, and how quickly the next asset comes out of the same fund.",
+      "why_it_matters": "The clearest cash in this window is not pharma paying an AI company - it is an AI-native developer paying a biotech $30M for a drug somebody else shelved, which is what the model looks like when the claimed advantage is development speed rather than molecule design.",
+      "links": [
+        {
+          "title": "PR Newswire (via Yahoo Finance): Formation Bio in-licenses worldwide rights to MIV-711",
+          "url": "https://finance.yahoo.com/healthcare/articles/formation-bio-licenses-exclusive-worldwide-120000827.html"
+        },
+        {
+          "title": "Fierce Biotech: Formation pays up to $397.5M for a bone disease drug from Medivir",
+          "url": "https://www.fiercebiotech.com/biotech/formation-pays-378m-bone-disease-drug-medivir"
+        },
+        {
+          "title": "Korea Data Economy weekly AI-drug brief: deal terms, including the priority review voucher split and Medivir's shareholder distribution",
+          "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=44795"
+        },
+        {
+          "title": "Pharmaceutical Technology: Formation Bio signs $397.5m licensing agreement with Medivir",
+          "url": "https://www.pharmaceutical-technology.com/news/formation-bio-licensing-agreement-medivir/"
+        }
+      ],
+      "url": "https://finance.yahoo.com/healthcare/articles/formation-bio-licenses-exclusive-worldwide-120000827.html",
+      "source_name": "PR Newswire",
+      "first_seen": "2026-12-27T21:55:00+00:00"
     },
     {
       "id": "2026-12-21-msd-evaxion-antigens",
@@ -3439,76 +3561,6 @@
       "url": "https://www.prnewswire.com/news-releases/biomap-announces-strategic-collaborations-with-11-partners-302937331.html",
       "source_name": "PR Newswire",
       "first_seen": "2026-11-12T21:55:00+00:00"
-    },
-    {
-      "id": "2026-12-23-korea-msit-bio-rd-2027",
-      "date": "2026-12-23",
-      "type": "Launch",
-      "status": "Announced",
-      "company": "Ministry of Science and ICT (Korea), 2027 bio and medical technology plan",
-      "counterparty": "Korean government",
-      "amount_usd": null,
-      "amount_label": "KRW 873.6B total bio and medical R&D for 2027, of which KRW 42.0B for three new AI drug-development and precision-medicine projects and KRW 57.8B for an AI bio-data programme",
-      "round": "National research budget",
-      "valuation_label": null,
-      "investors": [],
-      "area": "Public AI-for-biology funding",
-      "summary": "Korea's science ministry confirmed an 873.6 billion won bio and medical R&D plan for 2027, up about 15% on this year. Inside it, 42.0 billion won goes to three new AI drug-development and precision-medicine projects - 16.0 billion won each for two AI-bio research hubs and 10.0 billion won for a foundation model aimed at treatment strategies for hard-to-treat cancers - and a separate 57.8 billion won funds an AI bio-data programme covering data analysis, validation of an AI drug-development platform and an antibody-focused AI bio-data centre. The next-generation drug research hub is to demonstrate a closed loop in which models design candidates, robots test them and the models retrain on the results.",
-      "why_invested": "Stated: speed and cost in drug development, with AI design and automated testing run as one circuit rather than as separate steps, plus national capacity in bio data. Likely: Korea is reacting to its own pharma companies renting foreign models - ABL Bio and now Dong-A ST have both joined Lilly's TuneLab for nothing but their data - and is buying domestic model and data infrastructure so that the training signal, and the antibody data in particular, stays inside the country.",
-      "whats_next": "The call details and host institutions for the two AI-bio hubs and the cancer foundation model decide whether this money builds shared assets or subsidises incumbents; watch for whether the antibody data centre sets open or restricted access terms, and whether the lab-in-the-loop demonstration comes with a measurable cycle-time target. Korean budget lines are often re-cut before disbursement, so treat the split as a plan, not a spend.",
-      "why_it_matters": "A third government in a month has chosen to fund the data-and-tools layer directly, and Korea is the first to tie that money to a working design-test-retrain loop rather than to datasets alone.",
-      "links": [
-        {
-          "title": "Asia Economy (English): ministry plan, total budget and the AI drug-development line",
-          "url": "https://view.asiae.co.kr/en/article/2026122310575030533"
-        },
-        {
-          "title": "Digital Today (English): project-by-project split, AI bio-data programme and the lab-in-the-loop demonstration",
-          "url": "https://www.digitaltoday.co.kr/en/view/143219/south-korea-to-invest-873-6-billion-won-in-bio-and-health-r-d-next-year-to-speed-ai-drug-and-brain-tech"
-        }
-      ],
-      "url": "https://view.asiae.co.kr/en/article/2026122310575030533",
-      "source_name": "Asia Economy",
-      "first_seen": "2026-12-26T22:10:00+00:00"
-    },
-    {
-      "id": "2026-12-24-dong-a-st-lilly-tunelab",
-      "date": "2026-12-24",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Dong-A ST",
-      "counterparty": "Eli Lilly (TuneLab)",
-      "amount_usd": null,
-      "amount_label": "No terms disclosed (no fee, upfront or milestone reported; duration not given)",
-      "round": null,
-      "valuation_label": null,
-      "investors": [],
-      "area": "ADME, toxicity and PK prediction (federated models)",
-      "summary": "Dong-A ST, the Korean mid-size pharma, said it has joined Lilly TuneLab, the programme that lets outside companies use AI models Lilly trained on its own preclinical data. The models predict absorption, distribution, metabolism, excretion, toxicity and in vivo pharmacokinetics, and Dong-A ST plans to use them to rank and drop candidates earlier. TuneLab runs on NVIDIA's open-source FLARE federated-learning framework, so participants train the shared models on their own data without sending raw results or compound structures outside their walls. No money is reported to move in either direction.",
-      "why_invested": "Dong-A ST's R&D head frames it as buying access to a large pharma's training data without exposing its own oncology and immunology datasets, and as a way to cut time and cost by killing weak candidates before the bench work. Likely for Lilly: each member adds another proprietary data stream to models Lilly keeps control of, and the cost of admission - free access - is trivial next to what the aggregate dataset is worth. Dong-A ST already runs an in-house platform, AIDDP, with group IT affiliate DAI and works with Korean designer Galux, so this fills the developability layer rather than replacing anything.",
-      "whats_next": "Watch whether Dong-A ST attributes any candidate decision to TuneLab predictions, whether Lilly ever converts membership into option or licence rights, and how fast the Korean cohort grows - Dong-A ST follows ABL Bio by about two weeks and Korean coverage has counted five or more Korean members against more than 125 participants overall. Nothing here touches Dong-A ST's earnings.",
-      "why_it_matters": "The free-models-for-data trade is becoming a standing pharma channel rather than a one-off: Lilly has now signed two Korean developers inside three weeks and still pays nobody for the training signal it collects.",
-      "links": [
-        {
-          "title": "Herald Business (Korean): what Dong-A ST gets, FLARE federated training, executive rationale",
-          "url": "https://biz.heraldcorp.com/article/10979594"
-        },
-        {
-          "title": "eToday/BioS (Korean): announcement, ADME-tox-PK use and Catalyze360 context",
-          "url": "https://www.etoday.co.kr/news/view/2665074"
-        },
-        {
-          "title": "NewDaily (Korean): confirmation that no financial or contract terms were disclosed",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450183.amp.html"
-        },
-        {
-          "title": "Lilly: TuneLab launch release (background)",
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-launches-tunelab-platform-give-biotechnology-companies"
-        }
-      ],
-      "url": "https://biz.heraldcorp.com/article/10979594",
-      "source_name": "Herald Business",
-      "first_seen": "2026-12-26T22:10:00+00:00"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27T14:10:00+00:00",
-  "run_label": "Morning brief · Dec 27, 2026",
+  "last_updated": "2026-12-27T21:55:00+00:00",
+  "run_label": "Evening brief · Dec 27, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No new, updated or retired ideas this run: nothing qualifying was announced on Dec 25-27, so no idea gained a deal. Two housekeeping changes. Boltz's GOSTAR licence from Excelra (2026-11-11-excelra-boltz-gostar) aged out of the news window, so it was removed from the evidence list of cyclic-peptide-permeability; the deal is still described in that idea's why_now, because it is still the closest commercial comparison to the out-of-distribution permeability test the project proposes. And human-readout-vs-animal-dili moves from New to Active, having been in the file since Dec 16. Twelve ideas are active and two retired, both retired this month and so still shown. Open TG-GATEs was re-checked this morning and its page still states 170 compounds under CC BY-SA. The CycPeptMPDB site could not be re-fetched this run, so its figures stand as confirmed when that idea was last updated; it is first in line for re-checking next run.",
+  "since_last_run": "No ideas added or retired. One updated: shelved-drug-rescue-scan, which now leads on Formation Bio's Dec 22 licence of MIV-711 from Medivir ($30M upfront, up to $397.5M) - a drug stopped on a mixed Phase 2a readout rather than on safety, bought by a developer with a $600M fund and a target of 10-15 programmes, which is the exact buyer this ranked list would serve. Two out-of-window ids (Biossil-Theriva and the Formation fund itself) were dropped from its evidence and the new deal added; both are still named in why_now because the deals still happened. On datasets: CycPeptMPDB was re-checked this run against the Institute of Science Tokyo announcement, which still states 7,334 cyclic peptides from more than 40 papers and patents with permeability values, lipophilicity, a computed conformation and HELM strings, and still states no licence - the database's own site could not be opened this run, so the figures rest on that announcement, as the entry says. AACT, Open Targets and ChEMBL links on the updated idea were left as last confirmed. Thirteen ideas in the file: eleven active, two retired this month and still shown.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -300,16 +300,15 @@
       "id": "shelved-drug-rescue-scan",
       "status": "Active",
       "first_seen": "2026-11-06T14:40:00+00:00",
-      "updated": "2026-12-03T21:55:00+00:00",
+      "updated": "2026-12-27T21:55:00+00:00",
       "title": "Shelf scan: which stopped trials were dropped for business reasons but have strong biology?",
       "kind": "Dataset build",
       "area": "Drug repurposing / clinical assets",
       "difficulty": "Starter",
       "question": "Among Phase 1–2 trials that were stopped early, which were stopped for funding or strategy rather than safety or efficacy, and which of those hit targets with strong human genetic support?",
-      "why_now": "Buying shelved drugs has become an AI business model. Biossil raised $153M in a round led by OpenAI's startup fund and has started buying paused assets (Theriva's transplant-gut enzyme for $350K upfront), and Formation Bio raised a $600M fund to buy and develop Phase 1–2 drugs. Published analyses have found that drugs aimed at genetically supported targets succeed more often. A public, ranked list of rescue candidates does not exist. A related route appeared on Nov 12: Prolong is funding a Phase 2a of PP-007, an oxygen carrier already tested in more than 300 people, in ME/CFS patients that ChronicleBio's multi-omic models place in a matching subtype. Matching existing assets to biologically defined patient groups is the same scan run from the patient side. A Chinese version appeared on Nov 16: Qiming's RMB 40M seed for CataX AI, which plans to license preclinical and early clinical assets and run them to proof of concept with AI agents, is another buyer that needs exactly this kind of ranked candidate list. Indication choice is now being sold as an agent service: on Dec 3 HiFiBiO hired Noah AI to rank candidate indications for two programs before Phase 1/2, so an open, testable ranking method has a direct commercial comparison.",
+      "why_now": "Buying shelved drugs has become an AI business model, and on Dec 22 it produced the clearest price yet: Formation Bio paid Medivir $30M at signing, up to $397.5M with milestones, for MIV-711, an oral cathepsin K inhibitor whose Phase 2a improved joint structure but missed on pain - a drug stopped for a mixed readout rather than for safety, which is exactly the category this scan is meant to surface. Formation is spending a $600M fund raised in October against a target of 10-15 such programmes, so it needs a candidate list, not one asset. Biossil, backed by a $153M round led by OpenAI's startup fund, has been buying paused assets on the same logic (Theriva's transplant-gut enzyme for $350K upfront), and Qiming's RMB 40M seed for CataX AI funds a Chinese version that licenses early assets and runs them to proof of concept with agents. Published analyses have found that drugs aimed at genetically supported targets succeed more often, and no public, ranked list of rescue candidates exists. A related route runs from the patient side: Prolong is funding a Phase 2a of PP-007 in ME/CFS patients that ChronicleBio's multi-omic models place in a matching subtype, and on Dec 3 HiFiBiO hired Noah AI to rank candidate indications for two programmes before Phase 1/2 - which is the second half of this project sold as a service.",
       "evidence": [
-        "2026-11-02-biossil-theriva-enzymes",
-        "2026-10-28-formation-bio-600m-fund",
+        "2026-12-22-formation-bio-medivir",
         "2026-11-12-chroniclebio-prolong",
         "2026-11-16-catax-ai-seed",
         "2026-12-03-noah-ai-hifibio"
@@ -351,7 +350,7 @@
         "LLM prompting and evaluation",
         "Pharmacology basics"
       ],
-      "who_cares": "Biossil, Formation Bio, OpenAI's startup fund, and pharma business-development teams looking to out-license or rescue assets.",
+      "who_cares": "Formation Bio and its Greenpoint-style subsidiaries, Biossil, OpenAI's startup fund, CataX AI, and pharma business-development teams looking to out-license or rescue assets.",
       "risks": "Stop reasons are often vague or missing, and owners may hold the rights tightly; treat the output as a lead list, not a buy list."
     },
     {
