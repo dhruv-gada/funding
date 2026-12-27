@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26T22:10:00+00:00",
-  "run_label": "Evening brief · Dec 26, 2026",
+  "last_updated": "2026-12-27T14:10:00+00:00",
+  "run_label": "Morning brief · Dec 27, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No new or retired ideas this run. Two existing ideas gained evidence from Korea's Dec 23 bio and medical R&D plan (2026-12-23-korea-msit-bio-rd-2027): small-budget-self-driving-lab, because the plan funds a lab-in-the-loop demonstration, and machine-conjecture-triage, because it funds both an AI bio-data programme and a cancer foundation model whose output needs triage. The other new item, Dong-A ST joining Lilly TuneLab for no fee, is a data-for-access deal rather than a research angle, and no current idea rests on it; eleven ideas stay active and two stay retired. ProteinGym (MIT, about 2.7M substitutions across 217 DMS assays) and FLIP (AFL-3.0) were re-checked tonight and both still resolve; the three sources behind machine-conjecture-triage were not re-fetched this run, having been confirmed when that idea was last updated.",
+  "since_last_run": "No new, updated or retired ideas this run: nothing qualifying was announced on Dec 25-27, so no idea gained a deal. Two housekeeping changes. Boltz's GOSTAR licence from Excelra (2026-11-11-excelra-boltz-gostar) aged out of the news window, so it was removed from the evidence list of cyclic-peptide-permeability; the deal is still described in that idea's why_now, because it is still the closest commercial comparison to the out-of-distribution permeability test the project proposes. And human-readout-vs-animal-dili moves from New to Active, having been in the file since Dec 16. Twelve ideas are active and two retired, both retired this month and so still shown. Open TG-GATEs was re-checked this morning and its page still states 170 compounds under CC BY-SA. The CycPeptMPDB site could not be re-fetched this run, so its figures stand as confirmed when that idea was last updated; it is first in line for re-checking next run.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
@@ -424,7 +424,7 @@
       "id": "cyclic-peptide-permeability",
       "status": "Active",
       "first_seen": "2026-11-10T13:58:23+00:00",
-      "updated": "2026-12-22T21:55:00+00:00",
+      "updated": "2026-12-27T14:10:00+00:00",
       "title": "Will it get into the cell? Permeability prediction for cyclic peptides tested on unseen chemistry",
       "kind": "Benchmark",
       "area": "Macrocyclic peptides / ADME prediction",
@@ -434,7 +434,6 @@
       "evidence": [
         "2026-11-09-argenx-unnatural-products",
         "2026-10-13-zealand-generate",
-        "2026-11-11-excelra-boltz-gostar",
         "2026-11-13-hansoh-ailsynbio",
         "2026-12-22-insilico-cyclic-peptide-platform"
       ],
@@ -649,9 +648,9 @@
     },
     {
       "id": "human-readout-vs-animal-dili",
-      "status": "New",
+      "status": "Active",
       "first_seen": "2026-12-15T22:05:00+00:00",
-      "updated": "2026-12-16T22:05:00+00:00",
+      "updated": "2026-12-27T14:10:00+00:00",
       "title": "Human-cell readouts versus rat studies: which predicts the liver-injury label better, held out by scaffold?",
       "kind": "Benchmark",
       "area": "Preclinical safety / human-relevant toxicology",

@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-26T22:10:00+00:00",
-  "run_label": "Evening brief · Dec 26, 2026",
+  "last_updated": "2026-12-27T14:10:00+00:00",
+  "run_label": "Morning brief · Dec 27, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "The Christmas lull broke with public money and a free-model deal, not a cheque: Korea put 42 billion won behind AI drug development plus 57.8 billion won behind AI bio data, and Dong-A ST became Lilly's second Korean TuneLab member in three weeks, again for no fee.",
-    "summary": "Two qualifying items landed over the holiday, neither with cash attached. Korea's science ministry confirmed an 873.6 billion won bio and medical R&D plan for 2027 (Dec 23) in which 42.0 billion won funds three new AI drug-development and precision-medicine projects, including a lab-in-the-loop demonstration, and 57.8 billion won funds an AI bio-data programme; on Dec 24 Dong-A ST joined Lilly TuneLab, contributing its own research data to Lilly's federated ADME, toxicity and PK models in exchange for access, with no fee, upfront or milestone reported. Pfizer-HitGen (more than $250M per programme in milestones, no upfront disclosed) is still the newest deal with a number on it; the file holds 87 items, the window's disclosed closed total is about $5.74B, roughly $5B of which is Isomorphic's Series C, and closed venture dated in the last seven days remains zero. J.P. Morgan week in mid-January is the next real test.",
+    "headline": "Christmas passed without a single qualifying deal, so Pfizer's milestone-only HitGen collaboration and Korea's 2027 AI-bio budget still stand as the newest moves, and closed venture in the last seven days is zero for the second week running.",
+    "summary": "Nothing in scope was announced on Dec 25, 26 or 27: no round, no licence, no acquisition and no filing. Four items from Nov 11 aged out of the 45-day window this morning (Valo's merger with Montai, Lilly's second Fauna target, Switchpoint Bio's pre-seed and Boltz's Excelra licence), taking the file from 87 items to 83 with no additions to offset them. The window's disclosed closed total is unchanged at about $5.74B, roughly $5B of which is Isomorphic's Series C; closed venture dated in the last seven days is zero, and the last fortnight's seven closed rounds come to about $249M, led by Terray's $157M and Polyphron's $81.5M. J.P. Morgan week in mid-January is the next real test, and the file is likely to keep shrinking until it.",
     "themes": [
       {
         "title": "Pharma keeps buying AI-designed chemistry and saying as little as it can about the cash",
@@ -122,7 +122,6 @@
         "detail": "Lilly appears in more deals on this map than any other player, and the cheapest of them is now the most repeated: TuneLab, which gives outside companies access to models trained on Lilly's preclinical data in exchange for their own. ABL Bio joined on Dec 9 with bispecific and brain-shuttle antibody data; Dong-A ST joined on Dec 24 with oncology and immunology data for the ADME, toxicity and PK models. Neither is paid, neither deal has disclosed terms, and Korean coverage counts five or more Korean members against more than 125 participants overall. Alongside that Lilly still buys the expensive way - equity in Fathom, Epana and Biolojic, licences with Insilico, Profluent and METiS, and Edison Scientific's research agents deployed across discovery since Dec 17.",
         "evidence": [
           "2026-12-01-lilly-biolojic",
-          "2026-11-11-lilly-fauna-second-target",
           "2026-11-30-biogen-metis",
           "2026-12-08-epana-launch",
           "2026-12-09-abl-bio-lilly-tunelab",
@@ -202,8 +201,7 @@
         "direction": "Merging its US AI platforms into fewer pipeline companies and exporting its company factory to the UK for its patient data",
         "detail": "Flagship merged Cellarity, Etiome and Empress (together $374M raised) into Etcelera with no new capital disclosed (Oct 29, now outside the window), spun Cellarity's sickle cell drug into its own company, and is lining up a big-pharma alliance for the combined platform. On Nov 16 it committed an initial £100M (~$132M) to its first origination lab outside Massachusetts, in London, to build AI-native biotechs around NHS data with partners including UK Biobank, the Crick and the MHRA, and hopes to draw £500M or more from others. On Nov 11 it also merged Valo Health and Montai Therapeutics under the Valo name and CEO Brian Alexander, combining causal-biology AI with Montai's chemistry platform around a Phase 1 ulcerative colitis drug; no terms or new money were disclosed.",
         "evidence": [
-          "2026-11-16-flagship-uk-origination-lab",
-          "2026-11-11-valo-montai-merger"
+          "2026-11-16-flagship-uk-origination-lab"
         ]
       },
       {
@@ -231,7 +229,6 @@
         "evidence": [
           "2026-11-12-biomatter-series-a",
           "2026-11-12-orakl-oncology-series-a",
-          "2026-11-11-switchpoint-bio-pre-seed",
           "2026-12-01-visium-first-round",
           "2026-12-01-linkgevity-salsano",
           "2026-12-08-epana-launch"
@@ -359,13 +356,13 @@
       }
     ],
     "watchlist": [
+      "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
       "Whether HitGen discloses the Pfizer upfront in a Shanghai filing or its annual report, and whether it ever names a target or programme count - the first chance to see what a bundled chemistry-plus-model deal is actually worth in cash.",
-      "How fast TuneLab's Korean cohort grows after Dong-A ST, and whether Lilly ever turns membership into option or licence rights, which is when the free trade stops being free.",
+      "How fast TuneLab's Korean cohort grows after ABL Bio and Dong-A ST, and whether Lilly ever turns membership into option or licence rights, which is when the free trade stops being free.",
       "The January call details for Korea's two AI-bio hubs, its antibody data centre and the lab-in-the-loop demonstration, alongside UKRI's Mission One call - specifically whether either sets open access terms or a measurable cycle-time target.",
-      "Whether anyone puts a number on private biology data, after eight agreements since Dec 9 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity.",
-      "Whether Insilico names a first cyclic peptide target or partner for its new Peptide42 and LifeStar3 stack, and whether its 2027 peptide candidates come with permeability or oral-exposure data rather than binding alone."
+      "Whether anyone puts a number on private biology data, after nine agreements since Dec 9 disclosed none, and whether Noetik or Intermountain later state terms, duration or exclusivity."
     ],
-    "since_last_run": "Two items added, ending four quiet briefs. Dong-A ST joined Lilly TuneLab on Dec 24 (2026-12-24-dong-a-st-lilly-tunelab), making it Lilly's second Korean federated-model member in sixteen days, with no fee, upfront or milestone reported and no duration given. Korea's Ministry of Science and ICT confirmed its 2027 bio and medical R&D plan on Dec 23 (2026-12-23-korea-msit-bio-rd-2027): 873.6 billion won in total, with 42.0 billion won for three new AI drug-development and precision-medicine projects - two AI-bio hubs at 16.0 billion won each and a 10.0 billion won cancer foundation model - plus 57.8 billion won for an AI bio-data programme and a next-generation drug hub tasked with demonstrating a design-test-retrain loop. No item changed status and nothing aged out of the 45-day window this evening, so the file goes from 85 items to 87; the window's disclosed closed total is unchanged at about $5.74B and closed venture in the last seven days is still zero. A new theme replaces the manufacturability one for this run - models traded for data as a standing channel - and the states theme now covers Korea as well as the UK; the Lilly mover and the former UK-government mover (now covering both governments) were rewritten. A new prediction was added, that Lilly signs at least two more TuneLab members, one of them Korean, with no disclosed fee. No prediction came true or failed this run. Checked and screened out: Codebreaker Labs' $4.5M genomic-AI seed, which is dated September; Yugong Biotechnology's Series A+ for enzymes and cell-free synthesis reagents (Dec 9, tens of millions of yuan), which has no AI component; Beyang Therapeutics' near-$30M Series A, from August; AstraZeneca-SpliSense (Dec 21, up to $440M), an RNA platform licence with no AI angle; and the Dec 22-23 Chinese rounds in a funding tracker (Intalight, Veminsyn, Chance Pharmaceuticals, SonoSilicon and others), all devices, biomanufacturing or small molecule without AI. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation, computational biology and genomics, clinical-trial AI, the named leaders, Chinese and Korean AI-pharma news, and four deal and funding trackers; no qualifying venture round, acquisition or IPO is dated Dec 24-26."
+    "since_last_run": "A quiet run: no qualifying funding, licensing, acquisition or listing news is dated Dec 25, 26 or 27, so no item was added and none changed status. The only movement is at the back of the window: the four items dated Nov 11 - Valo Health's merger with Montai Therapeutics, Lilly's second target under its Fauna Bio deal, Switchpoint Bio's pre-seed and Boltz's GOSTAR data licence from Excelra - fell outside the 45 days and were dropped, so the file goes from 87 items to 83. The Flagship, Lilly and European early-stage mover entries lost those ids from their evidence lists; their text is unchanged because the deals still happened, they are just no longer inside the window. Themes, movers and predictions carry over from last night; no prediction came true or failed. Checked and screened out: Gilead's $80M option exercise to buy a Tentarix immuno-oncology subsidiary (announced Dec 21, closed Dec 17), which is a multispecific-biologics programme with no AI or computational-design claim in the release; Innovent's RMB 1.5B purchase of Puhe Biopharma (Dec 20-21), a small-molecule R&D acquisition with no AI angle; Edison Scientific's $70M seed, which is dated Dec 2025 and resurfaced in a syndicated repost this week; Generate Biomedicines' Nasdaq filing, which is from February; Oura's $625M purchase of Counsel Health (Dec 17), virtual care rather than bio; and the Dec 24-25 Chinese rounds in the funding trackers (a brain-computer interface developer and a sleep-health app), neither in scope. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation and clinical-trial AI, genomics and foundation-model raises, IPO and S-1 filings, the named leaders, Korean and Chinese AI-pharma coverage, and six deal, M&A and funding trackers."
   },
   "items": [
     {
@@ -3442,140 +3439,6 @@
       "url": "https://www.prnewswire.com/news-releases/biomap-announces-strategic-collaborations-with-11-partners-302937331.html",
       "source_name": "PR Newswire",
       "first_seen": "2026-11-12T21:55:00+00:00"
-    },
-    {
-      "id": "2026-11-11-valo-montai-merger",
-      "date": "2026-11-11",
-      "type": "Acquisition",
-      "status": "Announced",
-      "company": "Valo Health",
-      "counterparty": "Montai Therapeutics",
-      "amount_usd": null,
-      "amount_label": "Undisclosed (merger)",
-      "round": "Merger of two Flagship companies under the Valo name",
-      "valuation_label": null,
-      "investors": [
-        "Flagship Pioneering"
-      ],
-      "area": "Causal-biology AI plus chemistry AI for immunology",
-      "summary": "Flagship merged Valo Health, whose AI platform models human disease causality and patient subtypes, with Montai Therapeutics, whose CONECTA platform maps bioactive chemistry, keeping the Valo name under CEO Brian Alexander. The combined company leads with Montai's oral NRF2 agonist MTAI-1025, in Phase 1 for ulcerative colitis, plus an oral STAT6 inhibitor for atopic dermatitis; Valo's Novo Nordisk and Merck KGaA partnerships continue. No terms or new financing were disclosed.",
-      "why_invested": "Likely: Flagship is concentrating its AI platforms into fewer, larger companies with clinical assets, pairing Valo's patient-data biology with Montai's chemistry so one company can go from target to oral drug, as it did with Etcelera two weeks earlier.",
-      "whats_next": "Watch MTAI-1025's Phase 1 readout, when the STAT6 program reaches the clinic, whether the merged company raises fresh capital, and whether Novo or Merck KGaA expand their deals.",
-      "why_it_matters": "Flagship's second AI-platform consolidation in a month suggests standalone AI discovery platforms are being merged into pipeline companies rather than funded on their own.",
-      "links": [
-        {
-          "title": "Startup Researcher: Valo Health and Montai Therapeutics merge",
-          "url": "https://www.startupresearcher.com/news/valo-health-and-montai-therapeutics-merge"
-        },
-        {
-          "title": "Fierce Biotech: Valo and Montai become one",
-          "url": "https://www.fiercebiotech.com/biotech/flagship-ai-based-biotechs-valo-montai-tie-knot"
-        },
-        {
-          "title": "Lawrence, Evans & Co.: healthcare deals digest, Nov 16",
-          "url": "https://www.lawrenceevans.com/2026/11/16/healthcare-news-deals-and-investments-update-november-16th-2026/"
-        }
-      ],
-      "url": "https://www.startupresearcher.com/news/valo-health-and-montai-therapeutics-merge",
-      "source_name": "Startup Researcher",
-      "first_seen": "2026-11-18T21:55:00+00:00"
-    },
-    {
-      "id": "2026-11-11-switchpoint-bio-pre-seed",
-      "date": "2026-11-11",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "Switchpoint Bio",
-      "counterparty": "Treehouse Delmar Investments ($5M of the round)",
-      "amount_usd": 5300000,
-      "amount_label": "$5.3M",
-      "round": "Pre-seed",
-      "valuation_label": null,
-      "investors": [
-        "Treehouse Delmar Investments"
-      ],
-      "area": "AI epigenomic treatment-response biomarkers",
-      "summary": "Helsinki- and Cambridge-based Switchpoint Bio, just out of stealth, reads DNA methylation in circulating immune cells from routine blood draws and uses AI to interpret how a patient's biology shifts during treatment, in place of repeat biopsies. It raised a $5.3M pre-seed, $5M of it from Treehouse Delmar Investments.",
-      "why_invested": "Treehouse Delmar described a long-horizon bet on science that could change how disease is understood; likely also: drug developers want cheap, repeatable readouts of who responds and why, which a blood-based assay could supply across a trial.",
-      "whats_next": "Clinical and industry validation, larger clinical and biobank datasets, and a first test in autoimmune disease starting with lupus; it is discussing first validation programs with drug developers, so watch for a named pharma or biotech pilot.",
-      "why_it_matters": "A small but clear sign that trial-stage AI money is reaching the biomarker layer: models that explain response inside a trial, not just predict outcomes before it.",
-      "links": [
-        {
-          "title": "Tech.eu: Switchpoint Bio raises $5.3M",
-          "url": "https://tech.eu/2026/11/11/why-do-some-patients-respond-to-drugs-and-others-dont-switchpoint-bio-raises-53m-to-find-out"
-        }
-      ],
-      "url": "https://tech.eu/2026/11/11/why-do-some-patients-respond-to-drugs-and-others-dont-switchpoint-bio-raises-53m-to-find-out",
-      "source_name": "Tech.eu",
-      "first_seen": "2026-11-12T21:55:00+00:00"
-    },
-    {
-      "id": "2026-11-11-lilly-fauna-second-target",
-      "date": "2026-11-11",
-      "type": "Partnership",
-      "status": "Announced",
-      "company": "Fauna Bio",
-      "counterparty": "Eli Lilly",
-      "amount_usd": null,
-      "amount_label": "Undisclosed milestone (deal worth up to $494M in milestones)",
-      "round": "Second target-designation milestone",
-      "valuation_label": null,
-      "investors": [
-        "Eli Lilly"
-      ],
-      "area": "Comparative-genomics target discovery (obesity)",
-      "summary": "Fauna Bio, which mines the genomes of hundreds of mammal species, including hibernators, for drug targets, named a second obesity target under its 2023 collaboration with Eli Lilly. The target sits in a different tissue from the first one, which was designated in March, and was picked by its Convergence AI platform; the milestone triggers an undisclosed payment.",
-      "why_invested": "Likely: Lilly is buying a different route to obesity targets than the incretin biology its franchise rests on, using animals that gain and shed weight naturally each year. Fauna frames the second hit as proof that its platform can repeat, not a one-off.",
-      "whats_next": "The release gives no timeline. Watch whether Lilly moves either target into a named drug program, which would trigger larger development milestones from the up-to-$494M pool, and whether Fauna uses the momentum to raise or sign a second pharma partner.",
-      "why_it_matters": "Older AI-target deals signed in 2023 are now paying out in steps, which is the evidence pharma needs before the next round of platform licences.",
-      "links": [
-        {
-          "title": "Business Wire: Fauna Bio announces second target designation with Lilly",
-          "url": "https://www.financialcontent.com/article/bizwire-2026-11-11-fauna-bio-announces-second-target-designation-in-obesity-discovery-collaboration-with-lilly"
-        },
-        {
-          "title": "Fierce Biotech: Fauna's first Lilly target and the hibernation approach",
-          "url": "https://www.fiercebiotech.com/biotech/lillys-obesity-partner-fauna-gets-cosey-hibernating-mammals-weight-loss-potential"
-        },
-        {
-          "title": "Business Wire: first target-designation milestone (March 2026)",
-          "url": "https://www.businesswire.com/news/home/20260319338005/en/Fauna-Bio-Announces-Target-Designation-Milestone-in-Obesity-Discovery-Collaboration"
-        }
-      ],
-      "url": "https://www.financialcontent.com/article/bizwire-2026-11-11-fauna-bio-announces-second-target-designation-in-obesity-discovery-collaboration-with-lilly",
-      "source_name": "Business Wire",
-      "first_seen": "2026-11-11T13:54:00+00:00"
-    },
-    {
-      "id": "2026-11-11-excelra-boltz-gostar",
-      "date": "2026-11-11",
-      "type": "Partnership",
-      "status": "Signed",
-      "company": "Boltz",
-      "counterparty": "Excelra",
-      "amount_usd": null,
-      "amount_label": "Undisclosed (data licence)",
-      "round": "Training-data partnership",
-      "valuation_label": null,
-      "investors": [],
-      "area": "ADMET prediction / training data",
-      "summary": "Boltz, the public-benefit company behind the open Boltz structure models, is using Excelra's curated GOSTAR database of measured solubility, lipophilicity and Caco-2 permeability to train the ADMET models in its BoltzMol-1 product. No financial terms were given; the companies say models trained on the data matched or beat a leading open-source ADMET tool on unfamiliar chemistry.",
-      "why_invested": "Stated: Boltz says curated measurements at this scale help its models generalise far outside typical training chemistry and save it time; Excelra argues public sources lack enough curated solubility data. Likely: Boltz needs proprietary-grade property data to sell a commercial filtering product on top of its open models.",
-      "whats_next": "No timeline was given. Watch whether Boltz publishes benchmark numbers beyond the release's claims, signs more data suppliers, and whether pharma customers such as Pfizer, already a Boltz partner, adopt BoltzMol-1 for compound triage.",
-      "why_it_matters": "Even open-model companies now pay for curated experimental data, so the edge in molecular property prediction is shifting to whoever owns clean measurements.",
-      "links": [
-        {
-          "title": "ANI / PRNewswire: Excelra's GOSTAR powers Boltz's AI models",
-          "url": "https://aninews.in/news/business/excelras-gostar8482-powers-boltzs-ai-models-for-drug-discovery20261111102611/"
-        },
-        {
-          "title": "The Tribune: syndicated copy of the release",
-          "url": "https://www.tribuneindia.com/news/business/excelras-gostar-powers-boltzs-ai-models-for-drug-discovery"
-        }
-      ],
-      "url": "https://aninews.in/news/business/excelras-gostar8482-powers-boltzs-ai-models-for-drug-discovery20261111102611/",
-      "source_name": "ANI (PRNewswire)",
-      "first_seen": "2026-11-11T13:54:00+00:00"
     },
     {
       "id": "2026-12-23-korea-msit-bio-rd-2027",
