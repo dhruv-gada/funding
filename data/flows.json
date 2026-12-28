@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T21:55:00+00:00",
+  "last_updated": "2026-12-28T14:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -42,6 +42,12 @@
       "value": "$1.86B in 2024 to $6.89B by 2029 (29.9% CAGR)",
       "source": "National Assembly Futures Institute (Korea), reported Dec 26, 2026",
       "url": "https://www.ajupress.com/view/20261226091523826"
+    },
+    {
+      "label": "AI in clinical trials market, 2026 estimate vs 2036 forecast",
+      "value": "$2.56B in 2026 to $16.39B by 2036 (20.4% CAGR)",
+      "source": "Meticulous Research, AI in Clinical Trials Market, Nov 2026",
+      "url": "https://www.meticulousresearch.com/product/ai-in-clinical-trials-market-7190"
     }
   ],
   "chains": [

@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-27T21:55:00+00:00",
-  "run_label": "Evening brief · Dec 27, 2026",
+  "last_updated": "2026-12-28T14:05:00+00:00",
+  "run_label": "Morning brief · Dec 28, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No ideas added or retired. One updated: shelved-drug-rescue-scan, which now leads on Formation Bio's Dec 22 licence of MIV-711 from Medivir ($30M upfront, up to $397.5M) - a drug stopped on a mixed Phase 2a readout rather than on safety, bought by a developer with a $600M fund and a target of 10-15 programmes, which is the exact buyer this ranked list would serve. Two out-of-window ids (Biossil-Theriva and the Formation fund itself) were dropped from its evidence and the new deal added; both are still named in why_now because the deals still happened. On datasets: CycPeptMPDB was re-checked this run against the Institute of Science Tokyo announcement, which still states 7,334 cyclic peptides from more than 40 papers and patents with permeability values, lipophilicity, a computed conformation and HELM strings, and still states no licence - the database's own site could not be opened this run, so the figures rest on that announcement, as the entry says. AACT, Open Targets and ChEMBL links on the updated idea were left as last confirmed. Thirteen ideas in the file: eleven active, two retired this month and still shown.",
+  "since_last_run": "No changes to the ideas this run. Nothing in scope was announced between Dec 25 and Dec 28, so no idea gained evidence, none was added and none went stale. Two deals that aged out of the news window stay cited in the digital-twin control-arm and shelved-drug ideas (Unlearn-Structure Therapeutics and ChronicleBio-Prolong, both Nov 12) because they still make those questions timely even though they have left the 45-day deal list. Eleven ideas are active, one above the usual range; the next run that adds one should retire the weakest rather than grow the list.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
