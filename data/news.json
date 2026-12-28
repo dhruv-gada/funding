@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-28T14:05:00+00:00",
-  "run_label": "Morning brief · Dec 28, 2026",
+  "last_updated": "2026-12-28T22:10:00+00:00",
+  "run_label": "Evening brief · Dec 28, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Four days into the holiday standstill nothing in scope has been announced since Dec 24, so the file's newest money is still Formation Bio's $30M for a shelved Medivir drug - an AI developer paying a biotech, which is the opposite direction to the one this tracker was built to watch.",
-    "summary": "No qualifying deal is dated Dec 25, 26, 27 or 28, and this run adds none. Five items from Nov 12 aged past the 45-day window, taking the file from 84 to 79; the window's disclosed closed venture total drops with them from about $5.74B to about $5.69B, roughly $5B of that Isomorphic's Series C. No closed round in the file is dated in the last ten days - the newest are Case45's $7.4M seed on Dec 17 and Biowings' undisclosed seed on Dec 18 - and the seven closed rounds of the past fortnight come to about $249M, led by Terray's $157M and Polyphron's $81.5M.",
+    "headline": "The holiday standstill broke in China, not the West: two small Chinese rounds landed on Dec 28 - Qijia's tens-of-millions-RMB Pre-A for human organoid data and AtomFlow's RMB 10M+ for chemistry-reading tooling - both of them money for the data layer under the models rather than for drugs.",
+    "summary": "Nothing in scope was announced in the US or Europe between Dec 25 and Dec 28; the two new items are both Chinese and both undisclosed in exact size, so the window's disclosed closed venture total is unchanged at about $5.69B, roughly $5B of it Isomorphic's Series C. The file goes from 79 items to 81. The nine closed rounds of the past fortnight still come to about $249M of disclosed cash, led by Terray's $157M and Polyphron's $81.5M, and no disclosed-size round has closed since Case45's $7.4M seed on Dec 17.",
     "themes": [
       {
-        "title": "The standstill is real, and it ends on a date everyone already knows",
-        "detail": "Six working days have produced one qualifying deal, Formation Bio-Medivir on Dec 22, and the three days since Christmas have produced none at all. That is a calendar effect rather than a signal: pharma business development holds announcements for J.P. Morgan week, which this year runs Jan 11-14, and the December run of agreements - Gilead-Chai, AbbVie-Latent Labs, Lundbeck-Converge Bio, GSK-Onyx Bio, Lilly-Edison, Ipsen-Corellia, MSD-Evaxion, Pfizer-HitGen and Lilly-Dong-A ST - reads like the queue being cleared before the break. The useful question for January is not whether the volume returns but whether the terms change: almost none of that December run named cash.",
+        "title": "The Western standstill holds; China kept announcing through it",
+        "detail": "Seven working days have produced one Western qualifying deal, Formation Bio-Medivir on Dec 22, and the four days since Christmas have produced none. China produced two on Dec 28 alone, both small: Qijia's Pre-A for organoid data and AtomFlow's RMB 10M+ for chemistry tooling. The pattern is a calendar one - pharma business development holds announcements for J.P. Morgan week, which this year runs Jan 11-14 - and Chinese venture coverage does not observe it. The useful question for January is not whether Western volume returns but whether the terms change: almost none of December's run of agreements named cash.",
         "evidence": [
+          "2026-12-28-qijia-pre-a",
+          "2026-12-28-atomflow-round",
           "2026-12-22-formation-bio-medivir",
           "2026-12-23-pfizer-hitgen",
-          "2026-12-24-dong-a-st-lilly-tunelab",
-          "2026-12-21-msd-evaxion-antigens",
-          "2026-12-08-gilead-chai"
+          "2026-12-24-dong-a-st-lilly-tunelab"
         ]
       },
       {
@@ -61,6 +61,17 @@
           "2026-12-10-tacit-labs-series-a",
           "2026-12-14-harbor-seed",
           "2026-12-22-formation-bio-medivir"
+        ]
+      },
+      {
+        "title": "Buying the layer under the model: data generation and data legibility",
+        "detail": "Both of this run's deals pay for inputs rather than outputs. Qijia sells more than twenty catalogue organoid products and is building virtual organ models on the data it generates, and its lead investor said outright that data quality and phenotype prediction, not models, will be the barrier. AtomFlow sells structure recognition and a molecular language so existing chemistry becomes searchable by models. They sit alongside Xellar's organ-on-chip round, INFevo's virtual-cell Pre-A, Boltz's Excelra licence and the string of undisclosed data-for-access deals - GSK-Onyx Bio, Noetik-Intermountain, both Lilly TuneLab tie-ups - in a window where the data layer keeps attracting money while almost never attracting a disclosed price.",
+        "evidence": [
+          "2026-12-28-qijia-pre-a",
+          "2026-12-28-atomflow-round",
+          "2026-12-15-deepcyte-xellar",
+          "2026-12-16-gsk-onyx-bio",
+          "2026-12-18-noetik-intermountain"
         ]
       }
     ],
@@ -269,28 +280,30 @@
         "player": "Chinese state-linked capital",
         "kind": "Crossover & sovereign",
         "direction": "Funding domestic AI protein design and, now, the human-tissue data that feeds it",
-        "detail": "China Life Capital led BioGeometry's Series A+ (Oct 28, now outside the 45-day window), taking its Series A past $100M, with China Development Venture Capital and the Shanghai biomedical fund alongside; the company targets bispecific antibody INDs in 2027. Hong Kong is adding a partnership track: BioMap, hosted with support from the Hong Kong Investment Corporation, announced ten named collaborations on Nov 12 (HKU, Harbour BioMed, Revvity, Temasek Life Sciences Laboratory and others) with no disclosed money. Shanghai's state tech investor also led the first of Tourson Intelligence's Pre-A rounds for AI protein design, which has now aged out of the window. Shanghai's state investment manager (Shanghai Guotou Xiandao) joined a drugmaker fund, CSPC Guofang, in Xellar's strategic round of tens of millions of yuan (Nov 18) for organ-on-chip data paired with AI, so state money is now paying for the human-tissue data layer as well as the models. On Dec 14 the same pattern reached antibody design: Tongyuankang Biopharma, eighteen months old, closed an angel round above RMB 100M from nine investors including Quzhou's city investment vehicle, Shenzhen Capital Group, Nanjing Innovation Investment and Zhejiang University's technology arm, with the money going to an AI-native design-and-test loop and to manufacturing.",
+        "detail": "China Life Capital led BioGeometry's Series A+ (Oct 28, now outside the 45-day window), taking its Series A past $100M, with China Development Venture Capital and the Shanghai biomedical fund alongside; the company targets bispecific antibody INDs in 2027. Hong Kong is adding a partnership track: BioMap, hosted with support from the Hong Kong Investment Corporation, announced ten named collaborations on Nov 12 (HKU, Harbour BioMed, Revvity, Temasek Life Sciences Laboratory and others) with no disclosed money. Shanghai's state tech investor also led the first of Tourson Intelligence's Pre-A rounds for AI protein design, which has now aged out of the window. Shanghai's state investment manager (Shanghai Guotou Xiandao) joined a drugmaker fund, CSPC Guofang, in Xellar's strategic round of tens of millions of yuan (Nov 18) for organ-on-chip data paired with AI, so state money is now paying for the human-tissue data layer as well as the models. On Dec 14 the same pattern reached antibody design: Tongyuankang Biopharma, eighteen months old, closed an angel round above RMB 100M from nine investors including Quzhou's city investment vehicle, Shenzhen Capital Group, Nanjing Innovation Investment and Zhejiang University's technology arm, with the money going to an AI-native design-and-test loop and to manufacturing. On Dec 28 Shanghai Science and Technology Venture Capital co-led Qijia Technology's Pre-A of tens of millions of RMB with Huafang Capital, alongside Minhang district's Minjin Investment, putting state money into human organoid data and the virtual organ models built on it - the same data-layer bet it made in Xellar six weeks earlier.",
         "evidence": [
           "2026-11-18-xellar-strategic-round",
-          "2026-12-14-tongyuankang-angel"
+          "2026-12-14-tongyuankang-angel",
+          "2026-12-28-qijia-pre-a"
         ]
       },
       {
         "player": "Chinese venture firms & AI incubators (Qiming, HongShan, Shunwei, Legend, IDG, Haohe, Huagai, XtalPi)",
         "kind": "VC",
         "direction": "Incubating domestic copies of US AI-bio models: virtual cells and agent-run clinical development",
-        "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. Their two Nov 9 precedents, Golden Tripod in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C, have aged out of the window. Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab. Haohe Capital extended the pattern into manufacturing on Nov 27, leading Liying Bio's Series A+ of more than RMB 100M for AI protein design tied to cell-free expression and GMP production, with a Shenzhen district state group alongside. Huagai Capital joined late in November, leading a more-than-RMB 100M angel round on Nov 26 for Beijing's GeneSight, with iFlytek Ventures among seven backers, for a virtual-cell model trained on patient-sample rather than cell-line perturbations, making four Chinese virtual-cell rounds in under two weeks. Virtual-cell companies are now also tying up with domestic tool makers: Vitaura (FreeS Fund and Baidu among its backers) signed MGI Tech on Dec 9 to produce perturbation data at scale, terms undisclosed. On Dec 14 Huakong Fund, which also backed INFevo, joined Kangjun, Zero One, Kaitai and Qiji in Baiyao Technology's two latest rounds (amounts undisclosed), the fifth Chinese virtual-cell company to raise in about a month and the third to pair its model with an in-house data lab. XtalPi moved from incubator to exporter on Dec 16, giving Korea's JW Holdings a five-year exclusive on sales of its autonomous lab systems to Korean pharma, battery and materials customers after JW Pharmaceutical twice expanded an installation of its own; no terms were disclosed. Qiming led again on Dec 18, putting more than RMB 100M of seed money into Biowings, the biologics company Shanghai protein-AI firm Tianwu spun out in March, with Yuanhe, Herb Capital, Yirui Star and Futeng joining and Tianwu keeping control — model company upstairs, venture-funded asset company below.",
+        "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. Their two Nov 9 precedents, Golden Tripod in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C, have aged out of the window. Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab. Haohe Capital extended the pattern into manufacturing on Nov 27, leading Liying Bio's Series A+ of more than RMB 100M for AI protein design tied to cell-free expression and GMP production, with a Shenzhen district state group alongside. Huagai Capital joined late in November, leading a more-than-RMB 100M angel round on Nov 26 for Beijing's GeneSight, with iFlytek Ventures among seven backers, for a virtual-cell model trained on patient-sample rather than cell-line perturbations, making four Chinese virtual-cell rounds in under two weeks. Virtual-cell companies are now also tying up with domestic tool makers: Vitaura (FreeS Fund and Baidu among its backers) signed MGI Tech on Dec 9 to produce perturbation data at scale, terms undisclosed. On Dec 14 Huakong Fund, which also backed INFevo, joined Kangjun, Zero One, Kaitai and Qiji in Baiyao Technology's two latest rounds (amounts undisclosed), the fifth Chinese virtual-cell company to raise in about a month and the third to pair its model with an in-house data lab. XtalPi moved from incubator to exporter on Dec 16, giving Korea's JW Holdings a five-year exclusive on sales of its autonomous lab systems to Korean pharma, battery and materials customers after JW Pharmaceutical twice expanded an installation of its own; no terms were disclosed. Qiming led again on Dec 18, putting more than RMB 100M of seed money into Biowings, the biologics company Shanghai protein-AI firm Tianwu spun out in March, with Yuanhe, Herb Capital, Yirui Star and Futeng joining and Tianwu keeping control — model company upstairs, venture-funded asset company below. Danlu Capital led AtomFlow's round of more than RMB 10M on Dec 28, with Longhua Capital, Future Light and the device maker Lepu Medical joining, for chemistry-reading infrastructure rather than a drug pipeline.",
         "evidence": [
-          "2026-12-14-baiyao-two-rounds",
-          "2026-12-09-vitaura-mgi",
-          "2026-11-26-genesight-angel",
           "2026-11-16-catax-ai-seed",
           "2026-11-16-infevo-pre-a",
-          "2026-11-19-yuanshi-pre-a",
           "2026-11-18-onex-intelligence-first-round",
+          "2026-11-19-yuanshi-pre-a",
+          "2026-11-26-genesight-angel",
           "2026-11-27-liying-bio-series-a-plus",
+          "2026-12-09-vitaura-mgi",
+          "2026-12-14-baiyao-two-rounds",
           "2026-12-16-xtalpi-jw-holdings",
-          "2026-12-18-biowings-seed"
+          "2026-12-18-biowings-seed",
+          "2026-12-28-atomflow-round"
         ]
       },
       {
@@ -368,14 +381,93 @@
     ],
     "watchlist": [
       "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
-      "Whether the first closed venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has read zero since Christmas.",
+      "Whether the first closed Western venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has read zero since Christmas and the two Dec 28 Chinese rounds do not fill it, because neither disclosed a figure.",
+      "Whether Qijia publishes or benchmarks a virtual organ model rather than describing one, and whether any Chinese organoid or organ-chip data company signs a pharma agreement with a disclosed price.",
       "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M.",
-      "Whether HitGen discloses the Pfizer upfront in a Shanghai filing or its annual report, and whether it ever names a target or programme count.",
       "How fast TuneLab's Korean cohort grows after ABL Bio and Dong-A ST, and whether Lilly ever turns membership into option or licence rights, which is when the free trade stops being free."
     ],
-    "since_last_run": "A quiet run: nothing in scope was announced on Dec 25, 26, 27 or 28, and no new item was added. The newest qualifying deal in the file is still Formation Bio's Dec 22 licence of MIV-711 from Medivir, caught in the Dec 27 evening brief. Five items dated Nov 12 aged past the 45-day window and were dropped - Unlearn-Structure Therapeutics, Orakl Oncology's $34M Series A, ChronicleBio-Prolong, Biomatter's $18M Series A and BioMap's Hong Kong partnerships - taking the file from 84 items to 79 and the window's disclosed closed venture total from about $5.74B to about $5.69B. Their ids were removed from the theme and mover evidence lists; no mover lost its last piece of evidence. No prediction resolved this run and none lapsed; the list was trimmed from seven calls to the runbook's six by dropping the call that another frontier-lab alumni bio startup would launch with $100M or more, which Latent Labs, Warp and Tacit Labs had already made close to a formality. A theme was added on the holiday standstill itself and the J.P. Morgan week (Jan 11-14) test it sets up, and the watchlist now tracks when the first closed round of the new year lands. Checked and screened out: AstraZeneca's Dec 22 inhaled antisense licence from SpliSense (up to $440M), which no account connects to AI or computational design; Quantivly's $7.5M for radiology operations software, which is healthcare operations rather than AI-plus-biology; insitro's acquisition of CombinAbleAI and the CZI-NVIDIA virtual-cell expansion, both of which resurfaced this week but date from January 2026 and October 2025; and the eight AI rounds of about $701M in the Dec 20-27 trackers, none of them bio. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation and clinical-trial AI, foundation-model and virtual-cell work, IPO and S-1 filings, the named leaders, Korean and Chinese AI-pharma coverage, and seven deal, M&A and funding trackers including the Korean weekly AI-drug brief for the fourth week of December, which reports the same three items this file already holds."
+    "since_last_run": "Two new items, both Chinese and both dated Dec 28, end four days with nothing in the file: Qijia Technology's Pre-A of tens of millions of RMB for human organoid data and AI virtual organ models, co-led by Huafang Capital and Shanghai Science and Technology Venture Capital with Minhang's Minjin Investment following; and AtomFlow's round of more than RMB 10M (about $1.5M) led by Danlu Capital with Longhua Capital, Future Light and Lepu Medical, for AI chemistry R&D infrastructure. Neither disclosed an exact size, so amount_usd is null for both and the window's disclosed closed venture total stays at about $5.69B; the file grows from 79 items to 81 and nothing aged out this run. Still no Western deal since Formation Bio-Medivir on Dec 22. The first theme was rewritten to separate the Western standstill from Chinese coverage that ignores it, and a theme was added on the two deals' shared direction: both pay for the data layer under the models, Qijia by generating organoid data and AtomFlow by making existing chemistry machine-readable. The Chinese state-linked capital and Chinese venture firms movers were updated with the two rounds. No prediction resolved or lapsed this run; the six calls stand, though the Qijia round is a mild point against the call that a buyer of private biology data discloses a price, since its lead investor named data quality as the barrier and still disclosed no customer economics. Checked and screened out: Polaris AI Pharma's MOU with Curiosa Bioscience (Dec 28) on oral-obesity delivery materials, which has no AI component and no terms; the ACROBiosystems and bioSeedin 'Design to Deal' AI protein design challenge (Dec 28), which is a competition with no prize money or deal value disclosed; Cadenza Bio's and MicroPure Genomics' $1M seeds (Dec 21), neither of them AI-led; and the Chinese and US AI funding trackers for Dec 22-28, whose other rounds are robotics, payments and consumer AI. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation and clinical-trial AI, genomics AI, the named leaders, Korean, Japanese and Chinese AI-pharma coverage, Fierce's and Dealroom's trackers and two daily funding watches."
   },
   "items": [
+    {
+      "id": "2026-12-28-qijia-pre-a",
+      "date": "2026-12-28",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "Qijia Technology (淇嘉科技)",
+      "counterparty": "Huafang Capital and Shanghai Science and Technology Venture Capital (co-leads)",
+      "amount_usd": null,
+      "amount_label": "Tens of millions of RMB (数千万元 Pre-A; exact size undisclosed)",
+      "round": "Pre-A",
+      "valuation_label": null,
+      "investors": [
+        "Huafang Capital",
+        "Shanghai Science and Technology Venture Capital",
+        "Minjin Investment (Minhang)"
+      ],
+      "area": "Organoid data · AI virtual organ models",
+      "summary": "Qijia Technology, a Suzhou company founded in 2022 around iPSC multi-lineage co-differentiation, closed a Pre-A round of tens of millions of RMB co-led by Huafang Capital and Shanghai Science and Technology Venture Capital, with Minhang's Minjin Investment following and Probe Capital advising. It sells more than twenty off-the-shelf human organoid products covering liver, lung, intestine, brain and heart, says its data has been used in drug programmes and regulatory filings in China and the US, and is building AI virtual organ models on top of that data.",
+      "why_invested": "Huafang's co-founding partner put the case as high-quality biological data and functional phenotype prediction becoming the competitive barrier in AI drug development, rather than the models themselves; Shanghai STVC pointed to the team's developmental and systems biology background and to making organoids more biomimetic, standardised and scalable. Likely also: a company already selling catalogue organoids to pharma and CROs has revenue and a data flywheel before any model has to work.",
+      "whats_next": "The money goes to a high-throughput multimodal data platform, the virtual organ models, interdisciplinary hiring and more pharma applications. Watch whether any virtual organ model is published or benchmarked rather than described, whether a named pharma signs a data or modelling agreement with disclosed terms, and whether the organoid data turns up in a regulatory submission that a regulator cites.",
+      "why_it_matters": "The Chinese virtual-cell and virtual-organ cohort keeps raising on the data-generation end of the stack, not the model end, which is where this field's investors now say the moat sits.",
+      "links": [
+        {
+          "title": "PEdaily (投资界): round size, investors, investor rationale and use of funds",
+          "url": "https://news.pedaily.cn/202612/573761.shtml"
+        },
+        {
+          "title": "Longbridge (科创板日报): Pre-A round led by Huafang Capital and Shanghai STVC",
+          "url": "https://longbridge.com/en/news/309869822"
+        },
+        {
+          "title": "Guandian: Dec 28 announcement of the Pre-A round",
+          "url": "https://www.guandian.hk/article/20261228/10108471.html"
+        }
+      ],
+      "url": "https://news.pedaily.cn/202612/573761.shtml",
+      "source_name": "PEdaily (投资界)",
+      "first_seen": "2026-12-28T22:10:00+00:00"
+    },
+    {
+      "id": "2026-12-28-atomflow-round",
+      "date": "2026-12-28",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "AtomFlow (Shenzhen)",
+      "counterparty": "Danlu Capital (lead)",
+      "amount_usd": null,
+      "amount_label": "More than RMB 10M (about $1.5M; exact size and valuation undisclosed)",
+      "round": "Early-stage round",
+      "valuation_label": null,
+      "investors": [
+        "Danlu Capital",
+        "Longhua Capital",
+        "Future Light",
+        "Lepu Medical"
+      ],
+      "area": "AI chemistry R&D infrastructure",
+      "summary": "AtomFlow, a Shenzhen company building AI infrastructure for chemistry research, raised more than RMB 10M led by Danlu Capital with Longhua Capital, Future Light and Lepu Medical joining. Its products are a molecular language it calls MoleCode, optical recognition of chemical structures paired with language models so researchers can search literature and data by structure, a general chemistry research agent, and a quantum-chemistry agent in testing.",
+      "why_invested": "No rationale was stated. Likely: the round buys a position upstream of the drug-discovery and chemistry-model boom - the plumbing that turns printed and tabular chemistry into machine-readable structures - at a price where one pharma or instrument customer justifies the cheque. Lepu Medical's presence points to a strategic read from the device and diagnostics side rather than a pure venture one.",
+      "whats_next": "The stated use is R&D, product iteration and sales. Watch whether a named pharma or CRO becomes a disclosed customer, whether the structure-recognition service is benchmarked against the open tools it competes with, and whether the quantum-chemistry agent leaves testing.",
+      "why_it_matters": "At the bottom of the stack the money is now small and unglamorous: tooling that makes chemistry readable by models, bought a year after the models themselves got expensive.",
+      "links": [
+        {
+          "title": "Longbridge (智通财经): round size, lead and co-investors, use of funds",
+          "url": "https://longbridge.com/en/news/309863537"
+        },
+        {
+          "title": "Dealroom: AtomFlow raises about $1.5M for AI chemistry R&D infrastructure",
+          "url": "https://dealroom.co/news/185040-atomflow-raises-1-5m-for-its-ai-chemistry-r-d-infrastructure/"
+        },
+        {
+          "title": "The CODEW funding watch, Dec 28: AtomFlow among the day's rounds",
+          "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-28-2026.html"
+        }
+      ],
+      "url": "https://longbridge.com/en/news/309863537",
+      "source_name": "Longbridge (智通财经)",
+      "first_seen": "2026-12-28T22:10:00+00:00"
+    },
     {
       "id": "2026-12-24-dong-a-st-lilly-tunelab",
       "date": "2026-12-24",
