@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T13:40:00+00:00",
+  "last_updated": "2026-12-29T22:05:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -372,9 +372,14 @@
           "label": "Pfizer buys HitGen's bundled libraries, automation and AI optimisation by the programme",
           "amount": "Undisclosed upfront · over $250M per programme",
           "deal": "p-pfizer-hitgen"
+        },
+        {
+          "label": "Basilea licenses an AI-designed antibiotic, with CARB-X paying for the chemistry",
+          "amount": "Up to $115M",
+          "deal": "p-basilea-oxford-drug-design"
         }
       ],
-      "insight": "Some AI-first developers in-license assets from other biotechs (here Alphamab, a Chinese biotech), then raise from pharma to develop them. Investor cash goes to buying drugs as well as building models. The newest variant runs the other way: on Dec 16 Korea's JW Holdings became XtalPi's sales channel rather than its customer, so pharma distribution, not just pharma milestones, now carries an AI platform's revenue. The Dec 17 Takeda milestone shows the same pipe running in reverse and in small amounts: $5M of an above-$1.7B headline has actually reached Iambic in ten months, which is what pharma money looks like when it moves on science rather than on signatures. Dec 21 adds a third variant: Champions Oncology spent fifteen years selling patient-derived tumour models as a service, built an AI design arm on the same data, and has now licensed its first ADC to Ipsen for up to $880M - services data converted into an asset sale. Dec 23 adds a fourth: Pfizer's HitGen collaboration prices an AI optimisation engine as one leg of a chemistry service, per programme and with no upfront disclosed, which is what pharma pays when it wants capacity rather than a stake."
+      "insight": "Some AI-first developers in-license assets from other biotechs (here Alphamab, a Chinese biotech), then raise from pharma to develop them. Investor cash goes to buying drugs as well as building models. The newest variant runs the other way: on Dec 16 Korea's JW Holdings became XtalPi's sales channel rather than its customer, so pharma distribution, not just pharma milestones, now carries an AI platform's revenue. The Dec 17 Takeda milestone shows the same pipe running in reverse and in small amounts: $5M of an above-$1.7B headline has actually reached Iambic in ten months, which is what pharma money looks like when it moves on science rather than on signatures. Dec 21 adds a third variant: Champions Oncology spent fifteen years selling patient-derived tumour models as a service, built an AI design arm on the same data, and has now licensed its first ADC to Ipsen for up to $880M - services data converted into an asset sale. Dec 23 adds a fourth: Pfizer's HitGen collaboration prices an AI optimisation engine as one leg of a chemistry service, per programme and with no upfront disclosed, which is what pharma pays when it wants capacity rather than a stake. The December additions show the thinnest version of the pattern: J&J took LabGenius's design platform for solid-tumour T-cell engagers with no figure attached at all, and Basilea's antibiotic licence leaves the upfront undisclosed while a non-profit funder, CARB-X, pays the $1.5M that carries the designed series towards a candidate."
     },
     {
       "id": "c-insilico",
@@ -680,83 +685,25 @@
       "note": null
     },
     {
-      "id": "v-boltz",
+      "id": "p-bayer-cradle",
       "date": "2026-01-08",
-      "type": "Venture",
-      "company": "Boltz",
-      "sector": "Foundation models & platforms",
-      "round": "Seed",
-      "cash_usd": 28000000.0,
-      "headline_usd": 28000000.0,
-      "amount_label": "$28M",
+      "type": "Partnership",
+      "company": "Cradle",
+      "sector": "Protein & antibody design",
+      "round": "3-year collaboration",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "Andreessen Horowitz",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Amplify Partners",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Zetta Venture Partners",
-          "kind": "Venture capital"
+          "name": "Bayer",
+          "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
-      "source_name": "Cure tracker",
+      "url": "https://digitalbiology.substack.com/p/jpm-2026-what-the-ai-partnership",
+      "source_name": "Digital Biology (JPM recap)",
       "note": null
-    },
-    {
-      "id": "v-topos",
-      "date": "2026-01-08",
-      "type": "Venture",
-      "company": "Topos Bio",
-      "sector": "Targets, delivery & biology",
-      "round": "Seed",
-      "cash_usd": 10500000.0,
-      "headline_usd": 10500000.0,
-      "amount_label": "$10.5M",
-      "payers": [
-        {
-          "name": "Boldstart",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Threshold",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Neo",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [],
-      "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
-      "source_name": "Cure tracker",
-      "note": null
-    },
-    {
-      "id": "v-parabilis",
-      "date": "2026-01-08",
-      "type": "Venture",
-      "company": "Parabilis Medicines",
-      "sector": "Small molecule & peptide design",
-      "round": "Series F",
-      "cash_usd": 305000000.0,
-      "headline_usd": 305000000.0,
-      "amount_label": "$305M",
-      "payers": [
-        {
-          "name": "Lead not named",
-          "kind": "Undisclosed"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biospace.com/business/5-largest-vc-rounds-of-h1-2026",
-      "source_name": "BioSpace",
-      "note": "Its Helicon platform uses AI- and physics-based design."
     },
     {
       "id": "p-gsk-noetik",
@@ -801,24 +748,82 @@
       "note": null
     },
     {
-      "id": "p-bayer-cradle",
+      "id": "v-boltz",
       "date": "2026-01-08",
-      "type": "Partnership",
-      "company": "Cradle",
-      "sector": "Protein & antibody design",
-      "round": "3-year collaboration",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
+      "type": "Venture",
+      "company": "Boltz",
+      "sector": "Foundation models & platforms",
+      "round": "Seed",
+      "cash_usd": 28000000.0,
+      "headline_usd": 28000000.0,
+      "amount_label": "$28M",
       "payers": [
         {
-          "name": "Bayer",
-          "kind": "Pharma"
+          "name": "Andreessen Horowitz",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Amplify Partners",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Zetta Venture Partners",
+          "kind": "Venture capital"
         }
       ],
       "participants": [],
-      "url": "https://digitalbiology.substack.com/p/jpm-2026-what-the-ai-partnership",
-      "source_name": "Digital Biology (JPM recap)",
+      "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
+      "source_name": "Cure tracker",
+      "note": null
+    },
+    {
+      "id": "v-parabilis",
+      "date": "2026-01-08",
+      "type": "Venture",
+      "company": "Parabilis Medicines",
+      "sector": "Small molecule & peptide design",
+      "round": "Series F",
+      "cash_usd": 305000000.0,
+      "headline_usd": 305000000.0,
+      "amount_label": "$305M",
+      "payers": [
+        {
+          "name": "Lead not named",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.biospace.com/business/5-largest-vc-rounds-of-h1-2026",
+      "source_name": "BioSpace",
+      "note": "Its Helicon platform uses AI- and physics-based design."
+    },
+    {
+      "id": "v-topos",
+      "date": "2026-01-08",
+      "type": "Venture",
+      "company": "Topos Bio",
+      "sector": "Targets, delivery & biology",
+      "round": "Seed",
+      "cash_usd": 10500000.0,
+      "headline_usd": 10500000.0,
+      "amount_label": "$10.5M",
+      "payers": [
+        {
+          "name": "Boldstart",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Threshold",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Neo",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [],
+      "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
+      "source_name": "Cure tracker",
       "note": null
     },
     {
@@ -845,6 +850,27 @@
       "url": "https://digitalbiology.substack.com/p/jpm-2026-what-the-ai-partnership",
       "source_name": "Digital Biology (JPM recap)",
       "note": "A joint commitment, not a payment to a startup; counted only in the headline-value view and split evenly between the two backers."
+    },
+    {
+      "id": "a-az-modella",
+      "date": "2026-01-13",
+      "type": "Acquisition",
+      "company": "Modella AI",
+      "sector": "Clinical & development AI",
+      "round": "Acquired by AstraZeneca",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "AstraZeneca",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.biopharmatrend.com/news/astrazeneca-acquires-modella-ai-to-integrate-foundation-models-into-global-oncology-rd-1463/",
+      "source_name": "BiopharmaTrend",
+      "note": null
     },
     {
       "id": "v-converge",
@@ -904,27 +930,6 @@
       ],
       "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
       "source_name": "Cure tracker",
-      "note": null
-    },
-    {
-      "id": "a-az-modella",
-      "date": "2026-01-13",
-      "type": "Acquisition",
-      "company": "Modella AI",
-      "sector": "Clinical & development AI",
-      "round": "Acquired by AstraZeneca",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "AstraZeneca",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biopharmatrend.com/news/astrazeneca-acquires-modella-ai-to-integrate-foundation-models-into-global-oncology-rd-1463/",
-      "source_name": "BiopharmaTrend",
       "note": null
     },
     {
@@ -1042,6 +1047,27 @@
       "note": "Month reported as February; exact day not given. Milestones actually received so far total $5M: $1M on a first program milestone (disclosed with Q3 2026 results) and $4M on a second preclinical milestone announced Dec 17, 2026."
     },
     {
+      "id": "i-generate",
+      "date": "2026-02-26",
+      "type": "IPO",
+      "company": "Generate Biomedicines",
+      "sector": "Protein & antibody design",
+      "round": "Nasdaq: GENB",
+      "cash_usd": 400000000.0,
+      "headline_usd": 400000000.0,
+      "amount_label": "$400M",
+      "payers": [
+        {
+          "name": "Public market investors",
+          "kind": "Public markets"
+        }
+      ],
+      "participants": [],
+      "url": "https://generatebiomedicines.com/media-center/generate-biomedicines-inc-announces-pricing-of-initial-public-offering",
+      "source_name": "Generate Biomedicines",
+      "note": null
+    },
+    {
       "id": "v-tamarind",
       "date": "2026-02-26",
       "type": "Venture",
@@ -1065,27 +1091,6 @@
       ],
       "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
       "source_name": "Cure tracker",
-      "note": null
-    },
-    {
-      "id": "i-generate",
-      "date": "2026-02-26",
-      "type": "IPO",
-      "company": "Generate Biomedicines",
-      "sector": "Protein & antibody design",
-      "round": "Nasdaq: GENB",
-      "cash_usd": 400000000.0,
-      "headline_usd": 400000000.0,
-      "amount_label": "$400M",
-      "payers": [
-        {
-          "name": "Public market investors",
-          "kind": "Public markets"
-        }
-      ],
-      "participants": [],
-      "url": "https://generatebiomedicines.com/media-center/generate-biomedicines-inc-announces-pricing-of-initial-public-offering",
-      "source_name": "Generate Biomedicines",
       "note": null
     },
     {
@@ -1684,6 +1689,27 @@
       "note": null
     },
     {
+      "id": "p-cms-insilico",
+      "date": "2026-07-14",
+      "type": "Partnership",
+      "company": "Insilico Medicine",
+      "sector": "Small molecule & peptide design",
+      "round": "CNS licence",
+      "cash_usd": null,
+      "headline_usd": 177000000.0,
+      "amount_label": "~$177M milestones",
+      "payers": [
+        {
+          "name": "China Medical System",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source_name": "BioBucks BD&L tracker",
+      "note": null
+    },
+    {
       "id": "v-chai",
       "date": "2026-07-14",
       "type": "Venture",
@@ -1732,27 +1758,6 @@
       "url": "https://wewillcure.com/insights/news/ai-and-machine-learning/ai-drug-discovery-venture-funding-tracker-2026",
       "source_name": "Cure tracker",
       "note": "Valued at $3.8B."
-    },
-    {
-      "id": "p-cms-insilico",
-      "date": "2026-07-14",
-      "type": "Partnership",
-      "company": "Insilico Medicine",
-      "sector": "Small molecule & peptide design",
-      "round": "CNS licence",
-      "cash_usd": null,
-      "headline_usd": 177000000.0,
-      "amount_label": "~$177M milestones",
-      "payers": [
-        {
-          "name": "China Medical System",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
-      "source_name": "BioBucks BD&L tracker",
-      "note": null
     },
     {
       "id": "v-transcripta",
@@ -1832,27 +1837,6 @@
       "note": null
     },
     {
-      "id": "p-az-pathos",
-      "date": "2026-08-03",
-      "type": "Partnership",
-      "company": "Pathos AI",
-      "sector": "Clinical & development AI",
-      "round": "ER PROTAC (breast cancer)",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "AstraZeneca",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
-      "source_name": "BioBucks BD&L tracker",
-      "note": null
-    },
-    {
       "id": "l-pathos-alphamab",
       "date": "2026-08-03",
       "type": "In-licensing",
@@ -1872,6 +1856,27 @@
       "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
       "source_name": "BioBucks BD&L tracker",
       "note": "Money flows out of an AI biotech: Pathos pays Alphamab for a cancer drug."
+    },
+    {
+      "id": "p-az-pathos",
+      "date": "2026-08-03",
+      "type": "Partnership",
+      "company": "Pathos AI",
+      "sector": "Clinical & development AI",
+      "round": "ER PROTAC (breast cancer)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "AstraZeneca",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source_name": "BioBucks BD&L tracker",
+      "note": null
     },
     {
       "id": "v-infinimmune",
@@ -1984,6 +1989,27 @@
       "note": null
     },
     {
+      "id": "p-novo-orbis",
+      "date": "2026-09-17",
+      "type": "Partnership",
+      "company": "Orbis Medicines",
+      "sector": "Small molecule & peptide design",
+      "round": "Cardiometabolic macrocycles",
+      "cash_usd": null,
+      "headline_usd": 1400000000.0,
+      "amount_label": "Up to $1.4B",
+      "payers": [
+        {
+          "name": "Novo Nordisk",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source_name": "BioBucks BD&L tracker",
+      "note": null
+    },
+    {
       "id": "v-altis",
       "date": "2026-09-17",
       "type": "Venture",
@@ -2034,27 +2060,6 @@
       "note": null
     },
     {
-      "id": "p-novo-orbis",
-      "date": "2026-09-17",
-      "type": "Partnership",
-      "company": "Orbis Medicines",
-      "sector": "Small molecule & peptide design",
-      "round": "Cardiometabolic macrocycles",
-      "cash_usd": null,
-      "headline_usd": 1400000000.0,
-      "amount_label": "Up to $1.4B",
-      "payers": [
-        {
-          "name": "Novo Nordisk",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
-      "source_name": "BioBucks BD&L tracker",
-      "note": null
-    },
-    {
       "id": "p-abbvie-iambic",
       "date": "2026-09-21",
       "type": "Partnership",
@@ -2097,37 +2102,24 @@
       "note": null
     },
     {
-      "id": "v-enveda",
+      "id": "p-bi-variant",
       "date": "2026-09-23",
-      "type": "Venture",
-      "company": "Enveda Biosciences",
-      "sector": "Small molecule & peptide design",
-      "round": "Series E",
-      "cash_usd": 311000000.0,
-      "headline_usd": 311000000.0,
-      "amount_label": "$311M",
+      "type": "Partnership",
+      "company": "Variant Bio",
+      "sector": "Targets, delivery & biology",
+      "round": "Cardiovascular (expanded)",
+      "cash_usd": null,
+      "headline_usd": 250000000.0,
+      "amount_label": "Over $250M",
       "payers": [
         {
-          "name": "Catalio",
-          "kind": "Venture capital"
+          "name": "Boehringer Ingelheim",
+          "kind": "Pharma"
         }
       ],
-      "participants": [
-        {
-          "name": "T. Rowe Price",
-          "kind": "Public markets"
-        },
-        {
-          "name": "Lux Capital",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Lightspeed",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://www.biopharmadive.com/news/enveda-ai-drug-discovery-series-e/831161/",
-      "source_name": "BioPharma Dive",
+      "participants": [],
+      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source_name": "BioBucks BD&L tracker",
       "note": null
     },
     {
@@ -2173,24 +2165,37 @@
       "note": null
     },
     {
-      "id": "p-bi-variant",
+      "id": "v-enveda",
       "date": "2026-09-23",
-      "type": "Partnership",
-      "company": "Variant Bio",
-      "sector": "Targets, delivery & biology",
-      "round": "Cardiovascular (expanded)",
-      "cash_usd": null,
-      "headline_usd": 250000000.0,
-      "amount_label": "Over $250M",
+      "type": "Venture",
+      "company": "Enveda Biosciences",
+      "sector": "Small molecule & peptide design",
+      "round": "Series E",
+      "cash_usd": 311000000.0,
+      "headline_usd": 311000000.0,
+      "amount_label": "$311M",
       "payers": [
         {
-          "name": "Boehringer Ingelheim",
-          "kind": "Pharma"
+          "name": "Catalio",
+          "kind": "Venture capital"
         }
       ],
-      "participants": [],
-      "url": "https://www.biobucks.co/biotech-bdl-tracker-2026",
-      "source_name": "BioBucks BD&L tracker",
+      "participants": [
+        {
+          "name": "T. Rowe Price",
+          "kind": "Public markets"
+        },
+        {
+          "name": "Lux Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Lightspeed",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://www.biopharmadive.com/news/enveda-ai-drug-discovery-series-e/831161/",
+      "source_name": "BioPharma Dive",
       "note": null
     },
     {
@@ -2316,38 +2321,46 @@
       "note": null
     },
     {
-      "id": "v-rivercell",
+      "id": "p-biohub-virtualbio",
       "date": "2026-10-07",
-      "type": "Venture",
-      "company": "Rivercell",
-      "sector": "Targets, delivery & biology",
-      "round": "Seed",
-      "cash_usd": 25000000.0,
-      "headline_usd": 25000000.0,
-      "amount_label": "€22M (~$25M)",
+      "type": "Partnership",
+      "company": "Biohub (Virtual Biology Initiative)",
+      "sector": "Foundation models & platforms",
+      "round": "Open virtual-cell data coalition",
+      "cash_usd": null,
+      "headline_usd": 300000000,
+      "amount_label": "$300M from DeepMind, Isomorphic & Meta · $1.8B initiative total",
       "payers": [
         {
-          "name": "HV Capital",
-          "kind": "Venture capital"
+          "name": "Google DeepMind",
+          "kind": "Big tech & AI labs"
+        },
+        {
+          "name": "Isomorphic Labs",
+          "kind": "Big tech & AI labs"
+        },
+        {
+          "name": "Meta",
+          "kind": "Big tech & AI labs"
         }
       ],
       "participants": [
         {
-          "name": "Alven",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "HCVC",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Bpifrance",
+          "name": "US Department of Energy",
           "kind": "Sovereign & state"
+        },
+        {
+          "name": "NIH",
+          "kind": "Sovereign & state"
+        },
+        {
+          "name": "NVIDIA (NVentures)",
+          "kind": "Big tech & AI labs"
         }
       ],
-      "url": "https://www.eu-startups.com/2026/10/frances-rivercell-emerges-from-stealth-with-e22-million-for-ai-powered-drug-discovery-infrastructure/",
-      "source_name": "EU-Startups",
-      "note": "USD figure as reported in company launch coverage"
+      "url": "https://www.newswise.com/doescience/international-cross-sector-collaboration-commits-nearly-2-billion-to-build-foundational-data-for-ai-models-to-predict-and-treat-disease",
+      "source_name": "Newswise (DOE Office of Science release)",
+      "note": "Recipient is a nonprofit. Only the big tech $300M commitment (split not disclosed, timing not stated) is counted; DOE pledged >$500M over five years and NIH's share is prior federal data investment, so the $1.8B headline is not counted."
     },
     {
       "id": "v-multiply",
@@ -2396,46 +2409,38 @@
       "note": "Led by Patrick Soon-Shiong with NantWorks; robotic biomanufacturing."
     },
     {
-      "id": "p-biohub-virtualbio",
+      "id": "v-rivercell",
       "date": "2026-10-07",
-      "type": "Partnership",
-      "company": "Biohub (Virtual Biology Initiative)",
-      "sector": "Foundation models & platforms",
-      "round": "Open virtual-cell data coalition",
-      "cash_usd": null,
-      "headline_usd": 300000000,
-      "amount_label": "$300M from DeepMind, Isomorphic & Meta · $1.8B initiative total",
+      "type": "Venture",
+      "company": "Rivercell",
+      "sector": "Targets, delivery & biology",
+      "round": "Seed",
+      "cash_usd": 25000000.0,
+      "headline_usd": 25000000.0,
+      "amount_label": "€22M (~$25M)",
       "payers": [
         {
-          "name": "Google DeepMind",
-          "kind": "Big tech & AI labs"
-        },
-        {
-          "name": "Isomorphic Labs",
-          "kind": "Big tech & AI labs"
-        },
-        {
-          "name": "Meta",
-          "kind": "Big tech & AI labs"
+          "name": "HV Capital",
+          "kind": "Venture capital"
         }
       ],
       "participants": [
         {
-          "name": "US Department of Energy",
-          "kind": "Sovereign & state"
+          "name": "Alven",
+          "kind": "Venture capital"
         },
         {
-          "name": "NIH",
-          "kind": "Sovereign & state"
+          "name": "HCVC",
+          "kind": "Venture capital"
         },
         {
-          "name": "NVIDIA (NVentures)",
-          "kind": "Big tech & AI labs"
+          "name": "Bpifrance",
+          "kind": "Sovereign & state"
         }
       ],
-      "url": "https://www.newswise.com/doescience/international-cross-sector-collaboration-commits-nearly-2-billion-to-build-foundational-data-for-ai-models-to-predict-and-treat-disease",
-      "source_name": "Newswise (DOE Office of Science release)",
-      "note": "Recipient is a nonprofit. Only the big tech $300M commitment (split not disclosed, timing not stated) is counted; DOE pledged >$500M over five years and NIH's share is prior federal data investment, so the $1.8B headline is not counted."
+      "url": "https://www.eu-startups.com/2026/10/frances-rivercell-emerges-from-stealth-with-e22-million-for-ai-powered-drug-discovery-infrastructure/",
+      "source_name": "EU-Startups",
+      "note": "USD figure as reported in company launch coverage"
     },
     {
       "id": "p-gsk-chai",
@@ -2477,27 +2482,6 @@
       "participants": [],
       "url": "https://www.fiercebiotech.com/biotech/zealand-inks-12b-generate-pact-add-multispecific-proteins-obesity-pipeline",
       "source_name": "Fierce Biotech",
-      "note": null
-    },
-    {
-      "id": "p-az-insitro",
-      "date": "2026-10-15",
-      "type": "Partnership",
-      "company": "insitro",
-      "sector": "Targets, delivery & biology",
-      "round": "MASH & cardiomyopathy targets",
-      "cash_usd": 40000000.0,
-      "headline_usd": 1500000000.0,
-      "amount_label": "$40M upfront · up to $1.5B",
-      "payers": [
-        {
-          "name": "AstraZeneca",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.tikr.com/blog/astrazeneca-signs-ai-drug-discovery-deal-worth-up-to-1-5-billion-only-40-million-is-guaranteed",
-      "source_name": "TIKR",
       "note": null
     },
     {
@@ -2550,6 +2534,27 @@
       "url": "https://www.utahbusiness.com/industry/2026/10/15/recursion-prices-200m-stock-offering-as-sanofi-picks-a-partnered-drug-candidate/",
       "source_name": "Utah Business",
       "note": "Follow-on offering by an already-listed company, not an IPO. Same day Sanofi picked a candidate ($10M milestone)."
+    },
+    {
+      "id": "p-az-insitro",
+      "date": "2026-10-15",
+      "type": "Partnership",
+      "company": "insitro",
+      "sector": "Targets, delivery & biology",
+      "round": "MASH & cardiomyopathy targets",
+      "cash_usd": 40000000.0,
+      "headline_usd": 1500000000.0,
+      "amount_label": "$40M upfront · up to $1.5B",
+      "payers": [
+        {
+          "name": "AstraZeneca",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.tikr.com/blog/astrazeneca-signs-ai-drug-discovery-deal-worth-up-to-1-5-billion-only-40-million-is-guaranteed",
+      "source_name": "TIKR",
+      "note": null
     },
     {
       "id": "p-danaher-nvidia",
@@ -2738,27 +2743,6 @@
       "note": "Founded by OpenAI's former science lead."
     },
     {
-      "id": "v-pathos",
-      "date": "2026-10-23",
-      "type": "Venture",
-      "company": "Pathos AI",
-      "sector": "Clinical & development AI",
-      "round": "Series E",
-      "cash_usd": 237000000.0,
-      "headline_usd": 237000000.0,
-      "amount_label": "$237M",
-      "payers": [
-        {
-          "name": "Bristol Myers Squibb",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://siliconangle.com/2026/10/23/ai-drug-development-startup-pathos-ai-closes-237m-investment/",
-      "source_name": "SiliconANGLE",
-      "note": "Valued at $3B."
-    },
-    {
       "id": "p-abudhabi-isomorphic",
       "date": "2026-10-23",
       "type": "Partnership",
@@ -2814,6 +2798,27 @@
       "note": "Computational genome mining; round funds HEX-360 ADC into Phase 1"
     },
     {
+      "id": "v-pathos",
+      "date": "2026-10-23",
+      "type": "Venture",
+      "company": "Pathos AI",
+      "sector": "Clinical & development AI",
+      "round": "Series E",
+      "cash_usd": 237000000.0,
+      "headline_usd": 237000000.0,
+      "amount_label": "$237M",
+      "payers": [
+        {
+          "name": "Bristol Myers Squibb",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://siliconangle.com/2026/10/23/ai-drug-development-startup-pathos-ai-closes-237m-investment/",
+      "source_name": "SiliconANGLE",
+      "note": "Valued at $3B."
+    },
+    {
       "id": "p-boehringer-microsoft",
       "date": "2026-10-24",
       "type": "Partnership",
@@ -2865,36 +2870,6 @@
       "note": "Reported in GBP only (£10M); USD not given by source, so left out of totals."
     },
     {
-      "id": "v-atlasbio",
-      "date": "2026-10-27",
-      "type": "Venture",
-      "company": "Atlas Bio",
-      "sector": "Clinical & development AI",
-      "round": "Seed",
-      "cash_usd": 10000000.0,
-      "headline_usd": 10000000.0,
-      "amount_label": "$10M seed ($12.5M total)",
-      "payers": [
-        {
-          "name": "Creandum",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [
-        {
-          "name": "First Momentum Ventures",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "LEA Partners",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://techfundingnews.com/atlas-bio-12-5m-ai-simulate-phase-ii-drug-trials/",
-      "source_name": "Tech Funding News",
-      "note": "$12.5M total includes an earlier $2.5M pre-seed; only the $10M seed is counted. A later listing (Fundz) reports $11M seed / $13.2M total; kept at the originally reported figure."
-    },
-    {
       "id": "a-anthropic-mithril",
       "date": "2026-10-27",
       "type": "Acquisition",
@@ -2940,6 +2915,57 @@
       "url": "https://www.globenewswire.com/news-release/2026/11/12/3401445/0/en/generate-biomedicines-reports-third-quarter-2026-financial-results-and-provides-business-update.html",
       "source_name": "GlobeNewswire",
       "note": "Research collaboration with no disclosed payment; confirmed in Generate's Q3 report. Direction of money unclear."
+    },
+    {
+      "id": "v-atlasbio",
+      "date": "2026-10-27",
+      "type": "Venture",
+      "company": "Atlas Bio",
+      "sector": "Clinical & development AI",
+      "round": "Seed",
+      "cash_usd": 10000000.0,
+      "headline_usd": 10000000.0,
+      "amount_label": "$10M seed ($12.5M total)",
+      "payers": [
+        {
+          "name": "Creandum",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "First Momentum Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "LEA Partners",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://techfundingnews.com/atlas-bio-12-5m-ai-simulate-phase-ii-drug-trials/",
+      "source_name": "Tech Funding News",
+      "note": "$12.5M total includes an earlier $2.5M pre-seed; only the $10M seed is counted. A later listing (Fundz) reports $11M seed / $13.2M total; kept at the originally reported figure."
+    },
+    {
+      "id": "p-az-tremont",
+      "date": "2026-10-28",
+      "type": "Partnership",
+      "company": "Tremont AI",
+      "sector": "Diagnostics & pathology AI",
+      "round": "Research collaboration: AI for preclinical toxicologic pathology",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "AstraZeneca",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.businesswire.com/news/home/20261013711213/en",
+      "source_name": "Business Wire",
+      "note": "Financial terms not disclosed"
     },
     {
       "id": "v-biogeometry",
@@ -2993,24 +3019,62 @@
       "note": "Capital commitments to a Formation Bio-managed fund that buys Phase 1–2 drugs into standalone entities, not equity in Formation Bio itself; LPs not named."
     },
     {
-      "id": "p-az-tremont",
-      "date": "2026-10-28",
+      "id": "p-parse-nomic-cascade",
+      "date": "2026-10-29",
       "type": "Partnership",
-      "company": "Tremont AI",
-      "sector": "Diagnostics & pathology AI",
-      "round": "Research collaboration: AI for preclinical toxicologic pathology",
+      "company": "Parse Biosciences & Nomic Bio (Cascade)",
+      "sector": "Foundation models & platforms",
+      "round": "Data consortium: 100M-cell immune perturbation dataset",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "AstraZeneca",
+          "name": "GSK",
+          "kind": "Pharma"
+        },
+        {
+          "name": "Pfizer",
+          "kind": "Pharma"
+        },
+        {
+          "name": "Sanofi",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Graph Therapeutics",
+          "kind": "AI biotech"
+        },
+        {
+          "name": "Turbine",
+          "kind": "AI biotech"
+        }
+      ],
+      "url": "https://www.biospace.com/press-releases/parse-biosciences-and-nomic-announce-100-million-cell-multimodal-ai-ready-dataset-for-immune-biology",
+      "source_name": "BioSpace (Business Wire)",
+      "note": "Parse is a QIAGEN company. Partners share data-generation costs for licensed access; no terms disclosed."
+    },
+    {
+      "id": "p-pfizer-edison",
+      "date": "2026-10-29",
+      "type": "Partnership",
+      "company": "Edison Scientific",
+      "sector": "Foundation models & platforms",
+      "round": "Pipeline-wide AI-scientist (Kosmos) deployment",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Pfizer",
           "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://www.businesswire.com/news/home/20261013711213/en",
-      "source_name": "Business Wire",
+      "url": "https://edisonscientific.com/news/edison-scientific-announces-agreement-with-pfizer-to-accelerate-research-and-development",
+      "source_name": "Edison Scientific",
       "note": "Financial terms not disclosed"
     },
     {
@@ -3070,65 +3134,6 @@
       "note": null
     },
     {
-      "id": "p-pfizer-edison",
-      "date": "2026-10-29",
-      "type": "Partnership",
-      "company": "Edison Scientific",
-      "sector": "Foundation models & platforms",
-      "round": "Pipeline-wide AI-scientist (Kosmos) deployment",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "Pfizer",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://edisonscientific.com/news/edison-scientific-announces-agreement-with-pfizer-to-accelerate-research-and-development",
-      "source_name": "Edison Scientific",
-      "note": "Financial terms not disclosed"
-    },
-    {
-      "id": "p-parse-nomic-cascade",
-      "date": "2026-10-29",
-      "type": "Partnership",
-      "company": "Parse Biosciences & Nomic Bio (Cascade)",
-      "sector": "Foundation models & platforms",
-      "round": "Data consortium: 100M-cell immune perturbation dataset",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "GSK",
-          "kind": "Pharma"
-        },
-        {
-          "name": "Pfizer",
-          "kind": "Pharma"
-        },
-        {
-          "name": "Sanofi",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Graph Therapeutics",
-          "kind": "AI biotech"
-        },
-        {
-          "name": "Turbine",
-          "kind": "AI biotech"
-        }
-      ],
-      "url": "https://www.biospace.com/press-releases/parse-biosciences-and-nomic-announce-100-million-cell-multimodal-ai-ready-dataset-for-immune-biology",
-      "source_name": "BioSpace (Business Wire)",
-      "note": "Parse is a QIAGEN company. Partners share data-generation costs for licensed access; no terms disclosed."
-    },
-    {
       "id": "l-biossil-theriva",
       "date": "2026-11-02",
       "type": "In-licensing",
@@ -3171,34 +3176,25 @@
       "note": "Software-access deal; no financial terms, duration or programs disclosed."
     },
     {
-      "id": "v-venomics-ai",
+      "id": "a-ispecimen-foldlab",
       "date": "2026-11-05",
-      "type": "Venture",
-      "company": "Venomics AI",
-      "sector": "Small molecule & peptide design",
-      "round": "Pre-seed",
-      "cash_usd": 2700000,
-      "headline_usd": 2700000,
-      "amount_label": "$2.7M",
+      "type": "Acquisition",
+      "company": "Foldlab AI",
+      "sector": "Targets, delivery & biology",
+      "round": "AI products acquired by iSpecimen",
+      "cash_usd": 750000,
+      "headline_usd": 4500000,
+      "amount_label": "$4.5M ($750K cash, up to $1.25M milestones, $2.5M stock)",
       "payers": [
         {
-          "name": "Speciale Invest",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "South Park Commons",
-          "kind": "Venture capital"
+          "name": "iSpecimen",
+          "kind": "Public markets"
         }
       ],
-      "participants": [
-        {
-          "name": "Operators Studio",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://www.business-standard.com/companies/news/venomics-ai-raises-2-7-million-to-discover-drugs-from-animal-venom-126110501178_1.html",
-      "source_name": "Business Standard",
-      "note": null
+      "participants": [],
+      "url": "https://biospace.com/press-releases/ispecimen-expands-into-ai-powered-drug-discovery-and-disease-trend-monitoring-with-acquisition-of-foldlab-ai-products",
+      "source_name": "BioSpace (GlobeNewswire release)",
+      "note": "Asset purchase of two AI products; $2.5M paid in locked-up iSpecimen stock. Closed Nov 2, announced Nov 5. Payer kind set to Public markets because iSpecimen is a Nasdaq-listed buyer that fits no other category."
     },
     {
       "id": "p-roche-chai",
@@ -3264,25 +3260,34 @@
       "note": "Exact round size undisclosed; Sovereign AI also provides Isambard-AI compute."
     },
     {
-      "id": "a-ispecimen-foldlab",
+      "id": "v-venomics-ai",
       "date": "2026-11-05",
-      "type": "Acquisition",
-      "company": "Foldlab AI",
-      "sector": "Targets, delivery & biology",
-      "round": "AI products acquired by iSpecimen",
-      "cash_usd": 750000,
-      "headline_usd": 4500000,
-      "amount_label": "$4.5M ($750K cash, up to $1.25M milestones, $2.5M stock)",
+      "type": "Venture",
+      "company": "Venomics AI",
+      "sector": "Small molecule & peptide design",
+      "round": "Pre-seed",
+      "cash_usd": 2700000,
+      "headline_usd": 2700000,
+      "amount_label": "$2.7M",
       "payers": [
         {
-          "name": "iSpecimen",
-          "kind": "Public markets"
+          "name": "Speciale Invest",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "South Park Commons",
+          "kind": "Venture capital"
         }
       ],
-      "participants": [],
-      "url": "https://biospace.com/press-releases/ispecimen-expands-into-ai-powered-drug-discovery-and-disease-trend-monitoring-with-acquisition-of-foldlab-ai-products",
-      "source_name": "BioSpace (GlobeNewswire release)",
-      "note": "Asset purchase of two AI products; $2.5M paid in locked-up iSpecimen stock. Closed Nov 2, announced Nov 5. Payer kind set to Public markets because iSpecimen is a Nasdaq-listed buyer that fits no other category."
+      "participants": [
+        {
+          "name": "Operators Studio",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://www.business-standard.com/companies/news/venomics-ai-raises-2-7-million-to-discover-drugs-from-animal-venom-126110501178_1.html",
+      "source_name": "Business Standard",
+      "note": null
     },
     {
       "id": "p-thirdrock-funnel",
@@ -3327,6 +3332,27 @@
       "note": "Completed Dec 16, 2026. argenx already held a minority stake and bought the remaining shares; upfront paid from cash on hand, with up to $595M in milestones. UNP continues in Santa Cruz as argenx's cyclic peptide hub."
     },
     {
+      "id": "p-3billion-deeplife",
+      "date": "2026-11-09",
+      "type": "Partnership",
+      "company": "DeepLife",
+      "sector": "Targets, delivery & biology",
+      "round": "Co-development on genetic-modifier targets",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "3billion",
+          "kind": "AI biotech"
+        }
+      ],
+      "participants": [],
+      "url": "https://manilatimes.net/2026/11/09/tmt-newswire/globenewswire/deeplife-and-3billion-partner-to-discover-small-molecule-therapeutics-against-genetic-modifier-targets-across-multiple-diseases/2465052",
+      "source_name": "GlobeNewswire",
+      "note": "Co-development between two AI companies, with no upfront, milestones or royalties disclosed, so it carries no amount."
+    },
+    {
       "id": "p-pierrefabre-xtalpi",
       "date": "2026-11-09",
       "type": "Partnership",
@@ -3346,27 +3372,6 @@
       "url": "https://manilatimes.net/2026/11/09/tmt-newswire/pr-newswire/laboratoires-pierre-fabre-and-xtalpi-announce-an-ai-driven-collaboration-focused-on-drug-discovery/2465036",
       "source_name": "PR Newswire",
       "note": "An upfront payment exists but no amounts were disclosed."
-    },
-    {
-      "id": "v-sanyou",
-      "date": "2026-11-09",
-      "type": "Venture",
-      "company": "Sanyou Biopharmaceuticals",
-      "sector": "Protein & antibody design",
-      "round": "Series C",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Nearly RMB 100M",
-      "payers": [
-        {
-          "name": "Zero2IPO Industry Investment Fund",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [],
-      "url": "https://flcube.com/sanyou-biopharmaceuticals-completes-series-c-financing-of-nearly-rmb-100-million-zero2ipo-industry-investment-fund-backs-ai-driven-drug-discovery-platform/",
-      "source_name": "FLCube",
-      "note": "Exact amount not disclosed and no USD figure reported, so not counted in totals."
     },
     {
       "id": "v-qai-labs",
@@ -3390,25 +3395,25 @@
       "note": "Paid in stock, not cash; not yet closed. Payer kind set to Public markets because Quanome is a Nasdaq-listed buyer that fits no other category."
     },
     {
-      "id": "p-3billion-deeplife",
+      "id": "v-sanyou",
       "date": "2026-11-09",
-      "type": "Partnership",
-      "company": "DeepLife",
-      "sector": "Targets, delivery & biology",
-      "round": "Co-development on genetic-modifier targets",
+      "type": "Venture",
+      "company": "Sanyou Biopharmaceuticals",
+      "sector": "Protein & antibody design",
+      "round": "Series C",
       "cash_usd": null,
       "headline_usd": null,
-      "amount_label": "Undisclosed",
+      "amount_label": "Nearly RMB 100M",
       "payers": [
         {
-          "name": "3billion",
-          "kind": "AI biotech"
+          "name": "Zero2IPO Industry Investment Fund",
+          "kind": "Venture capital"
         }
       ],
       "participants": [],
-      "url": "https://manilatimes.net/2026/11/09/tmt-newswire/globenewswire/deeplife-and-3billion-partner-to-discover-small-molecule-therapeutics-against-genetic-modifier-targets-across-multiple-diseases/2465052",
-      "source_name": "GlobeNewswire",
-      "note": "Co-development between two AI companies, with no upfront, milestones or royalties disclosed, so it carries no amount."
+      "url": "https://flcube.com/sanyou-biopharmaceuticals-completes-series-c-financing-of-nearly-rmb-100-million-zero2ipo-industry-investment-fund-backs-ai-driven-drug-discovery-platform/",
+      "source_name": "FLCube",
+      "note": "Exact amount not disclosed and no USD figure reported, so not counted in totals."
     },
     {
       "id": "v-tourson",
@@ -3441,27 +3446,6 @@
       "note": "Shanghai state tech investor led the Pre-A; Golden Tripod and lab-automation maker MegaRobo joined the Pre-A+. Size only given as several hundred million yuan, so not counted in totals."
     },
     {
-      "id": "v-iorganbio",
-      "date": "2026-11-10",
-      "type": "Venture",
-      "company": "iORGANBIO",
-      "sector": "Lab automation & robotics",
-      "round": "Strategic investment",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "Mitsui Chemicals (321Catalyst)",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.globenewswire.com/news-release/2026/11/10/3399347/0/en/iorganbio-and-mitsui-chemicals-collaborate-to-advance-ai-driven-human-cell-and-organoid-manufacturing.html",
-      "source_name": "GlobeNewswire",
-      "note": "Corporate venture arm of a chemicals maker; amount, valuation and stake all undisclosed, so it is not counted in totals."
-    },
-    {
       "id": "l-rakovina-artemis",
       "date": "2026-11-10",
       "type": "In-licensing",
@@ -3481,6 +3465,27 @@
       "url": "https://www.globenewswire.com/news-release/2026/11/10/3399648/0/en/rakovina-therapeutics-secures-exclusive-worldwide-licence-to-artemis-ai-platform-for-dna-damage-response-oncology-drug-discovery.html",
       "source_name": "GlobeNewswire",
       "note": "Paid entirely in stock (deemed C$1M, two tranches, up to ~9.9% of shares); related-party deal pending TSXV acceptance. Left out of USD totals since it is stock in Canadian dollars."
+    },
+    {
+      "id": "v-iorganbio",
+      "date": "2026-11-10",
+      "type": "Venture",
+      "company": "iORGANBIO",
+      "sector": "Lab automation & robotics",
+      "round": "Strategic investment",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Mitsui Chemicals (321Catalyst)",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.globenewswire.com/news-release/2026/11/10/3399347/0/en/iorganbio-and-mitsui-chemicals-collaborate-to-advance-ai-driven-human-cell-and-organoid-manufacturing.html",
+      "source_name": "GlobeNewswire",
+      "note": "Corporate venture arm of a chemicals maker; amount, valuation and stake all undisclosed, so it is not counted in totals."
     },
     {
       "id": "v-psithera",
@@ -3521,74 +3526,6 @@
       "note": "AbbVie participated through AbbVie Ventures and took a board seat; Samsara and Lightstone co-led the $47.5M Series A in Dec 2025."
     },
     {
-      "id": "p-lilly-fauna",
-      "date": "2026-11-11",
-      "type": "Partnership",
-      "company": "Fauna Bio",
-      "sector": "Targets, delivery & biology",
-      "round": "Second target-designation milestone (2023 obesity collaboration)",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed milestone · deal up to $494M in milestones",
-      "payers": [
-        {
-          "name": "Eli Lilly",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.financialcontent.com/article/bizwire-2026-11-11-fauna-bio-announces-second-target-designation-in-obesity-discovery-collaboration-with-lilly",
-      "source_name": "Business Wire",
-      "note": "Milestone payment under a December 2023 deal; the $494M total belongs to the 2023 signing, so it is not counted as new 2026 headline value."
-    },
-    {
-      "id": "l-boltz-excelra",
-      "date": "2026-11-11",
-      "type": "In-licensing",
-      "company": "Excelra",
-      "sector": "Small molecule & peptide design",
-      "round": "GOSTAR training-data licence for BoltzMol-1 ADMET models",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "Boltz",
-          "kind": "AI biotech"
-        }
-      ],
-      "participants": [],
-      "url": "https://aninews.in/news/business/excelras-gostar8482-powers-boltzs-ai-models-for-drug-discovery20261111102611/",
-      "source_name": "ANI (PRNewswire)",
-      "note": "AI model company paying a data curator; terms undisclosed and source is a syndicated press release."
-    },
-    {
-      "id": "v-switchpoint",
-      "date": "2026-11-11",
-      "type": "Venture",
-      "company": "Switchpoint Bio",
-      "sector": "Clinical & development AI",
-      "round": "Pre-seed",
-      "cash_usd": 5300000,
-      "headline_usd": 5300000,
-      "amount_label": "$5.3M",
-      "payers": [
-        {
-          "name": "Lead not named",
-          "kind": "Undisclosed"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Treehouse Delmar Investments",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://tech.eu/2026/11/11/why-do-some-patients-respond-to-drugs-and-others-dont-switchpoint-bio-raises-53m-to-find-out",
-      "source_name": "Tech.eu",
-      "note": "Treehouse Delmar contributed $5M of the $5.3M; AI-read blood methylation biomarkers of treatment response."
-    },
-    {
       "id": "a-valo-montai",
       "date": "2026-11-11",
       "type": "Acquisition",
@@ -3615,101 +3552,72 @@
       "note": "Merger of two Flagship companies under the Valo name; no terms or new financing disclosed. Found late (announced Nov 11)."
     },
     {
-      "id": "v-biomatter",
-      "date": "2026-11-12",
-      "type": "Venture",
-      "company": "Biomatter",
-      "sector": "Protein & antibody design",
-      "round": "Series A",
-      "cash_usd": 18000000,
-      "headline_usd": 18000000,
-      "amount_label": "$18M",
-      "payers": [
-        {
-          "name": "Astanor",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [
-        {
-          "name": "UVC Partners",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Inventure",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Metaplanet",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://www.financialcontent.com/article/bizwire-2026-11-12-biomatter-raises-18m-series-a-to-scale-its-ai-powered-enzyme-design-for-global-industry-leaders",
-      "source_name": "Business Wire",
-      "note": "AI enzyme design; customers span pharma (AstraZeneca, Sanofi) and industrial chemistry (BASF)."
-    },
-    {
-      "id": "p-structure-unlearn",
-      "date": "2026-11-12",
-      "type": "Partnership",
-      "company": "Unlearn",
-      "sector": "Clinical & development AI",
-      "round": "Digital-twin analysis of aleniglipron extension study",
+      "id": "l-boltz-excelra",
+      "date": "2026-11-11",
+      "type": "In-licensing",
+      "company": "Excelra",
+      "sector": "Small molecule & peptide design",
+      "round": "GOSTAR training-data licence for BoltzMol-1 ADMET models",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "Structure Therapeutics",
+          "name": "Boltz",
+          "kind": "AI biotech"
+        }
+      ],
+      "participants": [],
+      "url": "https://aninews.in/news/business/excelras-gostar8482-powers-boltzs-ai-models-for-drug-discovery20261111102611/",
+      "source_name": "ANI (PRNewswire)",
+      "note": "AI model company paying a data curator; terms undisclosed and source is a syndicated press release."
+    },
+    {
+      "id": "p-lilly-fauna",
+      "date": "2026-11-11",
+      "type": "Partnership",
+      "company": "Fauna Bio",
+      "sector": "Targets, delivery & biology",
+      "round": "Second target-designation milestone (2023 obesity collaboration)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed milestone · deal up to $494M in milestones",
+      "payers": [
+        {
+          "name": "Eli Lilly",
           "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://www.newswire.com/news/unlearn-and-structure-therapeutics-collaborate-to-apply-ai-generated-22887459",
-      "source_name": "Newswire",
-      "note": "Retrospective analysis; no financial terms disclosed."
+      "url": "https://www.financialcontent.com/article/bizwire-2026-11-11-fauna-bio-announces-second-target-designation-in-obesity-discovery-collaboration-with-lilly",
+      "source_name": "Business Wire",
+      "note": "Milestone payment under a December 2023 deal; the $494M total belongs to the 2023 signing, so it is not counted as new 2026 headline value."
     },
     {
-      "id": "v-orakl",
-      "date": "2026-11-12",
+      "id": "v-switchpoint",
+      "date": "2026-11-11",
       "type": "Venture",
-      "company": "Orakl Oncology",
+      "company": "Switchpoint Bio",
       "sector": "Clinical & development AI",
-      "round": "Series A",
-      "cash_usd": 34000000,
-      "headline_usd": 34000000,
-      "amount_label": "$34M",
+      "round": "Pre-seed",
+      "cash_usd": 5300000,
+      "headline_usd": 5300000,
+      "amount_label": "$5.3M",
       "payers": [
         {
-          "name": "Norrsken VC",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Singular",
-          "kind": "Venture capital"
+          "name": "Lead not named",
+          "kind": "Undisclosed"
         }
       ],
       "participants": [
         {
-          "name": "Bpifrance",
-          "kind": "Sovereign & state"
-        },
-        {
-          "name": "InfraVia",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Speedinvest",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Plug and Play",
+          "name": "Treehouse Delmar Investments",
           "kind": "Venture capital"
         }
       ],
-      "url": "https://thenextweb.com/news/orakl-oncology-34m-series-a-ai-cancer-drug-prediction",
-      "source_name": "The Next Web",
-      "note": "Tumour-organoid plus clinical-data models that forecast trial outcomes; total funding $50M. Bpifrance participates via its Patient Autonome Fund."
+      "url": "https://tech.eu/2026/11/11/why-do-some-patients-respond-to-drugs-and-others-dont-switchpoint-bio-raises-53m-to-find-out",
+      "source_name": "Tech.eu",
+      "note": "Treehouse Delmar contributed $5M of the $5.3M; AI-read blood methylation biomarkers of treatment response."
     },
     {
       "id": "p-biomap-hk-partners",
@@ -3763,6 +3671,103 @@
       "note": "Prolong supplies PP-007 and funds the study; ChronicleBio may earn further payments on later development. No amounts disclosed."
     },
     {
+      "id": "p-structure-unlearn",
+      "date": "2026-11-12",
+      "type": "Partnership",
+      "company": "Unlearn",
+      "sector": "Clinical & development AI",
+      "round": "Digital-twin analysis of aleniglipron extension study",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Structure Therapeutics",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.newswire.com/news/unlearn-and-structure-therapeutics-collaborate-to-apply-ai-generated-22887459",
+      "source_name": "Newswire",
+      "note": "Retrospective analysis; no financial terms disclosed."
+    },
+    {
+      "id": "v-biomatter",
+      "date": "2026-11-12",
+      "type": "Venture",
+      "company": "Biomatter",
+      "sector": "Protein & antibody design",
+      "round": "Series A",
+      "cash_usd": 18000000,
+      "headline_usd": 18000000,
+      "amount_label": "$18M",
+      "payers": [
+        {
+          "name": "Astanor",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "UVC Partners",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Inventure",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Metaplanet",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://www.financialcontent.com/article/bizwire-2026-11-12-biomatter-raises-18m-series-a-to-scale-its-ai-powered-enzyme-design-for-global-industry-leaders",
+      "source_name": "Business Wire",
+      "note": "AI enzyme design; customers span pharma (AstraZeneca, Sanofi) and industrial chemistry (BASF)."
+    },
+    {
+      "id": "v-orakl",
+      "date": "2026-11-12",
+      "type": "Venture",
+      "company": "Orakl Oncology",
+      "sector": "Clinical & development AI",
+      "round": "Series A",
+      "cash_usd": 34000000,
+      "headline_usd": 34000000,
+      "amount_label": "$34M",
+      "payers": [
+        {
+          "name": "Norrsken VC",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Singular",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Bpifrance",
+          "kind": "Sovereign & state"
+        },
+        {
+          "name": "InfraVia",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Speedinvest",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Plug and Play",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://thenextweb.com/news/orakl-oncology-34m-series-a-ai-cancer-drug-prediction",
+      "source_name": "The Next Web",
+      "note": "Tumour-organoid plus clinical-data models that forecast trial outcomes; total funding $50M. Bpifrance participates via its Patient Autonome Fund."
+    },
+    {
       "id": "p-hansoh-ailsynbio",
       "date": "2026-11-13",
       "type": "Partnership",
@@ -3805,27 +3810,6 @@
       "note": "Non-binding strategic consensus; definitive terms still to be negotiated."
     },
     {
-      "id": "v-flagship-uk-lab",
-      "date": "2026-11-16",
-      "type": "Venture",
-      "company": "Flagship Origination Lab (UK)",
-      "sector": "Foundation models & platforms",
-      "round": "Company-creation lab commitment",
-      "cash_usd": 131940000,
-      "headline_usd": 131940000,
-      "amount_label": "£100M (~$132M) initial · aims for £500M+ with partners",
-      "payers": [
-        {
-          "name": "Flagship Pioneering",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.933thedrive.com/2026/11/16/venture-firm-flagship-bets-100-million-to-build-ai-driven-drug-companies-in-britain/",
-      "source_name": "Reuters",
-      "note": "Flagship committing its own capital to build new UK companies, not a round in an existing company; USD figure from Reuters' conversion. Partners named (MHRA, UK Biobank, Crick) are not disclosed as funders."
-    },
-    {
       "id": "v-catax-ai",
       "date": "2026-11-16",
       "type": "Venture",
@@ -3845,6 +3829,27 @@
       "url": "https://technode.com/2026/11/16/catax-ai-raises-rmb-40-million-to-bring-ai-agents-into-clinical-drug-development/",
       "source_name": "TechNode",
       "note": "No USD figure reported, so not counted in totals. Qiming incubated the company and was the sole investor."
+    },
+    {
+      "id": "v-flagship-uk-lab",
+      "date": "2026-11-16",
+      "type": "Venture",
+      "company": "Flagship Origination Lab (UK)",
+      "sector": "Foundation models & platforms",
+      "round": "Company-creation lab commitment",
+      "cash_usd": 131940000,
+      "headline_usd": 131940000,
+      "amount_label": "£100M (~$132M) initial · aims for £500M+ with partners",
+      "payers": [
+        {
+          "name": "Flagship Pioneering",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.933thedrive.com/2026/11/16/venture-firm-flagship-bets-100-million-to-build-ai-driven-drug-companies-in-britain/",
+      "source_name": "Reuters",
+      "note": "Flagship committing its own capital to build new UK companies, not a round in an existing company; USD figure from Reuters' conversion. Partners named (MHRA, UK Biobank, Crick) are not disclosed as funders."
     },
     {
       "id": "v-infevo",
@@ -3899,6 +3904,48 @@
       "url": "https://news.pedaily.cn/202611/571905.shtml",
       "source_name": "PEdaily",
       "note": "Incubated by XtalPi. Prosperity7 is the venture arm of state-owned Saudi Aramco. Size only given as more than RMB 100M, so not counted in totals."
+    },
+    {
+      "id": "a-astromech-formbio",
+      "date": "2026-11-17",
+      "type": "Acquisition",
+      "company": "Form Bio",
+      "sector": "Targets, delivery & biology",
+      "round": "Acquired by Astromech",
+      "cash_usd": null,
+      "headline_usd": 230000000,
+      "amount_label": "$230M all-stock",
+      "payers": [
+        {
+          "name": "Astromech",
+          "kind": "AI biotech"
+        }
+      ],
+      "participants": [],
+      "url": "https://lifestyle.middletownlifemagazine.com/story/841481/astromech-acquires-form-bio-bringing-together-evolutionary-ai-and-genetic-medicine-design-under-one-directive/",
+      "source_name": "PRNewswire (Astromech release)",
+      "note": "All-stock deal for Form Bio's IP, selected contracts, assets and team; no cash disclosed. Both companies are Colossal Biosciences spinouts. Closing status not stated."
+    },
+    {
+      "id": "p-argenx-cradle",
+      "date": "2026-11-17",
+      "type": "Partnership",
+      "company": "Cradle",
+      "sector": "Protein & antibody design",
+      "round": "Platform expansion: AI antibody engineering across more argenx programs",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "argenx",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.prnewswire.com/news-releases/cradles-antibody-discovery-platform-for-autoimmune-diseases-supports-scientific-mission-of-argenx-302941511.html",
+      "source_name": "PR Newswire (Cradle release)",
+      "note": "Expansion of an existing software-access arrangement; no financial terms, duration or program count disclosed."
     },
     {
       "id": "v-isomorphic-c",
@@ -3959,46 +4006,67 @@
       "note": "Oversubscribed. Valuation not disclosed; Bloomberg had reported about $50B during talks."
     },
     {
-      "id": "p-argenx-cradle",
-      "date": "2026-11-17",
+      "id": "p-astrazeneca-tempus",
+      "date": "2026-11-18",
       "type": "Partnership",
-      "company": "Cradle",
-      "sector": "Protein & antibody design",
-      "round": "Platform expansion: AI antibody engineering across more argenx programs",
+      "company": "Tempus AI",
+      "sector": "Foundation models & platforms",
+      "round": "Five-year renewal of oncology data and AI collaboration (2027–2031)",
+      "cash_usd": null,
+      "headline_usd": 200000000,
+      "amount_label": "$200M in fees over five years",
+      "payers": [
+        {
+          "name": "AstraZeneca",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://oncodaily.com/industry/astrazeneca-tempus-ai-635706",
+      "source_name": "OncoDaily",
+      "note": "Fee commitment, not upfront plus milestones: $40M yearly target with a $32M yearly minimum; signed Nov 16, disclosed in an SEC filing Nov 18."
+    },
+    {
+      "id": "p-novo-nference",
+      "date": "2026-11-18",
+      "type": "Partnership",
+      "company": "nference",
+      "sector": "Clinical & development AI",
+      "round": "Cardiometabolic real-world-data research collaboration plus venture framework",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "argenx",
+          "name": "Novo Nordisk",
           "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://www.prnewswire.com/news-releases/cradles-antibody-discovery-platform-for-autoimmune-diseases-supports-scientific-mission-of-argenx-302941511.html",
-      "source_name": "PR Newswire (Cradle release)",
-      "note": "Expansion of an existing software-access arrangement; no financial terms, duration or program count disclosed."
+      "url": "https://www.biospace.com/press-releases/nference-and-novo-partner-to-advance-understanding-of-cardiometabolic-disease-and-healthy-ageing",
+      "source_name": "BioSpace (PR Newswire)",
+      "note": "No financial terms disclosed."
     },
     {
-      "id": "a-astromech-formbio",
-      "date": "2026-11-17",
-      "type": "Acquisition",
-      "company": "Form Bio",
+      "id": "p-vertex-genomics",
+      "date": "2026-11-18",
+      "type": "Partnership",
+      "company": "Genomics",
       "sector": "Targets, delivery & biology",
-      "round": "Acquired by Astromech",
+      "round": "Four-year extension of target-discovery collaboration",
       "cash_usd": null,
-      "headline_usd": 230000000,
-      "amount_label": "$230M all-stock",
+      "headline_usd": 220000000,
+      "amount_label": "Up to more than $220M · plus tiered royalties",
       "payers": [
         {
-          "name": "Astromech",
-          "kind": "AI biotech"
+          "name": "Vertex Pharmaceuticals",
+          "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://lifestyle.middletownlifemagazine.com/story/841481/astromech-acquires-form-bio-bringing-together-evolutionary-ai-and-genetic-medicine-design-under-one-directive/",
-      "source_name": "PRNewswire (Astromech release)",
-      "note": "All-stock deal for Form Bio's IP, selected contracts, assets and team; no cash disclosed. Both companies are Colossal Biosciences spinouts. Closing status not stated."
+      "url": "https://www.fiercebiotech.com/biotech/vertex-signs-genomics-220m-4-more-years-long-time-discovery-pact",
+      "source_name": "Fierce Biotech",
+      "note": "No upfront disclosed; value is milestone-based."
     },
     {
       "id": "v-boltz-a",
@@ -4025,107 +4093,6 @@
       "url": "https://www.bvp.com/news/boltz-building-towards-programmable-molecular-design",
       "source_name": "Bessemer Venture Partners",
       "note": null
-    },
-    {
-      "id": "v-tesorai",
-      "date": "2026-11-18",
-      "type": "Venture",
-      "company": "Tesorai",
-      "sector": "Foundation models & platforms",
-      "round": "Seed",
-      "cash_usd": 5300000,
-      "headline_usd": 5300000,
-      "amount_label": "$5.3M",
-      "payers": [
-        {
-          "name": "Lead not named",
-          "kind": "Undisclosed"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Perplexity Fund",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "IQT",
-          "kind": "Sovereign & state"
-        },
-        {
-          "name": "South Central Ventures",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "NextGen Venture Partners",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://www.prnewswire.com/news-releases/tesorai-raises-5-3-million-to-put-vast-troves-of-untapped-research-data-to-work-302944021.html",
-      "source_name": "PR Newswire",
-      "note": "Release names no lead; SiliconANGLE describes Perplexity Fund, IQT and South Central Ventures as leading. AI re-analysis of proteomics (mass-spec) data."
-    },
-    {
-      "id": "p-novo-nference",
-      "date": "2026-11-18",
-      "type": "Partnership",
-      "company": "nference",
-      "sector": "Clinical & development AI",
-      "round": "Cardiometabolic real-world-data research collaboration plus venture framework",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "Novo Nordisk",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biospace.com/press-releases/nference-and-novo-partner-to-advance-understanding-of-cardiometabolic-disease-and-healthy-ageing",
-      "source_name": "BioSpace (PR Newswire)",
-      "note": "No financial terms disclosed."
-    },
-    {
-      "id": "p-astrazeneca-tempus",
-      "date": "2026-11-18",
-      "type": "Partnership",
-      "company": "Tempus AI",
-      "sector": "Foundation models & platforms",
-      "round": "Five-year renewal of oncology data and AI collaboration (2027–2031)",
-      "cash_usd": null,
-      "headline_usd": 200000000,
-      "amount_label": "$200M in fees over five years",
-      "payers": [
-        {
-          "name": "AstraZeneca",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://oncodaily.com/industry/astrazeneca-tempus-ai-635706",
-      "source_name": "OncoDaily",
-      "note": "Fee commitment, not upfront plus milestones: $40M yearly target with a $32M yearly minimum; signed Nov 16, disclosed in an SEC filing Nov 18."
-    },
-    {
-      "id": "p-vertex-genomics",
-      "date": "2026-11-18",
-      "type": "Partnership",
-      "company": "Genomics",
-      "sector": "Targets, delivery & biology",
-      "round": "Four-year extension of target-discovery collaboration",
-      "cash_usd": null,
-      "headline_usd": 220000000,
-      "amount_label": "Up to more than $220M · plus tiered royalties",
-      "payers": [
-        {
-          "name": "Vertex Pharmaceuticals",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.fiercebiotech.com/biotech/vertex-signs-genomics-220m-4-more-years-long-time-discovery-pact",
-      "source_name": "Fierce Biotech",
-      "note": "No upfront disclosed; value is milestone-based."
     },
     {
       "id": "v-onex-intelligence",
@@ -4166,6 +4133,44 @@
       "note": "Size given only as several hundred million yuan, so not counted in totals. Jiaoda Hanyuan is linked to Shanghai Jiao Tong University."
     },
     {
+      "id": "v-tesorai",
+      "date": "2026-11-18",
+      "type": "Venture",
+      "company": "Tesorai",
+      "sector": "Foundation models & platforms",
+      "round": "Seed",
+      "cash_usd": 5300000,
+      "headline_usd": 5300000,
+      "amount_label": "$5.3M",
+      "payers": [
+        {
+          "name": "Lead not named",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Perplexity Fund",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "IQT",
+          "kind": "Sovereign & state"
+        },
+        {
+          "name": "South Central Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "NextGen Venture Partners",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://www.prnewswire.com/news-releases/tesorai-raises-5-3-million-to-put-vast-troves-of-untapped-research-data-to-work-302944021.html",
+      "source_name": "PR Newswire",
+      "note": "Release names no lead; SiliconANGLE describes Perplexity Fund, IQT and South Central Ventures as leading. AI re-analysis of proteomics (mass-spec) data."
+    },
+    {
       "id": "v-xellar-strategic",
       "date": "2026-11-18",
       "type": "Venture",
@@ -4194,6 +4199,27 @@
       "url": "https://dealroom.co/news/173735-xellar-raises-tens-of-millions-in-strategic-round-pushing-2026-haul-to-5/",
       "source_name": "Dealroom",
       "note": "Exact size undisclosed, so not counted in totals. Organ-on-chip plus AI and lab automation; third raise of 2026 after the Series A/A+ (v-xellar)."
+    },
+    {
+      "id": "p-astellas-bionsight",
+      "date": "2026-11-19",
+      "type": "Partnership",
+      "company": "Bionsight",
+      "sector": "Small molecule & peptide design",
+      "round": "Global R&D collaboration (autoimmune)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Astellas",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.einpresswire.com/article/957672533/bionsight-enters-r-d-collaboration-agreement-with-astellas-for-first-in-class-autoimmune-disorder-therapy",
+      "source_name": "EIN Presswire (company release)",
+      "note": "Also selected for a Korean government SME R&D track (TIPA)."
     },
     {
       "id": "p-merck-isomorphic",
@@ -4307,27 +4333,6 @@
       "url": "https://longbridge.com/en/news/306053004",
       "source_name": "Longbridge (Zhitong)",
       "note": "Size only given as nearly RMB 300M and reported by one outlet, so not counted in totals. China Merchants Group is state-owned."
-    },
-    {
-      "id": "p-astellas-bionsight",
-      "date": "2026-11-19",
-      "type": "Partnership",
-      "company": "Bionsight",
-      "sector": "Small molecule & peptide design",
-      "round": "Global R&D collaboration (autoimmune)",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "Astellas",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.einpresswire.com/article/957672533/bionsight-enters-r-d-collaboration-agreement-with-astellas-for-first-in-class-autoimmune-disorder-therapy",
-      "source_name": "EIN Presswire (company release)",
-      "note": "Also selected for a Korean government SME R&D track (TIPA)."
     },
     {
       "id": "v-leash",
@@ -4494,44 +4499,6 @@
       "note": "Upfront and equity amounts undisclosed; headline is the 'over $1B' milestone figure, used as a floor. Second Lilly deal with Biolojic after a 2021 diabetes antibody collaboration."
     },
     {
-      "id": "v-visium",
-      "date": "2026-12-01",
-      "type": "Venture",
-      "company": "Visium",
-      "sector": "Clinical & development AI",
-      "round": "First institutional round",
-      "cash_usd": 9000000,
-      "headline_usd": 9000000,
-      "amount_label": "$9M",
-      "payers": [
-        {
-          "name": "Concentric",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Columbus Venture Partners",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Thomas Wolf",
-          "kind": "Undisclosed"
-        },
-        {
-          "name": "Peter Sarlin",
-          "kind": "Undisclosed"
-        },
-        {
-          "name": "Sam Bourton",
-          "kind": "Undisclosed"
-        }
-      ],
-      "url": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
-      "source_name": "SiliconANGLE",
-      "note": "Closed earlier in 2026, announced Dec 1. Borderline scope: agentic AI for life-science lab, quality and manufacturing operations plus antibody-developability models; filed under development AI as the nearest sector."
-    },
-    {
       "id": "v-linkgevity",
       "date": "2026-12-01",
       "type": "Venture",
@@ -4599,6 +4566,44 @@
       "note": "DNA-based molecular computing for in-sample diagnostics; first target a rapid lung cancer test."
     },
     {
+      "id": "v-visium",
+      "date": "2026-12-01",
+      "type": "Venture",
+      "company": "Visium",
+      "sector": "Clinical & development AI",
+      "round": "First institutional round",
+      "cash_usd": 9000000,
+      "headline_usd": 9000000,
+      "amount_label": "$9M",
+      "payers": [
+        {
+          "name": "Concentric",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Columbus Venture Partners",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Thomas Wolf",
+          "kind": "Undisclosed"
+        },
+        {
+          "name": "Peter Sarlin",
+          "kind": "Undisclosed"
+        },
+        {
+          "name": "Sam Bourton",
+          "kind": "Undisclosed"
+        }
+      ],
+      "url": "https://siliconangle.com/2026/12/01/after-8-years-bootstrapped-visium-bags-9m-in-funding-to-scale-its-sovereign-biopharma-ai-agents/",
+      "source_name": "SiliconANGLE",
+      "note": "Closed earlier in 2026, announced Dec 1. Borderline scope: agentic AI for life-science lab, quality and manufacturing operations plus antibody-developability models; filed under development AI as the nearest sector."
+    },
+    {
       "id": "p-gilead-genesis-expansion",
       "date": "2026-12-02",
       "type": "Partnership",
@@ -4620,29 +4625,25 @@
       "note": "Milestone total covers all five targets, including the three in the original deal; tiered royalties on top."
     },
     {
-      "id": "v-talus",
+      "id": "p-top15pharma-bullfrog",
       "date": "2026-12-02",
-      "type": "Venture",
-      "company": "Talus Bio",
-      "sector": "Small molecule & peptide design",
-      "round": "Undisclosed stage",
-      "cash_usd": 14000000,
-      "headline_usd": 14000000,
-      "amount_label": "$14M",
+      "type": "Partnership",
+      "company": "BullFrog AI",
+      "sector": "Targets, delivery & biology",
+      "round": "Commercial R&D pilot (inflammatory disease)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "Two Bear Capital",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Abstract Ventures",
-          "kind": "Venture capital"
+          "name": "Unnamed top-15 pharma",
+          "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
-      "source_name": "GeekWire",
-      "note": "Brings total funding to $33.5M; separate from a $2M NIH grant."
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413865/0/en/bullfrog-ai-announces-commercial-agreement-with-top-15-global-pharmaceutical-company-to-advance-inflammatory-disease-research.html",
+      "source_name": "GlobeNewswire",
+      "note": "Partner not named; expansion depends on a joint review of pilot data."
     },
     {
       "id": "v-bostongene",
@@ -4671,25 +4672,50 @@
       "note": "GKCC, LLC is a new investor whose type the release does not describe."
     },
     {
-      "id": "p-top15pharma-bullfrog",
+      "id": "v-talus",
       "date": "2026-12-02",
+      "type": "Venture",
+      "company": "Talus Bio",
+      "sector": "Small molecule & peptide design",
+      "round": "Undisclosed stage",
+      "cash_usd": 14000000,
+      "headline_usd": 14000000,
+      "amount_label": "$14M",
+      "payers": [
+        {
+          "name": "Two Bear Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Abstract Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/",
+      "source_name": "GeekWire",
+      "note": "Brings total funding to $33.5M; separate from a $2M NIH grant."
+    },
+    {
+      "id": "p-hansa-insilico",
+      "date": "2026-12-03",
       "type": "Partnership",
-      "company": "BullFrog AI",
-      "sector": "Targets, delivery & biology",
-      "round": "Commercial R&D pilot (inflammatory disease)",
+      "company": "Insilico Medicine",
+      "sector": "Protein & antibody design",
+      "round": "AI-designed therapeutic enzymes (autoimmune)",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "Unnamed top-15 pharma",
+          "name": "Hansa Biopharma",
           "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413865/0/en/bullfrog-ai-announces-commercial-agreement-with-top-15-global-pharmaceutical-company-to-advance-inflammatory-disease-research.html",
-      "source_name": "GlobeNewswire",
-      "note": "Partner not named; expansion depends on a joint review of pilot data."
+      "url": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-and-insilico-medicine-to-create-novel-ai-designed-enzymes",
+      "source_name": "Hansa Biopharma (via Inderes)",
+      "note": "Research collaboration on Insilico's Generative Biologics platform; no financial terms disclosed."
     },
     {
       "id": "p-hifibio-noahai",
@@ -4734,25 +4760,25 @@
       "note": "Oncopeptides is a small Nasdaq Stockholm-listed biotech; no financial terms disclosed."
     },
     {
-      "id": "p-hansa-insilico",
-      "date": "2026-12-03",
+      "id": "p-bms-medra",
+      "date": "2026-12-08",
       "type": "Partnership",
-      "company": "Insilico Medicine",
-      "sector": "Protein & antibody design",
-      "round": "AI-designed therapeutic enzymes (autoimmune)",
+      "company": "Medra",
+      "sector": "Lab automation & robotics",
+      "round": "Platform deployment (autonomous protein expression, purification and analytics)",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "Hansa Biopharma",
+          "name": "Bristol Myers Squibb",
           "kind": "Pharma"
         }
       ],
       "participants": [],
-      "url": "https://www.inderes.fi/en/releases/hansa-biopharma-ab-hansa-biopharma-and-insilico-medicine-to-create-novel-ai-designed-enzymes",
-      "source_name": "Hansa Biopharma (via Inderes)",
-      "note": "Research collaboration on Insilico's Generative Biologics platform; no financial terms disclosed."
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery",
+      "source_name": "Business Wire",
+      "note": "No financial terms disclosed; Medra integrates its platform with BMS's informatics and ML systems."
     },
     {
       "id": "p-gilead-chai",
@@ -4838,55 +4864,46 @@
       "note": "Immune foundation model (GAIA) on patient samples for autoimmune drug discovery; no program named yet."
     },
     {
-      "id": "p-bms-medra",
-      "date": "2026-12-08",
+      "id": "p-lilly-ablbio",
+      "date": "2026-12-09",
       "type": "Partnership",
-      "company": "Medra",
-      "sector": "Lab automation & robotics",
-      "round": "Platform deployment (autonomous protein expression, purification and analytics)",
+      "company": "ABL Bio",
+      "sector": "Protein & antibody design",
+      "round": "Joins Lilly TuneLab: federated access to Lilly antibody developability models",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "No fees disclosed (reported non-exclusive, no upfront or milestones)",
+      "payers": [
+        {
+          "name": "Eli Lilly",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://en.sedaily.com/market/2026/12/09/abl-bio-joins-eli-lillys-ai-platform-tunelab-to-speed-drug",
+      "source_name": "Seoul Economic Daily",
+      "note": "Data-for-access deal: no cash is reported to flow either way. ABL Bio contributes its antibody data to Lilly's shared models and keeps rights to its candidates."
+    },
+    {
+      "id": "p-mgi-vitaura",
+      "date": "2026-12-09",
+      "type": "Partnership",
+      "company": "Vitaura",
+      "sector": "Targets, delivery & biology",
+      "round": "Joint single-cell and spatial perturbation-data platform for virtual-cell models",
       "cash_usd": null,
       "headline_usd": null,
       "amount_label": "Undisclosed",
       "payers": [
         {
-          "name": "Bristol Myers Squibb",
-          "kind": "Pharma"
+          "name": "MGI Tech",
+          "kind": "Undisclosed"
         }
       ],
       "participants": [],
-      "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery",
-      "source_name": "Business Wire",
-      "note": "No financial terms disclosed; Medra integrates its platform with BMS's informatics and ML systems."
-    },
-    {
-      "id": "v-valkai",
-      "date": "2026-12-09",
-      "type": "Venture",
-      "company": "Valkai",
-      "sector": "Clinical & development AI",
-      "round": "Latest round (reported as Index-led Series B; a16z describes a Series C it led)",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "More than $250M raised to date",
-      "payers": [
-        {
-          "name": "Index Ventures",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Andreessen Horowitz",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Sequoia Capital",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html",
-      "source_name": "Business Wire",
-      "note": "Release gives only a cumulative total of more than $250M across rounds, so not counted in totals. Follow-up coverage citing TechCrunch calls the latest round an Index-led Series B (size undisclosed); a16z describes it as a Series C it led. Reported $1.5B valuation. AI agents for clinical, regulatory, safety and commercial work; customers include AbbVie."
+      "url": "https://flcube.com/vitaura-and-mgi-tech-form-strategic-partnership-to-build-multi-omics-data-platform-industrializing-ai-virtual-cell-foundation-models-for-drug-discovery-and-precision-medicine/",
+      "source_name": "Insight (flcube)",
+      "note": "Data-production partnership with a sequencing-instrument maker; no money disclosed and direction of payment unclear."
     },
     {
       "id": "v-gamow-labs",
@@ -4927,88 +4944,34 @@
       "note": "Total pre-seed: about $3.5M at founding plus $10M closed in November 2026, disclosed Dec 9. Angels include Fidji Simo (OpenAI) and Meta AI leaders. Lead per founder's post as reported by AGI Hunt."
     },
     {
-      "id": "p-mgi-vitaura",
+      "id": "v-valkai",
       "date": "2026-12-09",
-      "type": "Partnership",
-      "company": "Vitaura",
-      "sector": "Targets, delivery & biology",
-      "round": "Joint single-cell and spatial perturbation-data platform for virtual-cell models",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "MGI Tech",
-          "kind": "Undisclosed"
-        }
-      ],
-      "participants": [],
-      "url": "https://flcube.com/vitaura-and-mgi-tech-form-strategic-partnership-to-build-multi-omics-data-platform-industrializing-ai-virtual-cell-foundation-models-for-drug-discovery-and-precision-medicine/",
-      "source_name": "Insight (flcube)",
-      "note": "Data-production partnership with a sequencing-instrument maker; no money disclosed and direction of payment unclear."
-    },
-    {
-      "id": "p-lilly-ablbio",
-      "date": "2026-12-09",
-      "type": "Partnership",
-      "company": "ABL Bio",
-      "sector": "Protein & antibody design",
-      "round": "Joins Lilly TuneLab: federated access to Lilly antibody developability models",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "No fees disclosed (reported non-exclusive, no upfront or milestones)",
-      "payers": [
-        {
-          "name": "Eli Lilly",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://en.sedaily.com/market/2026/12/09/abl-bio-joins-eli-lillys-ai-platform-tunelab-to-speed-drug",
-      "source_name": "Seoul Economic Daily",
-      "note": "Data-for-access deal: no cash is reported to flow either way. ABL Bio contributes its antibody data to Lilly's shared models and keeps rights to its candidates."
-    },
-    {
-      "id": "v-tacit-labs",
-      "date": "2026-12-10",
       "type": "Venture",
-      "company": "Tacit Labs",
-      "sector": "Foundation models & platforms",
-      "round": "Series A",
-      "cash_usd": 48000000,
-      "headline_usd": 48000000,
-      "amount_label": "$48M",
+      "company": "Valkai",
+      "sector": "Clinical & development AI",
+      "round": "Latest round (reported as Index-led Series B; a16z describes a Series C it led)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "More than $250M raised to date",
       "payers": [
         {
-          "name": "Sequoia Capital",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Andreessen Horowitz",
+          "name": "Index Ventures",
           "kind": "Venture capital"
         }
       ],
       "participants": [
         {
-          "name": "Zetta",
+          "name": "Andreessen Horowitz",
           "kind": "Venture capital"
         },
         {
-          "name": "Basecase",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Otherwise",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Entrepreneurs First",
+          "name": "Sequoia Capital",
           "kind": "Venture capital"
         }
       ],
-      "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
-      "source_name": "Fortune",
-      "note": "Adapts frontier models (OpenAI, Anthropic) to drug discovery and development rather than training its own; co-authored OpenAI's LifeSciBench. Valuation not disclosed."
+      "url": "https://finance.yahoo.com/healthcare/articles/valkai-raises-250m-accelerate-development-150000068.html",
+      "source_name": "Business Wire",
+      "note": "Release gives only a cumulative total of more than $250M across rounds, so not counted in totals. Follow-up coverage citing TechCrunch calls the latest round an Index-led Series B (size undisclosed); a16z describes it as a Series C it led. Reported $1.5B valuation. AI agents for clinical, regulatory, safety and commercial work; customers include AbbVie."
     },
     {
       "id": "p-abbvie-latent",
@@ -5053,6 +5016,27 @@
       "note": "No financial terms disclosed. Follows Converge's $25M Bessemer-led Series A (Jan 13)."
     },
     {
+      "id": "p-partex-optimam",
+      "date": "2026-12-10",
+      "type": "Partnership",
+      "company": "Cancer Research Horizons & Royal Surrey NHS (OPTIMAM database)",
+      "sector": "Diagnostics & pathology AI",
+      "round": "Non-exclusive licence to the OPTIMAM mammography image database",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed (non-exclusive data licence)",
+      "payers": [
+        {
+          "name": "Partex.AI",
+          "kind": "AI biotech"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.bioindustry.org/resource/cancer-research-horizons-and-royal-surrey-announce-collaboration-with-partex-ai-to-support-the-development-of-ai-foundation-model-to-advance-the-detection-of-breast-cancer.html",
+      "source_name": "BioIndustry Association",
+      "note": "Over 10 million mammograms from more than 740,000 women with linked outcomes. Non-exclusive, no fee or term disclosed; the holders say more than 100 groups have used the resource."
+    },
+    {
       "id": "p-unnamed-resverlogix",
       "date": "2026-12-10",
       "type": "Partnership",
@@ -5074,25 +5058,46 @@
       "note": "The partner pays for the work rather than a licence fee; it receives a licence to use BETonMACE data to train its AI models, and a licence to the biomarker technology if no new pivotal apabetalone study is dosed within three years."
     },
     {
-      "id": "p-partex-optimam",
+      "id": "v-tacit-labs",
       "date": "2026-12-10",
-      "type": "Partnership",
-      "company": "Cancer Research Horizons & Royal Surrey NHS (OPTIMAM database)",
-      "sector": "Diagnostics & pathology AI",
-      "round": "Non-exclusive licence to the OPTIMAM mammography image database",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed (non-exclusive data licence)",
+      "type": "Venture",
+      "company": "Tacit Labs",
+      "sector": "Foundation models & platforms",
+      "round": "Series A",
+      "cash_usd": 48000000,
+      "headline_usd": 48000000,
+      "amount_label": "$48M",
       "payers": [
         {
-          "name": "Partex.AI",
-          "kind": "AI biotech"
+          "name": "Sequoia Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Andreessen Horowitz",
+          "kind": "Venture capital"
         }
       ],
-      "participants": [],
-      "url": "https://www.bioindustry.org/resource/cancer-research-horizons-and-royal-surrey-announce-collaboration-with-partex-ai-to-support-the-development-of-ai-foundation-model-to-advance-the-detection-of-breast-cancer.html",
-      "source_name": "BioIndustry Association",
-      "note": "Over 10 million mammograms from more than 740,000 women with linked outcomes. Non-exclusive, no fee or term disclosed; the holders say more than 100 groups have used the resource."
+      "participants": [
+        {
+          "name": "Zetta",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Basecase",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Otherwise",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Entrepreneurs First",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/",
+      "source_name": "Fortune",
+      "note": "Adapts frontier models (OpenAI, Anthropic) to drug discovery and development rather than training its own; co-authored OpenAI's LifeSciBench. Valuation not disclosed."
     },
     {
       "id": "v-delightful-ai",
@@ -5272,27 +5277,6 @@
       "note": "Nine investors reported, seven named. Size given only as above RMB 100M, so no dollar figure is counted."
     },
     {
-      "id": "p-xellar-deepcyte",
-      "date": "2026-12-15",
-      "type": "Partnership",
-      "company": "DeepCyte",
-      "sector": "Clinical & development AI",
-      "round": "Joint human-relevant toxicity testing: single-cell metabolomics models on organ-on-chip tissue",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed",
-      "payers": [
-        {
-          "name": "Xellar Biosystems",
-          "kind": "AI biotech"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.biospace.com/press-releases/deepcyte-and-xellar-announce-strategic-collaboration-uniting-human-organ-on-chip-single-cell-omics-and-ai-to-advance-drug-safety",
-      "source_name": "BioSpace (PRNewswire)",
-      "note": "Technology-sharing collaboration between two AI biotechs; no payment disclosed in either direction."
-    },
-    {
       "id": "p-bird-ibex-proscia",
       "date": "2026-12-15",
       "type": "Partnership",
@@ -5319,6 +5303,48 @@
       "note": "Binational government grant, not a commercial payment; the joint product is in development and not cleared for clinical use."
     },
     {
+      "id": "p-jnj-labgenius",
+      "date": "2026-12-15",
+      "type": "Partnership",
+      "company": "LabGenius Therapeutics",
+      "sector": "Protein & antibody design",
+      "round": "Multi-year, multi-programme research collaboration on multispecific T-cell engagers for solid tumours",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "No terms disclosed",
+      "payers": [
+        {
+          "name": "Johnson & Johnson",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.cooley.com/news/coverage/2026/2026-12-15-labgenius-therapeutics-announces-strategic-partnership-to-discover-multispecific-t-cell-engagers-for-solid-tumours",
+      "source_name": "Cooley (deal counsel announcement)",
+      "note": "No upfront, milestone ceiling, royalty or target disclosed. Signed with Janssen Biotech; LabGenius contributes its EVA design platform, J&J discovery and clinical development."
+    },
+    {
+      "id": "p-xellar-deepcyte",
+      "date": "2026-12-15",
+      "type": "Partnership",
+      "company": "DeepCyte",
+      "sector": "Clinical & development AI",
+      "round": "Joint human-relevant toxicity testing: single-cell metabolomics models on organ-on-chip tissue",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed",
+      "payers": [
+        {
+          "name": "Xellar Biosystems",
+          "kind": "AI biotech"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.biospace.com/press-releases/deepcyte-and-xellar-announce-strategic-collaboration-uniting-human-organ-on-chip-single-cell-omics-and-ai-to-advance-drug-safety",
+      "source_name": "BioSpace (PRNewswire)",
+      "note": "Technology-sharing collaboration between two AI biotechs; no payment disclosed in either direction."
+    },
+    {
       "id": "p-gsk-onyx",
       "date": "2026-12-16",
       "type": "Partnership",
@@ -5338,6 +5364,78 @@
       "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/",
       "source_name": "STAT",
       "note": "Data licence, not a discovery deal: repeat measurements on the same healthy and autoimmune participants, reported as exclusive, no terms disclosed. Onyx launched Oct 8 on an $8M seed."
+    },
+    {
+      "id": "p-jw-holdings-xtalpi",
+      "date": "2026-12-16",
+      "type": "Partnership",
+      "company": "XtalPi",
+      "sector": "Lab automation & robotics",
+      "round": "Five-year exclusive South Korea distribution of autonomous lab systems",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed (five-year exclusive distribution agreement)",
+      "payers": [
+        {
+          "name": "JW Holdings",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://stockhouse.com/news/press-releases/2026/12/16/xtalpi-and-jw-holdings-launch-exclusive-commercial-partnership-to-roll-out",
+      "source_name": "PR Newswire (via Stockhouse)",
+      "note": "Channel deal, not a discovery collaboration: JW sells XtalPi's lab systems, instruments and software in Korea to pharma, battery and materials customers. No terms disclosed."
+    },
+    {
+      "id": "p-openai-foundation-high-burden",
+      "date": "2026-12-16",
+      "type": "Partnership",
+      "company": "OpenAI Foundation High-Burden Diseases grantees",
+      "sector": "Clinical & development AI",
+      "round": "First $200M of research grants (TB and newborn mortality), six academic and nonprofit awards",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "$200M in grants (University of Cape Town $77.2M, Northwestern $37.4M, Simprints $18.6M reported)",
+      "payers": [
+        {
+          "name": "OpenAI Foundation",
+          "kind": "Big tech & AI labs"
+        }
+      ],
+      "participants": [],
+      "url": "https://openaifoundation.org/news/high-burden-diseases",
+      "source_name": "OpenAI Foundation",
+      "note": "Not a company deal: philanthropic grants to academic and nonprofit groups, so cash and headline are left null to keep them out of the commercial totals."
+    },
+    {
+      "id": "v-polyphron",
+      "date": "2026-12-16",
+      "type": "Venture",
+      "company": "Polyphron",
+      "sector": "Lab automation & robotics",
+      "round": "Series A",
+      "cash_usd": 81500000,
+      "headline_usd": 81500000,
+      "amount_label": "$81.5M Series A (reported as $82M)",
+      "payers": [
+        {
+          "name": "Oak HC/FT",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Interlagos",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Paradigm",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
+      "source_name": "Endpoints News",
+      "note": "Automated human-tissue foundry plus a simulator trained on its readouts; follows a $20M seed led by Quiet Capital in September 2026."
     },
     {
       "id": "v-terray",
@@ -5402,106 +5500,51 @@
       "note": "Chip-based binding measurement at scale (EMMI); CNS lead reported as approaching Phase 1, discovery work with BMS, Gilead and Calico. No valuation disclosed."
     },
     {
-      "id": "v-polyphron",
-      "date": "2026-12-16",
-      "type": "Venture",
-      "company": "Polyphron",
-      "sector": "Lab automation & robotics",
-      "round": "Series A",
-      "cash_usd": 81500000,
-      "headline_usd": 81500000,
-      "amount_label": "$81.5M Series A (reported as $82M)",
+      "id": "l-isomorphic-captor",
+      "date": "2026-12-17",
+      "type": "In-licensing",
+      "company": "Captor Therapeutics",
+      "sector": "Small molecule & peptide design",
+      "round": "Research collaboration on targeted protein degradation (Isomorphic pays)",
+      "cash_usd": 12000000,
+      "headline_usd": 12000000,
+      "amount_label": "$12M upfront in two tranches · undisclosed milestones · R&D costs covered",
       "payers": [
         {
-          "name": "Oak HC/FT",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Interlagos",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Paradigm",
-          "kind": "Venture capital"
-        }
-      ],
-      "url": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
-      "source_name": "Endpoints News",
-      "note": "Automated human-tissue foundry plus a simulator trained on its readouts; follows a $20M seed led by Quiet Capital in September 2026."
-    },
-    {
-      "id": "p-jw-holdings-xtalpi",
-      "date": "2026-12-16",
-      "type": "Partnership",
-      "company": "XtalPi",
-      "sector": "Lab automation & robotics",
-      "round": "Five-year exclusive South Korea distribution of autonomous lab systems",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed (five-year exclusive distribution agreement)",
-      "payers": [
-        {
-          "name": "JW Holdings",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://stockhouse.com/news/press-releases/2026/12/16/xtalpi-and-jw-holdings-launch-exclusive-commercial-partnership-to-roll-out",
-      "source_name": "PR Newswire (via Stockhouse)",
-      "note": "Channel deal, not a discovery collaboration: JW sells XtalPi's lab systems, instruments and software in Korea to pharma, battery and materials customers. No terms disclosed."
-    },
-    {
-      "id": "p-openai-foundation-high-burden",
-      "date": "2026-12-16",
-      "type": "Partnership",
-      "company": "OpenAI Foundation High-Burden Diseases grantees",
-      "sector": "Clinical & development AI",
-      "round": "First $200M of research grants (TB and newborn mortality), six academic and nonprofit awards",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "$200M in grants (University of Cape Town $77.2M, Northwestern $37.4M, Simprints $18.6M reported)",
-      "payers": [
-        {
-          "name": "OpenAI Foundation",
+          "name": "Isomorphic Labs",
           "kind": "Big tech & AI labs"
         }
       ],
       "participants": [],
-      "url": "https://openaifoundation.org/news/high-burden-diseases",
-      "source_name": "OpenAI Foundation",
-      "note": "Not a company deal: philanthropic grants to academic and nonprofit groups, so cash and headline are left null to keep them out of the commercial totals."
+      "url": "https://www.parkiet.com/medycyna-i-zdrowie/art45657011-captor-ma-umowe-z-ciekawa-firma-kurs-akcji-szybuje",
+      "source_name": "Parkiet",
+      "note": "Money flows out of the AI side: Alphabet's Isomorphic pays a Warsaw-listed degrader company and funds the joint research. Headline equals the upfront because the milestone ladder was not quantified."
     },
     {
-      "id": "v-case45",
+      "id": "p-basilea-oxford-drug-design",
       "date": "2026-12-17",
-      "type": "Venture",
-      "company": "Case45",
-      "sector": "Diagnostics & pathology AI",
-      "round": "Seed",
-      "cash_usd": 7400000,
-      "headline_usd": 7400000,
-      "amount_label": "$7.4M seed · more than $8M with non-dilutive awards",
+      "type": "Partnership",
+      "company": "Oxford Drug Design",
+      "sector": "Small molecule & peptide design",
+      "round": "Exclusive in-licence of a preclinical broad-spectrum Gram-negative antibiotic programme",
+      "cash_usd": null,
+      "headline_usd": 115000000,
+      "amount_label": "Undisclosed upfront · up to $115M in milestones · tiered royalties",
       "payers": [
         {
-          "name": "Modi Ventures",
-          "kind": "Venture capital"
+          "name": "Basilea Pharmaceutica",
+          "kind": "Pharma"
         }
       ],
       "participants": [
         {
-          "name": "Verve Ventures",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "MBX Capital",
-          "kind": "Venture capital"
+          "name": "CARB-X",
+          "kind": "Sovereign & state"
         }
       ],
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423452/0/en/case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in-precision-oncology.html",
-      "source_name": "GlobeNewswire (company release)",
-      "note": "Oversubscribed seed; the amounts of the non-dilutive awards were not disclosed, so only the $7.4M equity is counted."
+      "url": "https://mfn.se/all/a/basilea-pharmaceutica/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x-81233d77",
+      "source_name": "Basilea (company release)",
+      "note": "Upfront undisclosed, so cash is null. CARB-X adds an initial $1.5M of non-dilutive funding to the programme itself, not to Oxford Drug Design as a licence payment; first project under Basilea's CARB-X framework."
     },
     {
       "id": "p-lilly-edison",
@@ -5546,25 +5589,55 @@
       "note": "Not a company deal: a single pre-competitive research award towards a 100-day preclinical discovery target by 2030. Cash left null because the figure is in sterling and the release prints it without a currency symbol."
     },
     {
-      "id": "l-isomorphic-captor",
+      "id": "v-case45",
       "date": "2026-12-17",
-      "type": "In-licensing",
-      "company": "Captor Therapeutics",
-      "sector": "Small molecule & peptide design",
-      "round": "Research collaboration on targeted protein degradation (Isomorphic pays)",
-      "cash_usd": 12000000,
-      "headline_usd": 12000000,
-      "amount_label": "$12M upfront in two tranches · undisclosed milestones · R&D costs covered",
+      "type": "Venture",
+      "company": "Case45",
+      "sector": "Diagnostics & pathology AI",
+      "round": "Seed",
+      "cash_usd": 7400000,
+      "headline_usd": 7400000,
+      "amount_label": "$7.4M seed · more than $8M with non-dilutive awards",
       "payers": [
         {
-          "name": "Isomorphic Labs",
-          "kind": "Big tech & AI labs"
+          "name": "Modi Ventures",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Verve Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "MBX Capital",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423452/0/en/case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in-precision-oncology.html",
+      "source_name": "GlobeNewswire (company release)",
+      "note": "Oversubscribed seed; the amounts of the non-dilutive awards were not disclosed, so only the $7.4M equity is counted."
+    },
+    {
+      "id": "p-noetik-intermountain",
+      "date": "2026-12-18",
+      "type": "Partnership",
+      "company": "Noetik",
+      "sector": "Foundation models & platforms",
+      "round": "Research collaboration for clinical records, pathology images and biospecimens",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Undisclosed (no terms or duration given)",
+      "payers": [
+        {
+          "name": "Intermountain Health",
+          "kind": "Undisclosed"
         }
       ],
       "participants": [],
-      "url": "https://www.parkiet.com/medycyna-i-zdrowie/art45657011-captor-ma-umowe-z-ciekawa-firma-kurs-akcji-szybuje",
-      "source_name": "Parkiet",
-      "note": "Money flows out of the AI side: Alphabet's Isomorphic pays a Warsaw-listed degrader company and funds the joint research. Headline equals the upfront because the milestone ladder was not quantified."
+      "url": "https://finance.yahoo.com/healthcare/articles/noetik-expands-patient-biology-ai-140000802.html",
+      "source_name": "Business Wire (company release)",
+      "note": "No money disclosed in either direction. Intermountain Ventures already backed Noetik's $40M Series A in 2024, so the consideration may be equity and access rather than cash; payer kind left Undisclosed for that reason."
     },
     {
       "id": "v-biowings",
@@ -5607,27 +5680,6 @@
       "url": "https://news.pedaily.cn/202612/573385.shtml",
       "source_name": "PEdaily (投资界)",
       "note": "Spun out of protein-AI firm Tianwu in March 2026, which keeps control and the Venus models; more than ten biologics programs. Round size given only as 'over RMB 100M', so amounts left null."
-    },
-    {
-      "id": "p-noetik-intermountain",
-      "date": "2026-12-18",
-      "type": "Partnership",
-      "company": "Noetik",
-      "sector": "Foundation models & platforms",
-      "round": "Research collaboration for clinical records, pathology images and biospecimens",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Undisclosed (no terms or duration given)",
-      "payers": [
-        {
-          "name": "Intermountain Health",
-          "kind": "Undisclosed"
-        }
-      ],
-      "participants": [],
-      "url": "https://finance.yahoo.com/healthcare/articles/noetik-expands-patient-biology-ai-140000802.html",
-      "source_name": "Business Wire (company release)",
-      "note": "No money disclosed in either direction. Intermountain Ventures already backed Noetik's $40M Series A in 2024, so the consideration may be equity and access rather than cash; payer kind left Undisclosed for that reason."
     },
     {
       "id": "p-ipsen-corellia",
@@ -5693,27 +5745,6 @@
       "note": "An AI-native developer paying a biotech, funded from Formation's $600M October development fund (v-formation-bio-fund). Medivir also takes half of any priority review voucher proceeds and intends to distribute the upfront to its shareholders."
     },
     {
-      "id": "p-pfizer-hitgen",
-      "date": "2026-12-23",
-      "type": "Partnership",
-      "company": "HitGen",
-      "sector": "Small molecule & peptide design",
-      "round": "Multi-target research collaboration and licence, induced-proximity drugs",
-      "cash_usd": null,
-      "headline_usd": 250000000,
-      "amount_label": "Undisclosed upfront · more than $250M per programme in milestones · tiered royalties",
-      "payers": [
-        {
-          "name": "Pfizer",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact",
-      "source_name": "Fierce Biotech",
-      "note": "Headline is per programme, not per deal; number of targets and programmes undisclosed. HitGen contributes its DNA-encoded libraries, proximity chemistry and HAILO, its AI plus automation optimisation engine; Pfizer has used its libraries since 2017."
-    },
-    {
       "id": "p-korea-msit-bio-2027",
       "date": "2026-12-23",
       "type": "Partnership",
@@ -5735,6 +5766,27 @@
       "note": "Not a company deal: a national research budget plan for 2027, up about 15% year on year. Cash left null because the figures are in won and the plan may be re-cut before disbursement."
     },
     {
+      "id": "p-pfizer-hitgen",
+      "date": "2026-12-23",
+      "type": "Partnership",
+      "company": "HitGen",
+      "sector": "Small molecule & peptide design",
+      "round": "Multi-target research collaboration and licence, induced-proximity drugs",
+      "cash_usd": null,
+      "headline_usd": 250000000,
+      "amount_label": "Undisclosed upfront · more than $250M per programme in milestones · tiered royalties",
+      "payers": [
+        {
+          "name": "Pfizer",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.fiercebiotech.com/biotech/pfizer-taps-hitgen-250m-program-induced-proximity-pact",
+      "source_name": "Fierce Biotech",
+      "note": "Headline is per programme, not per deal; number of targets and programmes undisclosed. HitGen contributes its DNA-encoded libraries, proximity chemistry and HAILO, its AI plus automation optimisation engine; Pfizer has used its libraries since 2017."
+    },
+    {
       "id": "p-lilly-dong-a-st",
       "date": "2026-12-24",
       "type": "Partnership",
@@ -5754,36 +5806,6 @@
       "url": "https://biz.heraldcorp.com/article/10979594",
       "source_name": "Herald Business",
       "note": "Data-for-access deal: no cash reported either way. Dong-A ST contributes its oncology and immunology research data to Lilly's federated models, trained via NVIDIA FLARE, and keeps raw data and structures in-house. Lilly's second Korean TuneLab member in sixteen days."
-    },
-    {
-      "id": "v-qijia",
-      "date": "2026-12-28",
-      "type": "Venture",
-      "company": "Qijia Technology (淇嘉科技)",
-      "sector": "Targets, delivery & biology",
-      "round": "Pre-A",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Tens of millions of RMB (数千万元; exact size undisclosed)",
-      "payers": [
-        {
-          "name": "Huafang Capital",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Shanghai Science and Technology Venture Capital",
-          "kind": "Sovereign & state"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Minjin Investment (Minhang)",
-          "kind": "Sovereign & state"
-        }
-      ],
-      "url": "https://news.pedaily.cn/202612/573761.shtml",
-      "source_name": "PEdaily (投资界)",
-      "note": "Human organoid data generation plus AI virtual organ models; more than twenty catalogue organoid products. Cash left null because only '数千万元' was reported."
     },
     {
       "id": "v-atomflow",
@@ -5818,6 +5840,36 @@
       "url": "https://longbridge.com/en/news/309863537",
       "source_name": "Longbridge (智通财经)",
       "note": "AI infrastructure for chemistry R&D - a molecular language, optical structure recognition and research agents - rather than a drug pipeline. Cash left null because only a floor of RMB 10M was reported."
+    },
+    {
+      "id": "v-qijia",
+      "date": "2026-12-28",
+      "type": "Venture",
+      "company": "Qijia Technology (淇嘉科技)",
+      "sector": "Targets, delivery & biology",
+      "round": "Pre-A",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Tens of millions of RMB (数千万元; exact size undisclosed)",
+      "payers": [
+        {
+          "name": "Huafang Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Shanghai Science and Technology Venture Capital",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Minjin Investment (Minhang)",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "url": "https://news.pedaily.cn/202612/573761.shtml",
+      "source_name": "PEdaily (投资界)",
+      "note": "Human organoid data generation plus AI virtual organ models; more than twenty catalogue organoid products. Cash left null because only '数千万元' was reported."
     }
   ]
 }

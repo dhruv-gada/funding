@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-29T13:40:00+00:00",
-  "run_label": "Morning brief · Dec 29, 2026",
+  "last_updated": "2026-12-29T22:05:00+00:00",
+  "run_label": "Evening brief · Dec 29, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "A quiet run: nothing in scope was announced anywhere since the two Chinese rounds of Dec 28, and the window instead lost its only two Chinese pharma AI licences to age, leaving Formation Bio-Medivir on Dec 22 as the last Western deal and no pharma-AI licence from China inside the 45 days.",
-    "summary": "No qualifying funding, acquisition, partnership or IPO turned up in the overnight and morning searches, so no item was added this run. Two aged out instead - Hansoh-AilsynBio and Luoxin-Insilico, both filed Nov 13 - taking the file from 81 items to 79; neither was a financing, so the window's disclosed closed venture total is unchanged at about $5.69B, roughly $5B of it Isomorphic's Series C. Twelve days have passed since the last round of disclosed size closed (Case45's $7.4M seed on Dec 17), and seven since the last Western deal of any kind.",
+    "headline": "Still nothing new since the two Chinese rounds of Dec 28, but this run's sweep caught two qualifying December deals the earlier runs missed - J&J hiring LabGenius's design platform for solid-tumour T-cell engagers on Dec 15, and Basilea in-licensing an AI-designed antibiotic from Oxford Drug Design on Dec 17 - both with no upfront named.",
+    "summary": "Nothing in scope was announced anywhere between this morning's run and tonight, and the trackers still stop at Dec 17. What did change is coverage of the window already recorded: two December agreements turned up on a wider sweep and were added, taking the file from 79 items to 81. Johnson & Johnson signed LabGenius's EVA platform on Dec 15 for multispecific T-cell engagers in solid tumours, with no terms of any kind disclosed, and Basilea licensed a preclinical Gram-negative antibiotic from Oxford Drug Design on Dec 17 against an undisclosed upfront, up to $115M in milestones and tiered royalties, with CARB-X putting in the first $1.5M of the chemistry money. Neither is a financing, so the window's disclosed closed venture total stands at about $5.69B, and it is now twelve days since the last round of disclosed size closed.",
     "themes": [
       {
-        "title": "The Western standstill is now a week old, and the Chinese burst was a single day",
-        "detail": "Formation Bio-Medivir on Dec 22 is still the only Western qualifying deal of the past eight working days, and the five days since Christmas have produced none at all. China's contribution was concentrated in one day: Qijia's organoid-data Pre-A and AtomFlow's RMB 10M+ chemistry-tooling round both landed on Dec 28 and nothing followed on Dec 29. The cause is a calendar one - pharma business development is holding announcements for J.P. Morgan week, Jan 11-14 - so the question for January is not whether Western volume returns but whether the terms change, because almost none of December's run of agreements named cash.",
+        "title": "The Western standstill holds, and the deals it hides are all priceless",
+        "detail": "Formation Bio-Medivir on Dec 22 is still the only Western qualifying deal since Christmas, and the five days since have produced none at all; China's contribution was one day, Dec 28, and nothing followed. The two agreements added tonight were signed inside the quiet stretch rather than after it, and neither names cash: J&J-LabGenius discloses no upfront, no milestone ceiling and no targets, and Basilea-Oxford Drug Design discloses a $115M milestone tail but not what changes hands at signing. December's pattern is therefore not just fewer deals but a month in which almost every agreement is unpriced, and J.P. Morgan week, Jan 11-14, is the first chance to see whether that is seasonal reticence or the new shape of these contracts.",
         "evidence": [
+          "2026-12-15-labgenius-jnj",
+          "2026-12-17-basilea-oxford-drug-design",
           "2026-12-28-qijia-pre-a",
-          "2026-12-28-atomflow-round",
           "2026-12-22-formation-bio-medivir",
-          "2026-12-23-pfizer-hitgen",
-          "2026-12-24-dong-a-st-lilly-tunelab"
+          "2026-12-23-pfizer-hitgen"
         ]
       },
       {
@@ -72,6 +72,16 @@
           "2026-12-15-deepcyte-xellar",
           "2026-12-16-gsk-onyx-bio",
           "2026-12-18-noetik-intermountain"
+        ]
+      },
+      {
+        "title": "AI design reaches the therapeutic areas nobody funds",
+        "detail": "Almost every AI-design licence in this window sits in oncology, immunology or metabolic disease, where a milestone ladder is worth something. Basilea-Oxford Drug Design breaks that on Dec 17 with a Gram-negative antibiotic, and it shows what the economics look like outside the paying areas: an undisclosed upfront, a $115M ceiling that is small by this window's standards, and a non-profit funder, CARB-X, paying the $1.5M that carries the designed series towards a candidate. Evaxion-MSD on Dec 21 is the same shape in vaccines, where the stated job is making a known antigen manufacturable and the company says the deal does not move its runway. Where there is no market, AI design is being bought as a cheap option and the public purse funds the next experiment.",
+        "evidence": [
+          "2026-12-17-basilea-oxford-drug-design",
+          "2026-12-21-msd-evaxion-antigens",
+          "2026-12-16-openai-foundation-high-burden",
+          "2026-12-17-uk-mission-one"
         ]
       }
     ],
@@ -188,10 +198,10 @@
         ]
       },
       {
-        "player": "Other big & mid-size pharma (Roche, GSK, Astellas, Boehringer, UCB, AbbVie, Novo Nordisk, Merck, MSD, Vertex, Biogen, Gilead, Hansa, Lundbeck, Chugai, Ipsen)",
+        "player": "Other big & mid-size pharma (Roche, GSK, Astellas, Boehringer, UCB, AbbVie, Novo Nordisk, Merck, MSD, J&J, Vertex, Biogen, Gilead, Hansa, Lundbeck, Chugai, Ipsen, Basilea)",
         "kind": "Pharma",
         "direction": "Licensing AI design platforms across their pipelines rather than building them",
-        "detail": "Roche signed Chai (Nov 5) to use Chai-3 and its protein-design software across several discovery programs, a month after GSK widened its own Chai deal following lab tests; UCB signed Cradle (Nov 4), joining Bayer, Lundbeck and Hansa as Cradle customers this year, and argenx widened its own Cradle use on Nov 17. GSK joined the Cascade immune-data consortium (Oct 29, now outside the window), and Boehringer went to Microsoft for trial twins. Pierre Fabre's Nov 9 XtalPi collaboration for de novo oncology small molecules has aged out of the window. The two Chinese entries here aged out of the 45-day window on Dec 29 - Hansoh's AilsynBio licence for AI-found oral cyclic peptides (up to RMB317M plus royalties) and Luoxin's non-binding Insilico cooperation in digestive and metabolic disease, both filed Nov 13 - so no Chinese drugmaker now has an AI platform licence inside the window, even though domestic AI-bio rounds keep closing. Venture arms are buying in earlier as well: AbbVie Ventures joined PsiThera's $25M on Nov 10 and took a board seat, backing oral small molecules aimed at immune targets AbbVie now hits with antibodies. Novo Nordisk went downstream on Nov 18, pairing its cardiometabolic trial data with nference's real-world health data and AI for precision-trial design, plus a framework to start new AI-native companies. Merck joined the list on Nov 19, hiring Isomorphic's IsoDDE engine for one oncology small-molecule target on its own data, keeping development and sales in-house. Vertex renewed Genomics' human-genetics target platform on Nov 18 for four more years (up to more than $220M plus royalties), and Astellas added Korea's Bionsight on Nov 19 for an AI-designed autoimmune small molecule. Biogen joined on Nov 30, licensing METiS's AI lipid-nanoparticle design for muscle delivery (about $500M in milestones, tiered royalties), the second big drugmaker on that platform after Lilly. Gilead followed on Dec 2 by widening its Genesis Molecular AI collaboration to five small-molecule targets ($25M upfront, up to $1.3B in milestones), its second step with the same partner after the original three-target deal. At the small end, an unnamed top-15 drugmaker started a paid pilot with BullFrog AI on Dec 2 to rank causal drivers of inflammatory disease, with expansion left to a joint review of the results. Novo Nordisk also built rather than licensed on Dec 2, opening a $250M Waltham facility with an autonomous AI lab and the first Novo Horizon incubator, which will give Boston-area startups lab space and early-stage capital from Q1 2027. Hansa Biopharma, a Swedish enzyme specialist, signed Insilico on Dec 3 to design new therapeutic enzymes for its autoimmune pipeline, with no terms disclosed. Gilead moved again on Dec 8, signing Chai Discovery to use its Chai-3 antibody design models across early research after testing them on targets and epitopes it chose, terms undisclosed; with Genesis six days earlier, it now licenses both small-molecule and antibody design from AI startups rather than building either. AbbVie is also a named customer of Valkai's development agents, which raised more than $250M (disclosed Dec 9) and say they serve half of the top-10 pharma companies. AbbVie then made its own design move on Dec 10, signing Latent Labs for its antibody models and agents plus versions built for AbbVie's exclusive use in immunology, neuroscience and oncology, terms undisclosed; with Iambic (September) for small molecules, it now licenses design for both drug classes. Lundbeck added a second antibody-AI vendor on Dec 10, signing Converge Bio for lead optimization across its biologics pipeline (terms undisclosed) on top of its Cradle work, a sign pharma is spreading design work across several vendors rather than standardising on one. Chugai joined on Dec 14, licensing AI-guided covalent oncology small molecules from Frontier Medicines against several undisclosed targets ($20M upfront, up to $1.026B with milestones and royalties), with Frontier finding the leads and Chugai developing and selling them. GSK moved again on Dec 16, licensing exclusive access to Onyx Bio's longitudinal immune cohort data to train AI models of immune change over time, with joint data generation to follow and no terms disclosed: its third distinct AI-data or AI-design position this quarter after the Cascade consortium and its widened Chai deal, and the first of them bought from a company nine weeks out of stealth. Takeda showed what the other end of these contracts looks like on Dec 17, when Iambic said a second preclinical milestone in their February collaboration released a $4M payment, after $1M earlier in the year, in a deal whose success payments could pass $1.7B: among the clearest public evidence that a 2026 AI discovery pact is paying out on preclinical results rather than on signing alone. Two more joined on Dec 21, both without naming an upfront. Ipsen licensed a preclinical antibody-drug conjugate worldwide from Corellia AI - Champions Oncology's design arm, which builds ADCs from its parent's patient-derived tumour models - against up to $880M in milestones and tiered single-digit royalties, taking over all development from IND-enabling studies on; it is Ipsen's latest preclinical ADC option after Foreseen and Sutro, and the first bought from an AI design platform. MSD signed its second research collaboration with Evaxion, applying the Danish company's AI-Immunology platform to redesign antigens for an undisclosed bacterial pathogen that cannot currently be produced solubly; the first collaboration led to MSD licensing EVX-B3 in 2025 against up to $592M of milestones plus royalties, so this is a repeat customer buying a second look at the same platform. Ipsen's Corellia licence now has a partial price: the upfront and first development milestone come to $45M of the $880M headline, per Champions Oncology's 8-K.",
+        "detail": "Roche signed Chai (Nov 5) to use Chai-3 and its protein-design software across several discovery programs, a month after GSK widened its own Chai deal following lab tests; UCB signed Cradle (Nov 4), joining Bayer, Lundbeck and Hansa as Cradle customers this year, and argenx widened its own Cradle use on Nov 17. GSK joined the Cascade immune-data consortium (Oct 29, now outside the window), and Boehringer went to Microsoft for trial twins. Pierre Fabre's Nov 9 XtalPi collaboration for de novo oncology small molecules has aged out of the window. The two Chinese entries here aged out of the 45-day window on Dec 29 - Hansoh's AilsynBio licence for AI-found oral cyclic peptides (up to RMB317M plus royalties) and Luoxin's non-binding Insilico cooperation in digestive and metabolic disease, both filed Nov 13 - so no Chinese drugmaker now has an AI platform licence inside the window, even though domestic AI-bio rounds keep closing. Venture arms are buying in earlier as well: AbbVie Ventures joined PsiThera's $25M on Nov 10 and took a board seat, backing oral small molecules aimed at immune targets AbbVie now hits with antibodies. Novo Nordisk went downstream on Nov 18, pairing its cardiometabolic trial data with nference's real-world health data and AI for precision-trial design, plus a framework to start new AI-native companies. Merck joined the list on Nov 19, hiring Isomorphic's IsoDDE engine for one oncology small-molecule target on its own data, keeping development and sales in-house. Vertex renewed Genomics' human-genetics target platform on Nov 18 for four more years (up to more than $220M plus royalties), and Astellas added Korea's Bionsight on Nov 19 for an AI-designed autoimmune small molecule. Biogen joined on Nov 30, licensing METiS's AI lipid-nanoparticle design for muscle delivery (about $500M in milestones, tiered royalties), the second big drugmaker on that platform after Lilly. Gilead followed on Dec 2 by widening its Genesis Molecular AI collaboration to five small-molecule targets ($25M upfront, up to $1.3B in milestones), its second step with the same partner after the original three-target deal. At the small end, an unnamed top-15 drugmaker started a paid pilot with BullFrog AI on Dec 2 to rank causal drivers of inflammatory disease, with expansion left to a joint review of the results. Novo Nordisk also built rather than licensed on Dec 2, opening a $250M Waltham facility with an autonomous AI lab and the first Novo Horizon incubator, which will give Boston-area startups lab space and early-stage capital from Q1 2027. Hansa Biopharma, a Swedish enzyme specialist, signed Insilico on Dec 3 to design new therapeutic enzymes for its autoimmune pipeline, with no terms disclosed. Gilead moved again on Dec 8, signing Chai Discovery to use its Chai-3 antibody design models across early research after testing them on targets and epitopes it chose, terms undisclosed; with Genesis six days earlier, it now licenses both small-molecule and antibody design from AI startups rather than building either. AbbVie is also a named customer of Valkai's development agents, which raised more than $250M (disclosed Dec 9) and say they serve half of the top-10 pharma companies. AbbVie then made its own design move on Dec 10, signing Latent Labs for its antibody models and agents plus versions built for AbbVie's exclusive use in immunology, neuroscience and oncology, terms undisclosed; with Iambic (September) for small molecules, it now licenses design for both drug classes. Lundbeck added a second antibody-AI vendor on Dec 10, signing Converge Bio for lead optimization across its biologics pipeline (terms undisclosed) on top of its Cradle work, a sign pharma is spreading design work across several vendors rather than standardising on one. Chugai joined on Dec 14, licensing AI-guided covalent oncology small molecules from Frontier Medicines against several undisclosed targets ($20M upfront, up to $1.026B with milestones and royalties), with Frontier finding the leads and Chugai developing and selling them. GSK moved again on Dec 16, licensing exclusive access to Onyx Bio's longitudinal immune cohort data to train AI models of immune change over time, with joint data generation to follow and no terms disclosed: its third distinct AI-data or AI-design position this quarter after the Cascade consortium and its widened Chai deal, and the first of them bought from a company nine weeks out of stealth. Takeda showed what the other end of these contracts looks like on Dec 17, when Iambic said a second preclinical milestone in their February collaboration released a $4M payment, after $1M earlier in the year, in a deal whose success payments could pass $1.7B: among the clearest public evidence that a 2026 AI discovery pact is paying out on preclinical results rather than on signing alone. Two more joined on Dec 21, both without naming an upfront. Ipsen licensed a preclinical antibody-drug conjugate worldwide from Corellia AI - Champions Oncology's design arm, which builds ADCs from its parent's patient-derived tumour models - against up to $880M in milestones and tiered single-digit royalties, taking over all development from IND-enabling studies on; it is Ipsen's latest preclinical ADC option after Foreseen and Sutro, and the first bought from an AI design platform. MSD signed its second research collaboration with Evaxion, applying the Danish company's AI-Immunology platform to redesign antigens for an undisclosed bacterial pathogen that cannot currently be produced solubly; the first collaboration led to MSD licensing EVX-B3 in 2025 against up to $592M of milestones plus royalties, so this is a repeat customer buying a second look at the same platform. Ipsen's Corellia licence now has a partial price: the upfront and first development milestone come to $45M of the $880M headline, per Champions Oncology's 8-K. Two more December positions surfaced on a wider sweep this run, both unpriced. Johnson & Johnson signed LabGenius's EVA platform on Dec 15 for a multi-year, multi-programme hunt for multispecific T-cell engagers in solid tumours, disclosing no upfront, no milestone ceiling and no targets; six days later it paid Veraxa $35M upfront against about $1.1B for conventionally engineered engagers, so it is buying the format-optimisation problem from an AI platform and the molecules themselves from an antibody shop. Basilea, a Swiss anti-infectives specialist and the smallest pharma name here, in-licensed a preclinical broad-spectrum Gram-negative antibiotic from Oxford Drug Design on Dec 17 for an undisclosed upfront, up to $115M in milestones and tiered royalties, with CARB-X funding the next stage of chemistry - the first AI-design licence in this window from outside oncology, immunology and metabolic disease.",
         "evidence": [
           "2026-12-10-lundbeck-converge-bio",
           "2026-12-10-abbvie-latent-labs",
@@ -210,7 +220,9 @@
           "2026-12-16-gsk-onyx-bio",
           "2026-12-17-iambic-takeda-milestone",
           "2026-12-21-ipsen-corellia-adc",
-          "2026-12-21-msd-evaxion-antigens"
+          "2026-12-21-msd-evaxion-antigens",
+          "2026-12-15-labgenius-jnj",
+          "2026-12-17-basilea-oxford-drug-design"
         ]
       },
       {
@@ -378,14 +390,14 @@
       }
     ],
     "watchlist": [
-      "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
+      "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did - including the two added tonight.",
       "Whether the first closed Western venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has read zero since Christmas, because neither Dec 28 Chinese round disclosed a figure.",
+      "Whether J&J or LabGenius ever name a target, a payment or an option structure, and whether LabGenius - which has not raised publicly since its 2022 Series B - turns two pharma deals in six months into a round.",
+      "Whether CARB-X releases its next tranche to the Oxford Drug Design programme, and whether Basilea's framework with it produces a second in-licence from an AI design shop.",
       "Whether any Chinese drugmaker signs a fresh AI platform licence now that Hansoh-AilsynBio and Luoxin-Insilico have aged out, and whether this time a price is attached.",
-      "Whether Qijia publishes or benchmarks a virtual organ model rather than describing one, and whether any Chinese organoid or organ-chip data company signs a pharma agreement with a disclosed price.",
-      "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M.",
-      "How fast TuneLab's Korean cohort grows after ABL Bio and Dong-A ST, and whether Lilly ever turns membership into option or licence rights, which is when the free trade stops being free."
+      "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M."
     ],
-    "since_last_run": "Nothing qualifying was announced between last night's run and this morning, so no item was added. Two items aged past the 45-day window and were dropped: Hansoh's AilsynBio licence for AI-found oral cyclic peptides (up to RMB317M plus royalties) and Luoxin's non-binding Insilico cooperation, both filed Nov 13. The file goes from 81 items to 79. Because neither was a financing, the window's disclosed closed venture total is unchanged at about $5.69B. Their departure does change one reading of the window: the Chinese pharma side of the 'pharma licenses rather than builds' mover is now empty, even while Chinese AI-bio companies keep raising, so the money and the licensing are running on separate tracks inside China. The headline, summary, first theme and watchlist were rewritten around that, and the pharma mover's Chinese paragraph was replaced with a note that both entries aged out. No prediction resolved or lapsed; all six stand, and the call on pharma-AI upfronts staying under about 5% of headline value lost one supporting example (Hansoh-AilsynBio) to age rather than to evidence. Checked and screened out this run: the ACROBiosystems-bioSeedin 'Design to Deal' AI protein design challenge, a competition with no disclosed prize or deal value; Med-Dao's RMB 80M+ A2 round, reported Dec 15 and already outside this run's news; and the usual trackers, which show nothing after Dec 17 (Fierce's fundraising tracker's newest entry is Airfield Bio on Dec 17, and Cure's AI drug discovery tracker's newest is Pathos AI in October). Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and molecule design raises, lab automation, clinical-trial AI, virtual-cell and genomics AI rounds, the named leaders, Chinese, Korean and Japanese AI-pharma coverage, PharmaShots' Dec 28 weekly, BioWorld's AI tracker and two venture trackers."
+    "since_last_run": "Nothing qualifying was announced between this morning's run and tonight: the Dec 28 Chinese rounds are still the newest deals, and Fierce's fundraising tracker (newest entry Airfield Bio, Dec 17), Biotech Circle's December tracker (newest Dec 23) and the venture digests show nothing after them. Two items were added, both backfill rather than news: J&J's Dec 15 multispecific T-cell engager collaboration with LabGenius, which carries no disclosed terms at all, and Basilea's Dec 17 in-licence of an AI-designed Gram-negative antibiotic from Oxford Drug Design (undisclosed upfront, up to $115M in milestones, tiered royalties, plus $1.5M of CARB-X funding into the programme). Both were signed inside the window and had been missed, which is why the file goes from 79 items to 81 on a night with no new deals. One existing item was updated: the OpenAI Foundation's $200M high-burden-disease grants now itemise UCSF's own $23.4M, three-year TB modelling award, which UCSF disclosed after the original entry. No financing was added, so the window's disclosed closed venture total is unchanged at about $5.69B. The analysis changed in three places: the first theme now reads December as a month of unpriced agreements rather than merely sparse ones, a new theme covers AI design reaching therapeutic areas with no market (Basilea-Oxford Drug Design, Evaxion-MSD), and the pharma mover gained J&J and Basilea. No prediction resolved or lapsed; all six stand, and the call that pharma-AI licences keep upfronts below about 5% of headline value or leave them undisclosed gained two supporting cases, since neither new deal names an upfront. Checked and screened out this run: J&J-Veraxa ($35M upfront, about $1.1B total, Dec 21) because Veraxa's BiTAC platform is antibody engineering with no AI role disclosed in the deal; Genentech-Caris, which dates from December 2025 and is outside the window; King Saud University's genomics-lab tie-up with Alphaiota, with no terms and only a generic AI data role; and three undisclosed Chinese rounds of Dec 24-25 (Vivavision, Aikepai, BioD) with no evidence that AI is core. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and antibody design, lab automation, clinical-trial AI, virtual-cell and foundation-model rounds, the named leaders, Chinese, Korean and Japanese coverage, and the usual venture and deal trackers."
   },
   "items": [
     {
@@ -1022,6 +1034,44 @@
       "first_seen": "2026-12-19T22:05:00+00:00"
     },
     {
+      "id": "2026-12-17-basilea-oxford-drug-design",
+      "date": "2026-12-17",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "Oxford Drug Design",
+      "counterparty": "Basilea Pharmaceutica",
+      "amount_usd": 115000000,
+      "amount_label": "Undisclosed upfront · up to $115M in development and commercial milestones · tiered royalties · plus an initial $1.5M of non-dilutive CARB-X funding to the programme",
+      "round": "Exclusive in-licence of a preclinical broad-spectrum Gram-negative antibiotic programme",
+      "valuation_label": null,
+      "investors": [
+        "Basilea Pharmaceutica",
+        "CARB-X"
+      ],
+      "area": "AI-designed anti-infectives",
+      "summary": "Basilea licensed a preclinical broad-spectrum antibiotic programme aimed at Gram-negative hospital infections from Oxford Drug Design, a UK company that pairs generative design models with chemistry around tRNA synthetases. Basilea pays an undisclosed upfront and up to $115M in development and commercial milestones plus tiered royalties, and takes the programme through lead optimisation towards a clinical candidate; Basilea's chief scientific officer said the series may suit both oral and intravenous dosing. CARB-X is putting an initial $1.5M of non-dilutive money into the early work under a framework agreement with Basilea, with more available against milestones. Oxford Drug Design's own advisers call it the first commercial validation of its platform.",
+      "why_invested": "Stated: Basilea frames this as the first project under its CARB-X framework, meant to pull early antibiotic chemistry towards commercialisation, and CARB-X frames it as a response to drug-resistant Gram-negative infections. Likely also: antibiotics are the one therapeutic area where the economics force a buyer to take programmes very early and very cheaply, so an undisclosed upfront plus a $115M milestone tail is close to a free option - and a grant funder, not the licensee, is paying for the next stage of the chemistry.",
+      "whats_next": "The programme has to reach a nominated clinical candidate before anything else happens, which is what the CARB-X money funds; watch for the target or mechanism being named, for the next CARB-X tranche, and for whether Basilea's framework produces a second in-licence. For Oxford Drug Design, the question is whether a first commercial deal lets it raise or sign in oncology, where its other programmes sit.",
+      "why_it_matters": "The first AI-design licence in this window from outside oncology and metabolic disease lands in antibiotics, and it only works because public money covers the step between a designed series and a candidate.",
+      "links": [
+        {
+          "title": "Basilea (company release via MFN): in-licensing terms, the CARB-X funding and the programme description",
+          "url": "https://mfn.se/all/a/basilea-pharmaceutica/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x-81233d77"
+        },
+        {
+          "title": "RTTNews: the deal summarised, with the $1.5M CARB-X tranche and the $115M milestone ceiling",
+          "url": "https://www.rttnews.com/3723906/basilea-licenses-experimental-antibiotic-program-from-oxford-drug-design-with-carb-x-funding.aspx"
+        },
+        {
+          "title": "Mishcon de Reya (adviser to Oxford Drug Design): generative AI plus tRNA synthetase chemistry, called the platform's first commercial validation",
+          "url": "https://www.mishcon.com/news/mishcon-de-reya-advises-oxford-drug-design-on-licensing-agreement-with-basilea-pharmaceutica"
+        }
+      ],
+      "url": "https://mfn.se/all/a/basilea-pharmaceutica/basilea-announces-in-licensing-of-a-preclinical-program-for-a-novel-broad-spectrum-antibiotic-from-oxford-drug-design-with-related-funding-by-carb-x-81233d77",
+      "source_name": "Basilea (company release)",
+      "first_seen": "2026-12-29T22:05:00+00:00"
+    },
+    {
       "id": "2026-12-17-anthropic-conjectures",
       "date": "2026-12-17",
       "type": "Launch",
@@ -1189,12 +1239,12 @@
       "company": "OpenAI Foundation",
       "counterparty": null,
       "amount_usd": 200000000,
-      "amount_label": "$200M in first high-burden-disease grants (University of Cape Town $77.2M, Northwestern $37.4M, Simprints $18.6M reported; the rest unitemised)",
+      "amount_label": "$200M in first high-burden-disease grants (University of Cape Town $77.2M, Northwestern $37.4M, UCSF $23.4M, Simprints $18.6M reported; the rest unitemised)",
       "round": "Research grant program",
       "valuation_label": null,
       "investors": [],
       "area": "Philanthropic AI-for-health R&D",
-      "summary": "The nonprofit that controls OpenAI announced its first $200M of research grants under a High-Burden Diseases programme, starting with tuberculosis and newborn mortality. Six awards go to academic and nonprofit groups: a University of Cape Town platform with the Africa Health Research Institute for new TB vaccines including AI-designed candidates, a UCSF-led predictive-modelling platform linking TB drug discovery to late-stage development, formulation tools for long-acting injectable TB drugs at the Liverpool School of Tropical Medicine, AI prediction and optimisation across the TB Alliance pipeline, a Northwestern-led study putting wireless sensors and deterioration-prediction algorithms on 11,000 newborns, and offline computer-vision identification and malnutrition screening for 25,000 children through the UK nonprofit Simprints. Reuters reported the three largest cheques; the Foundation's own post itemises none of them.",
+      "summary": "The nonprofit that controls OpenAI announced its first $200M of research grants under a High-Burden Diseases programme, starting with tuberculosis and newborn mortality. Six awards go to academic and nonprofit groups: a University of Cape Town platform with the Africa Health Research Institute for new TB vaccines including AI-designed candidates, a UCSF-led predictive-modelling platform linking TB drug discovery to late-stage development, formulation tools for long-acting injectable TB drugs at the Liverpool School of Tropical Medicine, AI prediction and optimisation across the TB Alliance pipeline, a Northwestern-led study putting wireless sensors and deterioration-prediction algorithms on 11,000 newborns, and offline computer-vision identification and malnutrition screening for 25,000 children through the UK nonprofit Simprints. Reuters reported the three largest cheques and UCSF has since put its own award at $23.4M over three years; the Foundation's own post itemises none of them.",
       "why_invested": "Stated: the Foundation picks diseases that cause more than 500,000 deaths a year or the equivalent burden and where market failure leaves tool development underfunded, and asks what AI makes newly possible in each. Its co-leads frame philanthropy plus frontier AI as the combination that can move diseases commercial R&D will not fund. Likely also: these are problems where model-made predictions can be checked against hard endpoints in populations no drug company is competing for, which buys credibility for AI-for-science claims without the Foundation having to own a pipeline.",
       "whats_next": "The Foundation says more TB and newborn grants follow in 2027 and that it expects to add other high-burden diseases that meet its criteria; there is no formal call, deadline or application portal, only an inbox. Watch which models the funded groups actually use — the announcement names AI generically and no OpenAI model specifically — whether the Cape Town vaccine work publishes AI-designed antigen candidates, and whether the Northwestern newborn algorithms are validated prospectively rather than on retrospective cohorts. Earlier Foundation commitments ($100M for Alzheimer's in April, $125M in September for building and sharing medical research datasets) give a sense of the pace.",
       "why_it_matters": "A second frontier-AI nonprofit is now funding biology at agency scale within a week of the first, and where Anthropic paid labs to test what its agents proposed, OpenAI's foundation is paying for AI-designed tools against diseases with no commercial market at all.",
@@ -1210,6 +1260,10 @@
         {
           "title": "Science (reprinted): the Foundation's emergence as a major biomedical funder and its earlier grants",
           "url": "https://apicciano.commons.gc.cuny.edu/2026/12/18/the-openai-foundation-is-emerging-as-a-major-funder-of-biomedical-research/"
+        },
+        {
+          "title": "UCSF (via EurekAlert): its own $23.4M, three-year TB modelling award under the programme",
+          "url": "https://www.eurekalert.org/news-releases/1155948"
         }
       ],
       "url": "https://openaifoundation.org/news/high-burden-diseases",
@@ -1254,6 +1308,43 @@
       "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/",
       "source_name": "STAT",
       "first_seen": "2026-12-16T14:05:00+00:00"
+    },
+    {
+      "id": "2026-12-15-labgenius-jnj",
+      "date": "2026-12-15",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "LabGenius Therapeutics",
+      "counterparty": "Johnson & Johnson (Janssen Biotech)",
+      "amount_usd": null,
+      "amount_label": "No terms disclosed (multi-year, multi-programme research collaboration; no upfront, milestone ladder or royalty reported)",
+      "round": "Research collaboration: multispecific T-cell engagers for solid tumours",
+      "valuation_label": null,
+      "investors": [
+        "Johnson & Johnson"
+      ],
+      "area": "AI-guided multispecific antibody design",
+      "summary": "London-based LabGenius agreed a multi-year, multi-programme research collaboration with Janssen Biotech, part of Johnson & Johnson, to discover multispecific T-cell engagers against several hard-to-treat solid tumours. LabGenius brings its EVA platform, which pairs machine learning with its own functional wet-lab screening to search antibody design space across format, valency and binding domains at once; J&J brings discovery and clinical development. Neither side disclosed an upfront, milestones, royalties or the tumour targets, and the programmes themselves were not named.",
+      "why_invested": "Stated: solid tumours defeat T-cell engagers through dense tissue, immunosuppressive microenvironments and uneven antigen expression, and the multispecific formats that might get round that have too many design variables - geometry, valency, affinity balance, manufacturability - to optimise by hand, which is the search problem EVA is built for. Likely also: J&J already has one of the largest T-cell engager franchises in oncology and is buying design capacity for the harder solid-tumour half of it without taking on a platform, a pattern it repeated six days later by paying Veraxa $35M upfront for conventionally engineered engagers.",
+      "whats_next": "Nothing measurable has been published, so the things to watch are whether either side ever names a target, a tumour type or a payment, whether LabGenius converts this into an option or licence as it did with LG Chem in June, and whether any candidate from the collaboration reaches an IND-enabling package. LabGenius has not raised publicly since its 2022 Series B, so a round or a second pharma deal would also show what this one is worth to it.",
+      "why_it_matters": "The design problem pharma is paying AI companies to solve in antibodies is shifting from finding a binder to choosing a format, which is the part of biologics engineering that has stayed artisanal longest.",
+      "links": [
+        {
+          "title": "Cooley: LabGenius announces a strategic partnership with Janssen Biotech for solid-tumour T-cell engagers",
+          "url": "https://www.cooley.com/news/coverage/2026/2026-12-15-labgenius-therapeutics-announces-strategic-partnership-to-discover-multispecific-t-cell-engagers-for-solid-tumours"
+        },
+        {
+          "title": "Drug Target Review: what EVA contributes and what the two sides each bring",
+          "url": "https://www.drugtargetreview.com/labgenius-and-jandj-team-up-to-target-solid-tumours-with-ai/2975382.article"
+        },
+        {
+          "title": "Fierce Biotech: J&J's separate $1.1B Veraxa T-cell engager deal six days later, which notes the LabGenius pact",
+          "url": "https://www.fiercebiotech.com/biotech/jj-taps-antibody-biotech-veraxa-11b-deal-develop-differentiated-tces"
+        }
+      ],
+      "url": "https://www.cooley.com/news/coverage/2026/2026-12-15-labgenius-therapeutics-announces-strategic-partnership-to-discover-multispecific-t-cell-engagers-for-solid-tumours",
+      "source_name": "Cooley (deal counsel announcement)",
+      "first_seen": "2026-12-29T22:05:00+00:00"
     },
     {
       "id": "2026-12-15-ibex-proscia-bird",
