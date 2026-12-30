@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T14:10:00+00:00",
-  "run_label": "Morning brief · Dec 30, 2026",
+  "last_updated": "2026-12-30T21:52:00+00:00",
+  "run_label": "Evening brief · Dec 30, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No idea was added or retired. Two were updated against this morning's deals. The binder-metrics audit gained Foundry Bio's Dec 30 round (size undisclosed, Yunqi Capital leading, Baidu Ventures joining), which designs proteins for immune modulation, metabolic health, neuroprotection and tissue regeneration and sells them as consumer products as well as drugs - a channel where computed activity and stability scores pick what gets made and no filing ever forces a public score-versus-measurement comparison. Its three Adaptyv EGFR sources were re-checked: the round-2 repository still holds the 400 selected designs with ODbL data and Apache 2.0 code. The safety-signal benchmark gained the Dec 29 Rundo-Taya agreement, which puts AI into pharmacovigilance and medical writing inside another firm's trials with no accuracy claim and no fee disclosed; its FDA signal listings page was re-checked and the newest quarterly listing is April-June 2026, with the system now named the FDA Adverse Event Monitoring System. Nothing in this run's deals opened an angle the active ideas do not cover - a Chinese design platform selling into consumer longevity and a CRO-to-CRO AI service contract both land inside existing questions - so no new idea was written. Eleven ideas stay active, one above the usual range, so the next run that adds one should retire the weakest first.",
+  "since_last_run": "No changes to the ideas this run. No qualifying deal landed since this morning, so no idea gained evidence and none was added or retired; eleven remain active, one above the usual range, and the next run that adds an idea should retire the weakest first.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
