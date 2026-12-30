@@ -1,20 +1,21 @@
 {
-  "last_updated": "2026-12-29T22:05:00+00:00",
-  "run_label": "Evening brief · Dec 29, 2026",
+  "last_updated": "2026-12-30T14:10:00+00:00",
+  "run_label": "Morning brief · Dec 30, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "Still nothing new since the two Chinese rounds of Dec 28, but this run's sweep caught two qualifying December deals the earlier runs missed - J&J hiring LabGenius's design platform for solid-tumour T-cell engagers on Dec 15, and Basilea in-licensing an AI-designed antibiotic from Oxford Drug Design on Dec 17 - both with no upfront named.",
-    "summary": "Nothing in scope was announced anywhere between this morning's run and tonight, and the trackers still stop at Dec 17. What did change is coverage of the window already recorded: two December agreements turned up on a wider sweep and were added, taking the file from 79 items to 81. Johnson & Johnson signed LabGenius's EVA platform on Dec 15 for multispecific T-cell engagers in solid tumours, with no terms of any kind disclosed, and Basilea licensed a preclinical Gram-negative antibiotic from Oxford Drug Design on Dec 17 against an undisclosed upfront, up to $115M in milestones and tiered royalties, with CARB-X putting in the first $1.5M of the chemistry money. Neither is a financing, so the window's disclosed closed venture total stands at about $5.69B, and it is now twelve days since the last round of disclosed size closed.",
+    "headline": "China supplied the window's only new deals again this morning - a Guangzhou AI protein-design round aimed at consumer longevity and a Tigermed-affiliate AI deal inside another CRO's trials - and neither carries a disclosed figure, leaving eight days since the last Western deal and the year ending on unpriced agreements.",
+    "summary": "Two qualifying deals landed since last night, both Chinese and both without numbers. Foundry Bio, a Guangzhou generative-protein-design company, closed a new round described only as tens of millions of US dollars, led by Yunqi Capital with Baidu Ventures joining, and sells designed proteins into consumer anti-aging products alongside a drug pipeline. On Dec 29 Rundo Pharma agreed to run Taya Tech's AI tools - Tigermed's AI arm - through its own clinical studies across medical writing, operations, data management, pharmacovigilance, quality and translation, with no fee, timeline or performance commitment given. The file goes from 81 items to 83, the window's disclosed closed venture total stands unchanged at about $5.69B, and no round of disclosed size has closed anywhere in it for fourteen days.",
     "themes": [
       {
-        "title": "The Western standstill holds, and the deals it hides are all priceless",
-        "detail": "Formation Bio-Medivir on Dec 22 is still the only Western qualifying deal since Christmas, and the five days since have produced none at all; China's contribution was one day, Dec 28, and nothing followed. The two agreements added tonight were signed inside the quiet stretch rather than after it, and neither names cash: J&J-LabGenius discloses no upfront, no milestone ceiling and no targets, and Basilea-Oxford Drug Design discloses a $115M milestone tail but not what changes hands at signing. December's pattern is therefore not just fewer deals but a month in which almost every agreement is unpriced, and J.P. Morgan week, Jan 11-14, is the first chance to see whether that is seasonal reticence or the new shape of these contracts.",
+        "title": "The standstill is now a Chinese-only stretch, and every deal in it is unpriced",
+        "detail": "Pfizer-HitGen on Dec 23 is still the last Western qualifying deal, and the last Western financing was Terray's $157M Series C on Dec 16. Everything since Christmas has come from China - Qijia and AtomFlow on Dec 28, Rundo-Taya on Dec 29, Foundry Bio this morning - and not one of the four reports a figure beyond a floor or a vague band. The Western agreements that bracket the stretch are no more priced: J&J-LabGenius discloses no upfront, no milestone ceiling and no targets, and Basilea-Oxford Drug Design discloses a $115M milestone tail but not what changes hands at signing. December's pattern is therefore not just fewer deals but a month in which almost every agreement is unpriced, and J.P. Morgan week, Jan 11-14, is the first chance to see whether that is seasonal reticence or the new shape of these contracts.",
         "evidence": [
-          "2026-12-15-labgenius-jnj",
-          "2026-12-17-basilea-oxford-drug-design",
+          "2026-12-30-foundry-bio-round",
+          "2026-12-29-rundo-taya-ai-clinical",
           "2026-12-28-qijia-pre-a",
-          "2026-12-22-formation-bio-medivir",
-          "2026-12-23-pfizer-hitgen"
+          "2026-12-28-atomflow-round",
+          "2026-12-23-pfizer-hitgen",
+          "2026-12-15-labgenius-jnj"
         ]
       },
       {
@@ -65,13 +66,14 @@
       },
       {
         "title": "Buying the layer under the model: data generation and data legibility",
-        "detail": "The window's two newest deals, both from Dec 28, pay for inputs rather than outputs. Qijia sells more than twenty catalogue organoid products and is building virtual organ models on the data it generates, and its lead investor said outright that data quality and phenotype prediction, not models, will be the barrier. AtomFlow sells structure recognition and a molecular language so existing chemistry becomes searchable by models. They sit alongside Xellar's organ-on-chip round, INFevo's virtual-cell Pre-A, Boltz's Excelra licence and the string of undisclosed data-for-access deals - GSK-Onyx Bio, Noetik-Intermountain, both Lilly TuneLab tie-ups - in a window where the data layer keeps attracting money while almost never attracting a disclosed price.",
+        "detail": "The window's newest deals pay for inputs and plumbing rather than for molecules. Qijia sells more than twenty catalogue organoid products and is building virtual organ models on the data it generates, and its lead investor said outright that data quality and phenotype prediction, not models, will be the barrier. AtomFlow sells structure recognition and a molecular language so existing chemistry becomes searchable by models. Foundry Bio's round on Dec 30 funds the wet-lab validation system around its design platform as much as the models, and Rundo-Taya puts AI into the document and monitoring layer of trials someone else is running. They sit alongside Xellar's organ-on-chip round, INFevo's virtual-cell Pre-A, Boltz's Excelra licence and the string of undisclosed data-for-access deals - GSK-Onyx Bio, Noetik-Intermountain, both Lilly TuneLab tie-ups - in a window where the layers under and after the model keep attracting money while almost never attracting a disclosed price.",
         "evidence": [
           "2026-12-28-qijia-pre-a",
           "2026-12-28-atomflow-round",
+          "2026-12-30-foundry-bio-round",
+          "2026-12-29-rundo-taya-ai-clinical",
           "2026-12-15-deepcyte-xellar",
-          "2026-12-16-gsk-onyx-bio",
-          "2026-12-18-noetik-intermountain"
+          "2026-12-16-gsk-onyx-bio"
         ]
       },
       {
@@ -298,9 +300,9 @@
         ]
       },
       {
-        "player": "Chinese venture firms & AI incubators (Qiming, HongShan, Shunwei, Legend, IDG, Haohe, Huagai, XtalPi)",
+        "player": "Chinese venture firms, AI incubators & internet capital (Qiming, HongShan, Shunwei, Legend, IDG, Haohe, Huagai, XtalPi, Yunqi, Baidu Ventures)",
         "kind": "VC",
-        "direction": "Incubating domestic copies of US AI-bio models: virtual cells and agent-run clinical development",
+        "direction": "Incubating domestic copies of US AI-bio models - virtual cells, agent-run clinical development - and now funding design platforms that sell into consumer longevity",
         "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. Their two Nov 9 precedents, Golden Tripod in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C, have aged out of the window. Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab. Haohe Capital extended the pattern into manufacturing on Nov 27, leading Liying Bio's Series A+ of more than RMB 100M for AI protein design tied to cell-free expression and GMP production, with a Shenzhen district state group alongside. Huagai Capital joined late in November, leading a more-than-RMB 100M angel round on Nov 26 for Beijing's GeneSight, with iFlytek Ventures among seven backers, for a virtual-cell model trained on patient-sample rather than cell-line perturbations, making four Chinese virtual-cell rounds in under two weeks. Virtual-cell companies are now also tying up with domestic tool makers: Vitaura (FreeS Fund and Baidu among its backers) signed MGI Tech on Dec 9 to produce perturbation data at scale, terms undisclosed. On Dec 14 Huakong Fund, which also backed INFevo, joined Kangjun, Zero One, Kaitai and Qiji in Baiyao Technology's two latest rounds (amounts undisclosed), the fifth Chinese virtual-cell company to raise in about a month and the third to pair its model with an in-house data lab. XtalPi moved from incubator to exporter on Dec 16, giving Korea's JW Holdings a five-year exclusive on sales of its autonomous lab systems to Korean pharma, battery and materials customers after JW Pharmaceutical twice expanded an installation of its own; no terms were disclosed. Qiming led again on Dec 18, putting more than RMB 100M of seed money into Biowings, the biologics company Shanghai protein-AI firm Tianwu spun out in March, with Yuanhe, Herb Capital, Yirui Star and Futeng joining and Tianwu keeping control — model company upstairs, venture-funded asset company below. Danlu Capital led AtomFlow's round of more than RMB 10M on Dec 28, with Longhua Capital, Future Light and the device maker Lepu Medical joining, for chemistry-reading infrastructure rather than a drug pipeline.",
         "evidence": [
           "2026-11-16-catax-ai-seed",
@@ -313,7 +315,8 @@
           "2026-12-14-baiyao-two-rounds",
           "2026-12-16-xtalpi-jw-holdings",
           "2026-12-18-biowings-seed",
-          "2026-12-28-atomflow-round"
+          "2026-12-28-atomflow-round",
+          "2026-12-30-foundry-bio-round"
         ]
       },
       {
@@ -348,6 +351,16 @@
           "2026-12-23-korea-msit-bio-rd-2027",
           "2026-10-08-isomorphic-series-c-talks",
           "2026-11-16-flagship-uk-origination-lab"
+        ]
+      },
+      {
+        "player": "Chinese CROs & clinical-service firms (Tigermed/Taya Tech, Rundo Pharma, XtalPi)",
+        "kind": "Service providers",
+        "direction": "Pushing AI into drug development through service and distribution contracts rather than priced licences",
+        "detail": "Tigermed's AI arm Taya Tech signed Rundo Pharma on Dec 29 to run its tools inside Rundo's clinical studies - medical writing, operations, data management, pharmacovigilance, quality and translation - with no fee or target disclosed, which buys Taya trial volume and Rundo cheaper document work. XtalPi took the same route to market on Dec 16, handing JW Holdings five-year exclusive distribution of its products in China. In both cases the tool maker reaches customers through someone else's service relationships, and in both cases the price is invisible.",
+        "evidence": [
+          "2026-12-29-rundo-taya-ai-clinical",
+          "2026-12-16-xtalpi-jw-holdings"
         ]
       }
     ],
@@ -390,16 +403,89 @@
       }
     ],
     "watchlist": [
-      "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did - including the two added tonight.",
-      "Whether the first closed Western venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has read zero since Christmas, because neither Dec 28 Chinese round disclosed a figure.",
-      "Whether J&J or LabGenius ever name a target, a payment or an option structure, and whether LabGenius - which has not raised publicly since its 2022 Series B - turns two pharma deals in six months into a round.",
-      "Whether CARB-X releases its next tranche to the Oxford Drug Design programme, and whether Basilea's framework with it produces a second in-licence from an AI design shop.",
-      "Whether any Chinese drugmaker signs a fresh AI platform licence now that Hansoh-AilsynBio and Luoxin-Insilico have aged out, and whether this time a price is attached.",
+      "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
+      "Whether the first closed Western venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has read zero since Christmas, because none of the four Chinese rounds since disclosed a figure.",
+      "Whether Foundry Bio names a round size, a valuation or a first consumer product, and what evidence it publishes for the activity of a designed protein sold as a supplement rather than a drug.",
+      "Whether Rundo or Taya Tech names a pilot study or publishes a cycle-time figure, and whether Tigermed starts selling Taya's tools outside its own group.",
+      "Whether J&J or LabGenius ever name a target, a payment or an option structure, and whether LabGenius turns two pharma deals in six months into a round.",
       "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M."
     ],
-    "since_last_run": "Nothing qualifying was announced between this morning's run and tonight: the Dec 28 Chinese rounds are still the newest deals, and Fierce's fundraising tracker (newest entry Airfield Bio, Dec 17), Biotech Circle's December tracker (newest Dec 23) and the venture digests show nothing after them. Two items were added, both backfill rather than news: J&J's Dec 15 multispecific T-cell engager collaboration with LabGenius, which carries no disclosed terms at all, and Basilea's Dec 17 in-licence of an AI-designed Gram-negative antibiotic from Oxford Drug Design (undisclosed upfront, up to $115M in milestones, tiered royalties, plus $1.5M of CARB-X funding into the programme). Both were signed inside the window and had been missed, which is why the file goes from 79 items to 81 on a night with no new deals. One existing item was updated: the OpenAI Foundation's $200M high-burden-disease grants now itemise UCSF's own $23.4M, three-year TB modelling award, which UCSF disclosed after the original entry. No financing was added, so the window's disclosed closed venture total is unchanged at about $5.69B. The analysis changed in three places: the first theme now reads December as a month of unpriced agreements rather than merely sparse ones, a new theme covers AI design reaching therapeutic areas with no market (Basilea-Oxford Drug Design, Evaxion-MSD), and the pharma mover gained J&J and Basilea. No prediction resolved or lapsed; all six stand, and the call that pharma-AI licences keep upfronts below about 5% of headline value or leave them undisclosed gained two supporting cases, since neither new deal names an upfront. Checked and screened out this run: J&J-Veraxa ($35M upfront, about $1.1B total, Dec 21) because Veraxa's BiTAC platform is antibody engineering with no AI role disclosed in the deal; Genentech-Caris, which dates from December 2025 and is outside the window; King Saud University's genomics-lab tie-up with Alphaiota, with no terms and only a generic AI data role; and three undisclosed Chinese rounds of Dec 24-25 (Vivavision, Aikepai, BioD) with no evidence that AI is core. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and antibody design, lab automation, clinical-trial AI, virtual-cell and foundation-model rounds, the named leaders, Chinese, Korean and Japanese coverage, and the usual venture and deal trackers."
+    "since_last_run": "Two new deals since last night's run, both from China and both unpriced. Foundry Bio (Guangzhou) closed a new round reported as tens of millions of US dollars - no exact size, round name or valuation - led by Yunqi Capital with Baidu Ventures, a healthcare fund, corporate investors and existing shareholders joining; its ProTEUS platform designs proteins for immune modulation, metabolic health, neuroprotection and tissue regeneration and reaches the market through consumer health products as well as drugs. And on Dec 29 Rundo Pharma signed a strategic cooperation agreement with Taya Tech, Tigermed's AI affiliate, to deploy Taya's AI across the clinical research Rundo runs, covering medical writing, clinical operations, data management and statistics, pharmacovigilance, quality management and medical translation, with nothing disclosed about money, pilots or targets. The file moves from 81 items to 83. No existing item changed status, and because neither new deal reports a figure the window's disclosed closed venture total is unchanged at about $5.69B; it is now fourteen days since a round of disclosed size closed. Four consecutive deal days - Dec 28, 29 and 30 - have all been Chinese, and the last Western qualifying deal is still Pfizer-HitGen on Dec 23, with the last Western financing Terray's $157M Series C on Dec 16. The analysis changed in three places: the first theme now reads the standstill as a Chinese-only, all-unpriced stretch rather than a Western pause; the data-layer theme gained the two new deals at its consumer and clinical edges; and a new mover covers Chinese CROs and service firms pushing AI through distribution and service contracts (Rundo-Taya, XtalPi-JW). No prediction resolved or lapsed; all six stand, and the call that buyers of private data and AI services keep leaving prices blank gained two more cases. Checked and screened out this run: Edison Scientific's $70M seed, which is a December 2025 round and outside the window; Dong-A ST's AI-antibody ADC collaboration with Galux, signed Oct 1; Rivercell's $25M virtual-cell launch (Oct 8); Generate Biomedicines' Nasdaq IPO filing (February) and Chai's $400M Series C at $3.8B (July), both long past; and Foundry Bio's earlier XtalPi-led pre-seed, from 2025. Fierce's fundraising tracker still stops at Airfield Bio on Dec 17 and Biotech Circle's December tracker at Dec 23. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein design and biological foundation models, lab automation, clinical-trial AI, the named leaders, Chinese, Korean and Japanese coverage, and the usual venture and deal trackers."
   },
   "items": [
+    {
+      "id": "2026-12-30-foundry-bio-round",
+      "date": "2026-12-30",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "Foundry Bio (Foundry BioSciences, Guangzhou)",
+      "counterparty": "Yunqi Capital (lead)",
+      "amount_usd": null,
+      "amount_label": "Tens of millions of US dollars (千万美元级; exact size, round name and valuation undisclosed)",
+      "round": "New round (not named)",
+      "valuation_label": null,
+      "investors": [
+        "Yunqi Capital",
+        "Baidu Ventures",
+        "An unnamed healthcare-focused fund",
+        "Unnamed corporate investors",
+        "Existing shareholders",
+        "Researchers from several global AI labs (angels)"
+      ],
+      "area": "AI protein design for longevity",
+      "summary": "Foundry Bio, a Guangzhou generative-AI protein design company founded by scientists trained at MIT, Princeton and Harvard, closed a new round reported only as tens of millions of US dollars, led by Yunqi Capital with Baidu Ventures, a healthcare fund, corporate investors and existing shareholders joining. Its ProTEUS platform runs design, wet-lab validation and data feedback as one loop, and it aims the designed proteins at immune modulation, metabolic health, neuroprotection and tissue regeneration, selling through consumer health products as well as a drug pipeline.",
+      "why_invested": "No investor rationale was published. Likely: a design platform with a near-term revenue route. Anti-aging consumer products can be sold while a drug pipeline is still preclinical, which shortens the gap between model output and cash that most AI-design companies have to fund their way across, and Baidu Ventures' presence reads as a bet on the compute-and-model side of a Chinese design platform rather than on any single programme.",
+      "whats_next": "The money goes to platform iteration, building out the experimental validation system and taking several product lines towards commercialisation. Watch for a disclosed round size or valuation, the first named consumer product and what evidence sits behind its claimed activity, and whether any designed protein enters formal preclinical development rather than staying a supplement ingredient.",
+      "why_it_matters": "The first new AI-design round in two days routes protein design into consumer longevity products, where revenue arrives years before a drug would, and it is again reported without a figure.",
+      "links": [
+        {
+          "title": "PEdaily (投资界): new round, lead investor, participants and business lines",
+          "url": "https://news.pedaily.cn/202612/573855.shtml"
+        },
+        {
+          "title": "Longbridge (智通财经): round, ProTEUS platform and use of proceeds",
+          "url": "https://longbridge.com/en/news/310057239"
+        },
+        {
+          "title": "iFastData: Guangzhou generative-AI protein design platform closes a new round",
+          "url": "https://www.ifastdata.com/2026/12/30/%E5%B9%BF%E5%B7%9E%E7%94%9F%E6%88%90%E5%BC%8Fai%E8%9B%8B%E7%99%BD%E8%AE%BE%E8%AE%A1%E5%B9%B3%E5%8F%B0foundry-bio%E5%AE%8C%E6%88%90%E6%96%B0%E4%B8%80%E8%BD%AE%E5%8D%83%E4%B8%87%E7%BE%8E%E5%85%83-2/"
+        }
+      ],
+      "url": "https://news.pedaily.cn/202612/573855.shtml",
+      "source_name": "PEdaily (投资界)",
+      "first_seen": "2026-12-30T14:10:00+00:00"
+    },
+    {
+      "id": "2026-12-29-rundo-taya-ai-clinical",
+      "date": "2026-12-29",
+      "type": "Partnership",
+      "status": "Signed",
+      "company": "Rundo Pharma (润东医药研发(上海))",
+      "counterparty": "Taya Tech (泰雅智研, Tigermed affiliate)",
+      "amount_usd": null,
+      "amount_label": "No terms disclosed (no fee, pilot timeline or performance commitment reported)",
+      "round": "Strategic cooperation agreement",
+      "valuation_label": null,
+      "investors": [],
+      "area": "Clinical-trial AI / CRO workflow",
+      "summary": "Rundo Pharma, a Shanghai clinical research services firm, signed a strategic cooperation agreement with Taya Tech, the AI arm of Chinese CRO Tigermed, to put Taya's AI products into the clinical studies Rundo runs. The stated scope covers medical writing, clinical operations, data management and statistics, pharmacovigilance, quality management and medical translation, plus joint training and staff exchange, with no money, timeline or performance target disclosed.",
+      "why_invested": "Neither side gave a rationale. Likely: Taya needs live trial volume to train and prove its tools, and Rundo needs cheaper document and monitoring work than headcount provides. Routing the tools through another firm's studies gets Tigermed's AI arm distribution it cannot buy, which is the same play XtalPi made in China with its JW Holdings distribution deal this month.",
+      "whats_next": "Watch whether a pilot study is named, whether either side ever publishes a cycle-time or error-rate figure against human work, and whether Tigermed starts selling Taya's tools to CROs outside its own group as a product rather than a partnership.",
+      "why_it_matters": "Clinical-trial AI in China is spreading through service contracts between CROs rather than through licences with prices, so the adoption is visible and the economics are not.",
+      "links": [
+        {
+          "title": "FLCube: scope of the Rundo–Taya Tech agreement and what is not disclosed",
+          "url": "https://flcube.com/rundo-pharma-and-tigermed-affiliate-taya-tech-sign-ai-cooperation-across-clinical-services/"
+        },
+        {
+          "title": "24TopNews: Rundo and Tigermed's Taya Tech sign a strategic cooperation agreement",
+          "url": "https://24topnews.com/news/4030d6f2-3ced-48c0-af24-c84571edcfd4"
+        }
+      ],
+      "url": "https://flcube.com/rundo-pharma-and-tigermed-affiliate-taya-tech-sign-ai-cooperation-across-clinical-services/",
+      "source_name": "FLCube",
+      "first_seen": "2026-12-30T14:10:00+00:00"
+    },
     {
       "id": "2026-12-28-qijia-pre-a",
       "date": "2026-12-28",
