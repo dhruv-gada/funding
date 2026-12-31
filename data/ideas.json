@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30T21:52:00+00:00",
-  "run_label": "Evening brief · Dec 30, 2026",
+  "last_updated": "2026-12-31T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 31, 2026",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "No changes to the ideas this run. No qualifying deal landed since this morning, so no idea gained evidence and none was added or retired; eleven remain active, one above the usual range, and the next run that adds an idea should retire the weakest first.",
+  "since_last_run": "No changes to the ideas this run. The only new deal, Peptidus's $1.5M seed for AI-designed veterinary peptides, is too small and too far from any current idea's question to count as evidence for one, and on its own it does not open an angle worth a new idea - an antimicrobial-peptide benchmark would need a second deal or a large one behind it. Eleven ideas stay active, one above the usual range, so the next run that adds an idea should retire the weakest first.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",

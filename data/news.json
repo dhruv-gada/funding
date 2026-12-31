@@ -1,15 +1,16 @@
 {
-  "last_updated": "2026-12-30T21:52:00+00:00",
-  "run_label": "Evening brief · Dec 30, 2026",
+  "last_updated": "2026-12-31T13:55:00+00:00",
+  "run_label": "Morning brief · Dec 31, 2026",
   "window_days": 45,
   "analysis": {
-    "headline": "The year's last full trading day brought no qualifying deal, so the window closes 2026 on four unpriced Chinese agreements in a row and an eight-day gap since the last Western one, with J.P. Morgan week (Jan 11-14) now the first real test of whether December's blank terms were seasonal.",
-    "summary": "Nothing qualifying landed between the morning and evening runs. The window holds 83 items; its disclosed closed venture total stands at about $5.69B, the last round of disclosed size closed fourteen days ago (Terray's $157M Series C on Dec 16), and the dashboard's seven-day venture counter reads zero because the three rounds in that span - Foundry Bio, Qijia and AtomFlow - gave only bands or floors. The latest priced pharma deal is still Pfizer-HitGen on Dec 23, which publishes a per-programme milestone ceiling above $250M and no upfront.",
+    "headline": "The year ends with the deal flow at a standstill in the West - eight days since the last qualifying Western deal and fifteen since the last round of disclosed size - and the only new item on the last day of 2026 is a $1.5M Brazilian seed for AI-designed veterinary peptides, a reminder that the cheap end of the field keeps moving while the priced end waits for J.P. Morgan week.",
+    "summary": "The one new qualifying deal since yesterday is Peptidus, a Brazilian designer of therapeutic peptides for animal health, which closed $1.5M on Dec 28 from SP Ventures, The Ganesha Lab, Air Capital and Emerge with no lead named; it was screened out of two earlier runs because no primary or outlet page could be opened to confirm it, and NeoFeed's Dec 28 report now does. The window holds 84 items and about $5.69B of disclosed closed venture money. Pfizer-HitGen on Dec 23 is still the last Western qualifying deal, Terray's $157M Series C on Dec 16 the last financing of disclosed size, and the dashboard's seven-day venture counter reads $1.5M, because the four Chinese rounds since Christmas published only floors and bands.",
     "themes": [
       {
-        "title": "The standstill is now a Chinese-only stretch, and every deal in it is unpriced",
-        "detail": "Pfizer-HitGen on Dec 23 is still the last Western qualifying deal, and the last Western financing was Terray's $157M Series C on Dec 16. Everything since Christmas has come from China - Qijia and AtomFlow on Dec 28, Rundo-Taya on Dec 29, Foundry Bio this morning - and not one of the four reports a figure beyond a floor or a vague band. The Western agreements that bracket the stretch are no more priced: J&J-LabGenius discloses no upfront, no milestone ceiling and no targets, and Basilea-Oxford Drug Design discloses a $115M milestone tail but not what changes hands at signing. December's pattern is therefore not just fewer deals but a month in which almost every agreement is unpriced, and J.P. Morgan week, Jan 11-14, is the first chance to see whether that is seasonal reticence or the new shape of these contracts.",
+        "title": "December's deals are almost all unpriced, and the one new number is the smallest in the window",
+        "detail": "Nine of the last ten qualifying items give no figure at all or only a floor: Qijia and AtomFlow on Dec 28, Rundo-Taya on Dec 29 and Foundry Bio on Dec 30 from China, and before them Pfizer-HitGen with a per-programme milestone ceiling and no upfront, Dong-A ST's TuneLab entry, Lilly-Edison, Noetik-Intermountain and J&J-LabGenius with nothing disclosed on either side. The exception arriving on the last day of the year is Peptidus at $1.5M, which is both fully disclosed and about a hundredth the size of the window's median financing. A month in which the only clear numbers come from the smallest deals tells you less about valuations than about who is willing to publish terms; J.P. Morgan week, Jan 11-14, is the first chance to see whether the silence was seasonal.",
         "evidence": [
+          "2026-12-28-peptidus-seed",
           "2026-12-30-foundry-bio-round",
           "2026-12-29-rundo-taya-ai-clinical",
           "2026-12-28-qijia-pre-a",
@@ -78,8 +79,9 @@
       },
       {
         "title": "AI design reaches the therapeutic areas nobody funds",
-        "detail": "Almost every AI-design licence in this window sits in oncology, immunology or metabolic disease, where a milestone ladder is worth something. Basilea-Oxford Drug Design breaks that on Dec 17 with a Gram-negative antibiotic, and it shows what the economics look like outside the paying areas: an undisclosed upfront, a $115M ceiling that is small by this window's standards, and a non-profit funder, CARB-X, paying the $1.5M that carries the designed series towards a candidate. Evaxion-MSD on Dec 21 is the same shape in vaccines, where the stated job is making a known antigen manufacturable and the company says the deal does not move its runway. Where there is no market, AI design is being bought as a cheap option and the public purse funds the next experiment.",
+        "detail": "Almost every AI-design licence in this window sits in oncology, immunology or metabolic disease, where a milestone ladder is worth something. Basilea-Oxford Drug Design breaks that on Dec 17 with a Gram-negative antibiotic, and it shows what the economics look like outside the paying areas: an undisclosed upfront, a $115M ceiling that is small by this window's standards, and a non-profit funder, CARB-X, paying the $1.5M that carries the designed series towards a candidate. Evaxion-MSD on Dec 21 is the same shape in vaccines, where the stated job is making a known antigen manufacturable and the company says the deal does not move its runway. Where there is no market, AI design is being bought as a cheap option and the public purse funds the next experiment. Peptidus's $1.5M seed on Dec 28 is the same economics one rung further out: AI-designed antimicrobial peptides for bovine mastitis and canine weight control, funded at a size pharma would not notice and monetised, by the company's own account, through licence fees of $500K to $4M an asset and royalties of 4 to 7 per cent rather than any milestone ladder. Where there is no paying indication, the design work still happens - it just happens on a seed round.",
         "evidence": [
+          "2026-12-28-peptidus-seed",
           "2026-12-17-basilea-oxford-drug-design",
           "2026-12-21-msd-evaxion-antigens",
           "2026-12-16-openai-foundation-high-burden",
@@ -404,13 +406,13 @@
     ],
     "watchlist": [
       "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
-      "Whether the first closed Western venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has read zero since Christmas, because none of the four Chinese rounds since disclosed a figure.",
+      "Whether the first closed Western venture round in three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has been carried since Christmas by a single $1.5M seed, because none of the four Chinese rounds in that span disclosed a figure.",
+      "Whether Peptidus names an animal health licensee or publishes proof-of-concept data on the mastitis antimicrobial, which is the test of whether veterinary licensing can fund a design platform.",
       "Whether Foundry Bio names a round size, a valuation or a first consumer product, and what evidence it publishes for the activity of a designed protein sold as a supplement rather than a drug.",
-      "Whether Rundo or Taya Tech names a pilot study or publishes a cycle-time figure, and whether Tigermed starts selling Taya's tools outside its own group.",
       "Whether J&J or LabGenius ever name a target, a payment or an option structure, and whether LabGenius turns two pharma deals in six months into a round.",
       "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M."
     ],
-    "since_last_run": "Quiet evening: no new qualifying deal since this morning's run, no existing item changed status, and nothing aged out of the 45-day window (its floor is Nov 15). The analysis is unchanged apart from the headline and summary, which now frame the window as closing the year on the Chinese, all-unpriced stretch (Qijia and AtomFlow Dec 28, Rundo-Taya Dec 29, Foundry Bio Dec 30). No prediction resolved or lapsed; all six stand. Checked and screened out this run: Archean Sciences' $4.3M pre-seed (Dec 30) for brain-on-chip neural cultures used to test drug effects, because its own coverage describes no AI or machine-learning component; a reported $1.5M seed for Peptidus, a Brazilian company designing animal-health peptides with AI, which only an aggregator headline carried and no primary or outlet page could be opened to confirm - it will be added if a source appears; Mayo Clinic's undisclosed equity stake and collaboration with Synkrino Development (Dec 28), an asset-development company whose release mentions no AI; MicroPure Genomics' $1M round for automated genomics sample prep, which shows no AI angle; and Genentech-Caris and Accipiter Bio's seed top-up, both long past. Fierce's fundraising tracker still stops at Dec 17 and its biotech news feed at Dec 23. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein design and biological foundation models, lab automation, clinical-trial AI, the named leaders, and Chinese, Korean and Japanese coverage."
+    "since_last_run": "One new item, and it is the last run of the year: Peptidus Biotech's $1.5M seed, closed Dec 28 and reported by NeoFeed that day, from SP Ventures, The Ganesha Lab, Air Capital and Emerge, for AI-designed peptides licensed into animal health. The Dec 29 and Dec 30 runs both flagged this round as unconfirmable, because only an aggregator headline carried it; the NeoFeed report and a Descubre.vc summary now give the investors, founders, pipeline and licensing terms, so it goes in dated to the announcement. Nothing else changed: no existing item changed status, and nothing aged out of the 45-day window, whose floor moved to Nov 16 with the oldest items (Infevo, Flagship's UK origination lab, CataX AI) sitting exactly on it. No prediction resolved or lapsed; all six stand, and the call on undisclosed pharma data deals is untouched by a venture seed. Checked and screened out this run: Airfield Bio's $285M Series A (Dec 17), a J&J-backed COPD bispecific developer whose coverage describes in-licensed China-origin biology and no AI or machine-learning component; Moda Biotech's RMB 80M+ A2 round (Dec 9), which XtalPi incubated but whose own coverage describes immunometabolism target biology and a multi-omics patient-sample platform with no AI method named; Korea's 388.6 billion won of new health funds (Dec 31), which fund vaccines and Phase 3 trials with no AI allocation; and DataMEDS AI's purchase of Todos Medical's TBIA blood-test assets, a listed-shell restructuring rather than a bio x AI deal. Fierce's fundraising tracker still stops at Dec 17. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and antibody design, biological foundation models, lab automation, clinical-trial AI, the named leaders, and Chinese, Korean, Japanese and Latin American coverage."
   },
   "items": [
     {
@@ -3580,6 +3582,42 @@
       "url": "https://technode.com/2026/11/16/catax-ai-raises-rmb-40-million-to-bring-ai-agents-into-clinical-drug-development/",
       "source_name": "TechNode",
       "first_seen": "2026-11-16T21:54:00+00:00"
+    },
+    {
+      "id": "2026-12-28-peptidus-seed",
+      "date": "2026-12-28",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "Peptidus Biotech",
+      "counterparty": null,
+      "amount_usd": 1500000,
+      "amount_label": "$1.5M seed (no lead named; Emerge also helped structure the company)",
+      "round": "Seed",
+      "valuation_label": null,
+      "investors": [
+        "SP Ventures",
+        "The Ganesha Lab",
+        "Air Capital",
+        "Emerge"
+      ],
+      "area": "Peptide design for animal health",
+      "summary": "Peptidus, a Brazilian company founded by Bernardo Petriz and Octavio Franco, closed a $1.5M seed round from SP Ventures, the Chilean accelerator The Ganesha Lab and the Argentine fund Air Capital, with the consultancy Emerge both participating and having helped set the company up. It designs therapeutic peptides with an AI platform and licenses them to animal health companies rather than developing them itself; the lead asset is an antimicrobial for bovine mastitis meant to clear the infection without leaving residues in milk, followed by a wound-healing peptide with antibacterial action, and earlier-stage candidates for canine weight control and respiratory infection.",
+      "why_invested": "The investors' stated case, as reported, is that deep tech in Brazil is underfunded because its development cycles outlast most local funds, and that Peptidus is the commercial form of its founders' academic work on antimicrobial peptides. Likely: animal health is the cheapest place to test whether a peptide design platform works at all, because a bovine mastitis product needs a residue-free kill rather than a human safety package, and the company's own route to money is licence fees reported at $500K to $4M an asset plus royalties of 4 to 7 per cent of gross sales, which pays back a seed round at a scale no human therapeutic would.",
+      "whats_next": "Watch for proof-of-concept data on the mastitis antimicrobial and the wound-healing asset, which is what the round is meant to fund, and then for the first named animal health licensee - the business only works if a large veterinary company pays the upfront. The claim worth checking is residue-free clearance in milk, since that is the whole commercial argument against existing antibiotic treatment, and the company's projection of $3B of cumulative revenue through 2040 is its own forecast with nothing yet licensed.",
+      "why_it_matters": "AI peptide design is cheap enough now that a $1.5M seed in Latin America can aim at a real indication, and it is reaching veterinary medicine, where no milestone ladder of the kind pharma pays exists and the money has to come from modest upfronts and royalties instead.",
+      "links": [
+        {
+          "title": "NeoFeed: the round, investors, founders, pipeline and licensing economics",
+          "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/"
+        },
+        {
+          "title": "Descubre.vc: round summary and use of proceeds",
+          "url": "https://www.descubre.vc/en/news/peptidus-raises-usd-1-5-million-in-seed-funding-for-animal-health-2026-12-29"
+        }
+      ],
+      "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/",
+      "source_name": "NeoFeed",
+      "first_seen": "2026-12-31T13:55:00+00:00"
     }
   ]
 }

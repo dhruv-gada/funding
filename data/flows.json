@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T21:52:00+00:00",
+  "last_updated": "2026-12-31T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -5930,6 +5930,44 @@
       "url": "https://flcube.com/rundo-pharma-and-tigermed-affiliate-taya-tech-sign-ai-cooperation-across-clinical-services/",
       "source_name": "FLCube",
       "note": "AI deployed across medical writing, clinical operations, data management, pharmacovigilance, quality and translation in Rundo's studies. No fee, pilot timeline or performance commitment reported, so both amounts are null."
+    },
+    {
+      "id": "v-peptidus",
+      "date": "2026-12-28",
+      "type": "Venture",
+      "company": "Peptidus Biotech",
+      "sector": "Small molecule & peptide design",
+      "round": "Seed",
+      "cash_usd": 1500000,
+      "headline_usd": 1500000,
+      "amount_label": "$1.5M seed",
+      "payers": [
+        {
+          "name": "Lead not named",
+          "kind": "Undisclosed"
+        }
+      ],
+      "participants": [
+        {
+          "name": "SP Ventures",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "The Ganesha Lab",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Air Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Emerge",
+          "kind": "Venture capital"
+        }
+      ],
+      "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/",
+      "source_name": "NeoFeed",
+      "note": "AI-designed peptides licensed to animal health companies; lead asset an antimicrobial for bovine mastitis. No lead investor named; Emerge is a consultancy that helped structure the company as well as investing."
     }
   ]
 }
