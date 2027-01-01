@@ -1,27 +1,26 @@
 {
-  "last_updated": "2026-12-31T22:10:00+00:00",
-  "run_label": "Evening brief · Dec 31, 2026",
+  "last_updated": "2027-01-01T13:55:00+00:00",
+  "run_label": "Morning brief · Jan 1, 2027",
   "window_days": 45,
   "analysis": {
-    "headline": "2026 closes with no new qualifying bio x AI deal in the final session - nine days since the last Western one and fifteen since the last financing of disclosed size - leaving the dashboard's seven-day venture counter at a single $1.5M Brazilian seed as the field waits for J.P. Morgan week.",
-    "summary": "Nothing qualifying was announced between this morning's run and the close of the year: the searches turned up only a Polish DNA-damage imaging round, a re-reported Chinese angel round from October and a listed-shell diagnostics purchase, all screened out. The window ends the year with 84 items and about $5.69B of disclosed closed venture money, with Peptidus's $1.5M seed of Dec 28 the only financing of any disclosed size in the last two weeks, Pfizer-HitGen on Dec 23 the last Western qualifying deal and Terray's $157M Series C on Dec 16 the last round of real size. J.P. Morgan week, Jan 11-14, is the first test of whether December's silence was seasonal or structural.",
+    "headline": "2027 opens on an empty desk: no qualifying bio x AI deal was announced over the new year, leaving the last Western one nine days back at Pfizer-HitGen and the last financing of real size sixteen days back at Terray, while the only change to the window this run is a backfill - Latvia's Cellbox Labs, approved in late November for up to EUR 6.5M of EU grant-and-equity money to put a model in charge of its organ-on-chip experiments.",
+    "summary": "Nothing qualifying was announced between yesterday evening's run and this morning: the searches turned up a $2.3M Oxford pre-seed for structuring hospital notes, a listed-shell defence robotics extension and a CD20/CD3 antibody licence with no AI component, all screened out. The window now holds 82 items and about $5.69B of disclosed closed venture money, after three items dated Nov 16 aged out and one was added: Cellbox Labs' EIC Accelerator award of Nov 25, a EUR 2.5M grant plus up to EUR 4M of equity for a closed-loop organ-on-chip platform. The seven-day venture counter is still carried by Peptidus's $1.5M Brazilian seed of Dec 28, and J.P. Morgan week, Jan 11-14, is the first real test of whether December's silence was the holidays or the state of the market.",
     "themes": [
       {
-        "title": "December's deals are almost all unpriced, and the year ends with the smallest number of all",
-        "detail": "Nine of the last ten qualifying items give no figure at all or only a floor: Qijia and AtomFlow on Dec 28, Rundo-Taya on Dec 29 and Foundry Bio on Dec 30 from China, and before them Pfizer-HitGen with a per-programme milestone ceiling and no upfront, Dong-A ST's TuneLab entry, Lilly-Edison, Noetik-Intermountain and J&J-LabGenius with nothing disclosed on either side. The exception is Peptidus at $1.5M, both fully disclosed and about a hundredth the size of the window's median financing, and it still stands alone three days later. A month whose only clear numbers come from its smallest deals says less about valuations than about who is willing to publish terms; J.P. Morgan week, Jan 11-14, is the first chance to see whether that was a holiday effect.",
+        "title": "The turn of the year passed without a deal, and December's were almost all unpriced",
+        "detail": "Four days have gone by since the last financing with any disclosed figure, Peptidus's $1.5M seed of Dec 28, and sixteen since the last round of real size, Terray's $157M Series C. The intervening items publish nothing: Qijia and AtomFlow on Dec 28, Rundo-Taya on Dec 29, Foundry Bio on Dec 30, and before them Pfizer-HitGen with a per-programme milestone ceiling and no upfront, Dong-A ST's free TuneLab entry and J&J-LabGenius with nothing disclosed on either side. Peptidus remains the oddity: fully disclosed, and about a hundredth of the window's median financing. A month whose only clear numbers come from its smallest deals says less about valuations than about who is willing to publish terms, and January is where that gets tested.",
         "evidence": [
           "2026-12-28-peptidus-seed",
           "2026-12-30-foundry-bio-round",
           "2026-12-29-rundo-taya-ai-clinical",
           "2026-12-28-qijia-pre-a",
-          "2026-12-28-atomflow-round",
           "2026-12-23-pfizer-hitgen",
-          "2026-12-15-labgenius-jnj"
+          "2026-12-16-terray-series-c"
         ]
       },
       {
-        "title": "The disclosed cash is still moving the wrong way down the chain",
-        "detail": "Formation Bio is an AI-native developer and it published a real number: $30M at signing for MIV-711, about 7.5% of the $397.5M headline, drawn from the $600M fund it raised in October to buy 10-15 clinical programmes. Isomorphic did the same five days earlier, paying Captor $12M upfront with research costs covered. On the pharma side of the same stretch only Chugai-Frontier ($20M of $1.026B) and Gilead-Genesis ($25M of $1.3B) put a firm figure on money changing hands now; Pfizer's HitGen collaboration publishes a per-programme ceiling above $250M and no upfront at all, and Champions Oncology's 8-K narrows Ipsen-Corellia only to $45M for the upfront and first development milestone together, about 5% of the $880M headline. With no new deal in five days, that asymmetry is simply the standing state of the window, and J.P. Morgan week is the first chance to test it.",
+        "title": "The disclosed cash still moves down the chain, not up it",
+        "detail": "The two deals in this window that name a real sum at signing both run the unexpected way: Formation Bio paid Medivir $30M for MIV-711, about 7.5% of a $397.5M headline, and Isomorphic paid Captor $12M in two tranches and covers the joint research costs. On the pharma side only Chugai-Frontier ($20M of $1.026B) and Gilead-Genesis ($25M of $1.3B) put a firm figure on money changing hands now; Ipsen-Corellia's 8-K narrows the upfront and first milestone together to $45M of $880M, and Pfizer-HitGen publishes a ceiling above $250M a programme and no upfront at all. With no new deal over the new year, that asymmetry is simply the standing state of the window: AI companies buying assets pay cash, pharma buying AI design pays mostly in milestones.",
         "evidence": [
           "2026-12-22-formation-bio-medivir",
           "2026-12-17-captor-isomorphic",
@@ -32,60 +31,26 @@
         ]
       },
       {
-        "title": "Models in exchange for data is now a standing channel, not a one-off",
-        "detail": "Lilly signed two Korean developers into TuneLab in sixteen days - ABL Bio on Dec 9 and Dong-A ST on Dec 24 - and pays neither. Both hand proprietary research data to models Lilly owns and controls, under federated training on NVIDIA FLARE that keeps raw results and structures in-house, and both frame the point as killing weak candidates before the bench work; Dong-A ST's stated focus is ADME, toxicity and PK prediction, with no performance figures given. Alongside them sit the data agreements since Dec 10 that disclosed no price whatsoever - GSK-Onyx Bio, Noetik-Intermountain, Partex-OPTIMAM among them. Holders of training data are being paid in access, tooling or nothing, while the deals that still carry cash are the ones where a molecule changes hands.",
+        "title": "The money keeps landing on the layer under the model: data generation and the loop that makes it",
+        "detail": "This run's only addition is the clearest statement of it yet. Cellbox Labs builds organ-on-chip hardware, and the EUR 6.5M it was approved for buys not more chips but sensors, microscopy and a model that reads each run and sets the next one - the chip as a data factory rather than an assay. It joins Qijia selling catalogue organoids while its lead investor says phenotype prediction rather than models is the barrier, AtomFlow making existing chemistry machine-readable, Foundry Bio funding the wet-lab validation system around its design platform, and Xellar's organ-chip round. Almost none of them disclose a price, which makes the layer hard to size even as it keeps attracting money.",
         "evidence": [
-          "2026-12-24-dong-a-st-lilly-tunelab",
-          "2026-12-09-abl-bio-lilly-tunelab",
-          "2026-12-16-gsk-onyx-bio",
-          "2026-12-18-noetik-intermountain",
-          "2026-12-10-partex-optimam",
-          "2026-12-22-formation-bio-medivir"
-        ]
-      },
-      {
-        "title": "States are funding the shared layer, and starting to fund the loop",
-        "detail": "Three governments moved inside three weeks and none bought equity. The UK's £34.5M Mission One award (Dec 17) pays for open datasets, models and tools towards a 100-day preclinical target. Seoul's 2027 plan (Dec 23) is larger and aimed further down the pipeline: 873.6 billion won in all, up about 15%, including 16 billion won each for an AI-autonomous-experiment drug hub and an AI precision medicine hub, 10 billion won for a cancer immunity foundation model and 57.8 billion won for a new AI bio-data programme with an antibody-focused data centre. That is public money pointed at the design-test-retrain loop rather than at datasets alone, and it reads as a reply to Korean pharma renting foreign models for nothing - which is what ABL Bio and Dong-A ST just did.",
-        "evidence": [
-          "2026-12-23-korea-msit-bio-rd-2027",
-          "2026-12-17-uk-mission-one",
-          "2026-12-24-dong-a-st-lilly-tunelab",
-          "2026-12-16-openai-foundation-high-burden",
-          "2026-12-17-anthropic-conjectures"
-        ]
-      },
-      {
-        "title": "Frontier models move into the regulatory paperwork",
-        "detail": "Enveda's Dec 18 disclosure is the first public case of an IND clearing the FDA whose Investigator's Brochure and Module 2 summaries were drafted by a frontier model, with Enveda's own teams reviewing and finding a single unit-conversion error. It sits on a window already full of money for the post-discovery layer: Valkai's more than $250M for agents that run dossiers, pharmacovigilance and trial design, Tacit Labs' $48M for testing where frontier models fail at development steps, and Harbor's $3.4M seed for agents doing trial source-data verification. Formation Bio is the same wager from the asset side, and it will be settled by a trial start date rather than a model card.",
-        "evidence": [
-          "2026-12-18-enveda-ai-ind",
-          "2026-12-09-valkai-series-c",
-          "2026-12-10-tacit-labs-series-a",
-          "2026-12-14-harbor-seed",
-          "2026-12-22-formation-bio-medivir"
-        ]
-      },
-      {
-        "title": "Buying the layer under the model: data generation and data legibility",
-        "detail": "The window's newest deals pay for inputs and plumbing rather than for molecules. Qijia sells more than twenty catalogue organoid products and is building virtual organ models on the data it generates, and its lead investor said outright that data quality and phenotype prediction, not models, will be the barrier. AtomFlow sells structure recognition and a molecular language so existing chemistry becomes searchable by models. Foundry Bio's round on Dec 30 funds the wet-lab validation system around its design platform as much as the models, and Rundo-Taya puts AI into the document and monitoring layer of trials someone else is running. They sit alongside Xellar's organ-on-chip round, INFevo's virtual-cell Pre-A, Boltz's Excelra licence and the string of undisclosed data-for-access deals - GSK-Onyx Bio, Noetik-Intermountain, both Lilly TuneLab tie-ups - in a window where the layers under and after the model keep attracting money while almost never attracting a disclosed price.",
-        "evidence": [
+          "2026-11-25-cellbox-labs-eic",
           "2026-12-28-qijia-pre-a",
           "2026-12-28-atomflow-round",
           "2026-12-30-foundry-bio-round",
-          "2026-12-29-rundo-taya-ai-clinical",
-          "2026-12-15-deepcyte-xellar",
-          "2026-12-16-gsk-onyx-bio"
+          "2026-11-18-xellar-strategic-round",
+          "2026-12-15-deepcyte-xellar"
         ]
       },
       {
-        "title": "AI design reaches the therapeutic areas nobody funds",
-        "detail": "Almost every AI-design licence in this window sits in oncology, immunology or metabolic disease, where a milestone ladder is worth something. Basilea-Oxford Drug Design breaks that on Dec 17 with a Gram-negative antibiotic, and it shows what the economics look like outside the paying areas: an undisclosed upfront, a $115M ceiling that is small by this window's standards, and a non-profit funder, CARB-X, paying the $1.5M that carries the designed series towards a candidate. Evaxion-MSD on Dec 21 is the same shape in vaccines, where the stated job is making a known antigen manufacturable and the company says the deal does not move its runway. Where there is no market, AI design is being bought as a cheap option and the public purse funds the next experiment. Peptidus's $1.5M seed on Dec 28 is the same economics one rung further out: AI-designed antimicrobial peptides for bovine mastitis and canine weight control, funded at a size pharma would not notice and monetised, by the company's own account, through licence fees of $500K to $4M an asset and royalties of 4 to 7 per cent rather than any milestone ladder. Where there is no paying indication, the design work still happens - it just happens on a seed round.",
+        "title": "Public money is buying the shared layer, and now in places with no champion to back",
+        "detail": "Four public funders have moved in six weeks and not one bought a stake in a frontier model. The UK's GBP 34.5M Mission One award pays for open datasets, models and tools towards a 100-day preclinical target. Seoul's 2027 plan puts 42.0 billion won into AI-bio hubs and a cancer foundation model and 57.8 billion won into bio data, aimed at the design-test-retrain loop rather than datasets alone. Brussels' contribution is the smallest and the most revealing: EUR 2.5M of grant with EUR 4M of equity behind it, to a Latvian instrument maker, inside a European push for alternatives to animal testing. Where a state has no AI-drug champion to fund, it funds the experiment that feeds one.",
         "evidence": [
-          "2026-12-28-peptidus-seed",
-          "2026-12-17-basilea-oxford-drug-design",
-          "2026-12-21-msd-evaxion-antigens",
+          "2026-12-17-uk-mission-one",
+          "2026-12-23-korea-msit-bio-rd-2027",
+          "2026-11-25-cellbox-labs-eic",
           "2026-12-16-openai-foundation-high-burden",
-          "2026-12-17-uk-mission-one"
+          "2026-12-17-anthropic-conjectures"
         ]
       }
     ],
@@ -230,23 +195,13 @@
         ]
       },
       {
-        "player": "AI-native developers buying other people's drugs (Formation Bio, Isomorphic Labs, CataX AI)",
+        "player": "AI-native developers buying other people's drugs (Formation Bio, Isomorphic Labs)",
         "kind": "AI biotech",
         "direction": "Paying cash for shelved or stalled clinical assets and chemistry, rather than waiting to be paid for design work",
         "detail": "Formation Bio put $30M at signing into Medivir's MIV-711 on Dec 22 - up to $397.5M with milestones, plus royalties and half of any priority review voucher proceeds - and parked it in a new subsidiary, Greenpoint Bio, funded from the $600M development fund it raised in October against a target of 10-15 programmes. Isomorphic paid Captor $12M upfront with research costs covered on Dec 17. Qiming's November seed for CataX AI funds the same model in Shanghai at a tenth of the size. These are the only firm upfronts in the window outside Chugai-Frontier and Gilead-Genesis, and all of them run from an AI company to a conventional biotech: the capital is flowing from the companies with models to the companies with molecules.",
         "evidence": [
           "2026-12-22-formation-bio-medivir",
-          "2026-12-17-captor-isomorphic",
-          "2026-11-16-catax-ai-seed"
-        ]
-      },
-      {
-        "player": "Flagship Pioneering",
-        "kind": "VC",
-        "direction": "Merging its US AI platforms into fewer pipeline companies and exporting its company factory to the UK for its patient data",
-        "detail": "Flagship merged Cellarity, Etiome and Empress (together $374M raised) into Etcelera with no new capital disclosed (Oct 29, now outside the window), spun Cellarity's sickle cell drug into its own company, and is lining up a big-pharma alliance for the combined platform. On Nov 16 it committed an initial £100M (~$132M) to its first origination lab outside Massachusetts, in London, to build AI-native biotechs around NHS data with partners including UK Biobank, the Crick and the MHRA, and hopes to draw £500M or more from others. On Nov 11 it also merged Valo Health and Montai Therapeutics under the Valo name and CEO Brian Alexander, combining causal-biology AI with Montai's chemistry platform around a Phase 1 ulcerative colitis drug; no terms or new money were disclosed.",
-        "evidence": [
-          "2026-11-16-flagship-uk-origination-lab"
+          "2026-12-17-captor-isomorphic"
         ]
       },
       {
@@ -283,7 +238,6 @@
         "direction": "Positioning for AI-biotech IPOs, late rounds and data partnerships",
         "detail": "ARK and Duquesne indicated about 40% of Iambic's IPO, ARK, Janus Henderson and Driehaus took part in Recursion's $200M follow-on, CPP Investments is in Hexagon's Series C, the UK's Sovereign AI fund co-led Potential Sciences' seed and added supercomputer time, the Abu Dhabi Investment Council and Duke's endowment joined Biossil's $153M round, Abu Dhabi is offering its health data to AI drug companies, and the US Energy Department pledged more than $500M over five years to Biohub's open cell-data effort. Aramco's venture arm Prosperity7 joined INFevo's Chinese virtual-cell Pre-A (more than RMB 100M) on Nov 16. MGX, Temasek and the UK Sovereign AI Fund all returned for Isomorphic's $5B Series C (Nov 17). IQT, the US intelligence community's venture arm, backed Tesorai's $5.3M proteomics-data seed on Nov 18. Oman's sovereign fund led MegaRobo's round of nearly $200M (Nov 19) for AI-run robotic labs, the first Gulf-led lab-automation deal in the window. Perceptive Advisors co-led and BVF Partners joined Epana's $118M launch on Dec 8, crossover money going into an AI-first company before it has named a drug.",
         "evidence": [
-          "2026-11-16-infevo-pre-a",
           "2026-10-08-isomorphic-series-c-talks",
           "2026-11-18-tesorai-seed",
           "2026-11-19-megarobo-funding",
@@ -307,8 +261,6 @@
         "direction": "Incubating domestic copies of US AI-bio models - virtual cells, agent-run clinical development - and now funding design platforms that sell into consumer longevity",
         "detail": "On Nov 16 Qiming incubated and solely funded CataX AI's RMB 40M seed for agent-run early clinical development, and XtalPi-incubated INFevo raised more than RMB 100M for a virtual-cell model, with HongShan, Shunwei and Songhe adding to their stakes. Their two Nov 9 precedents, Golden Tripod in Tourson Intelligence's Pre-A rounds and Zero2IPO's fund in Sanyou's Series C, have aged out of the window. Rounds are small in dollars and mostly undisclosed in USD, but the bets mirror Formation Bio and the US virtual-cell push. On Nov 19 Legend Capital led YuanShi Tech's Pre-A of nearly RMB 300M for virtual-cell models, with CDH, CMC Capital and a JD.com-linked fund new to the cap table, the second Chinese virtual-cell round in three days and roughly three times INFevo's. IDG Capital joined on Nov 18, leading OneX Intelligence's first round (several hundred million yuan, amount undisclosed) for a university-born virtual-cell and life-science model company, so three Chinese virtual-cell rounds landed in four days, each paired with an in-house lab. Haohe Capital extended the pattern into manufacturing on Nov 27, leading Liying Bio's Series A+ of more than RMB 100M for AI protein design tied to cell-free expression and GMP production, with a Shenzhen district state group alongside. Huagai Capital joined late in November, leading a more-than-RMB 100M angel round on Nov 26 for Beijing's GeneSight, with iFlytek Ventures among seven backers, for a virtual-cell model trained on patient-sample rather than cell-line perturbations, making four Chinese virtual-cell rounds in under two weeks. Virtual-cell companies are now also tying up with domestic tool makers: Vitaura (FreeS Fund and Baidu among its backers) signed MGI Tech on Dec 9 to produce perturbation data at scale, terms undisclosed. On Dec 14 Huakong Fund, which also backed INFevo, joined Kangjun, Zero One, Kaitai and Qiji in Baiyao Technology's two latest rounds (amounts undisclosed), the fifth Chinese virtual-cell company to raise in about a month and the third to pair its model with an in-house data lab. XtalPi moved from incubator to exporter on Dec 16, giving Korea's JW Holdings a five-year exclusive on sales of its autonomous lab systems to Korean pharma, battery and materials customers after JW Pharmaceutical twice expanded an installation of its own; no terms were disclosed. Qiming led again on Dec 18, putting more than RMB 100M of seed money into Biowings, the biologics company Shanghai protein-AI firm Tianwu spun out in March, with Yuanhe, Herb Capital, Yirui Star and Futeng joining and Tianwu keeping control — model company upstairs, venture-funded asset company below. Danlu Capital led AtomFlow's round of more than RMB 10M on Dec 28, with Longhua Capital, Future Light and the device maker Lepu Medical joining, for chemistry-reading infrastructure rather than a drug pipeline.",
         "evidence": [
-          "2026-11-16-catax-ai-seed",
-          "2026-11-16-infevo-pre-a",
           "2026-11-18-onex-intelligence-first-round",
           "2026-11-19-yuanshi-pre-a",
           "2026-11-26-genesight-angel",
@@ -344,15 +296,15 @@
         ]
       },
       {
-        "player": "National governments funding the shared layer (UK's UKRI/Mission One, Korea's Ministry of Science and ICT)",
+        "player": "Public funders of the shared layer (UK's UKRI/Mission One, Korea's Ministry of Science and ICT, the EU's European Innovation Council)",
         "kind": "Sovereign & state",
-        "direction": "Paying for the pre-competitive layer - open data, shared models, tools and now the design-test-retrain loop - rather than backing individual companies",
-        "detail": "The UK's Dec 17 Mission One award puts £34.5M through UKRI into open datasets, models and tools, with the call detailed in January and a council drawn from Wellcome, Boltz, Recursion, the MHRA and EMBL-EBI. Korea's Dec 23 plan is the same instinct with a different emphasis: within 873.6 billion won of 2027 bio and medical R&D, 42.0 billion won funds two AI-bio hubs and a cancer foundation model, 57.8 billion won funds bio data including an antibody-focused centre, and the next-generation drug hub is told to demonstrate an AI-design, robot-test, retrain circuit. Neither state takes a stake; both are buying what private money will not share.",
+        "direction": "Paying for the pre-competitive layer - open data, shared models, tools, the design-test-retrain loop and now the instruments that generate the data - rather than backing individual champions",
+        "detail": "The UK's GBP 34.5M Mission One award (Dec 17) buys no equity at all, funding open datasets, models and tools towards a 100-day preclinical target, with the call detailed this month. Korea's Dec 23 plan goes further down the pipeline: inside 873.6 billion won of 2027 bio and medical R&D sit 42.0 billion won for two AI-bio hubs and an intractable-cancer foundation model, 57.8 billion won for bio data including an antibody-focused centre, and an instruction to the next-generation drug hub to show models designing candidates, robots testing them and the models retraining on the results - which reads as an answer to Korean pharma renting Lilly's models for nothing. The EU's EIC Accelerator award to Cellbox Labs (Nov 25) is the same logic at the smallest scale and the furthest edge: EUR 2.5M of grant with up to EUR 4M of equity behind it, to a Riga instrument maker, for the closed experimental loop rather than for a model or a molecule.",
         "evidence": [
           "2026-12-17-uk-mission-one",
           "2026-12-23-korea-msit-bio-rd-2027",
-          "2026-10-08-isomorphic-series-c-talks",
-          "2026-11-16-flagship-uk-origination-lab"
+          "2026-11-25-cellbox-labs-eic",
+          "2026-10-08-isomorphic-series-c-talks"
         ]
       },
       {
@@ -406,13 +358,13 @@
     ],
     "watchlist": [
       "J.P. Morgan week (Jan 11-14): whether the pharma-AI deals announced there carry disclosed upfronts, after a December in which almost none did.",
-      "Whether the first closed Western venture round in more than three weeks lands in the first full week of January, and at what size - the dashboard's seven-day venture counter has been carried since Christmas by a single $1.5M seed, because none of the four Chinese rounds in that span disclosed a figure.",
-      "Whether the Chinese rounds of the past fortnight (Foundry Bio, Qijia, AtomFlow, Biowings) ever publish sizes, valuations or leads once the new year starts, or whether floors and bands are now the norm in that market.",
-      "Whether Peptidus names an animal health licensee or publishes proof-of-concept data on the mastitis antimicrobial, which is the test of whether veterinary licensing can fund a design platform.",
+      "Whether the first closed Western venture round in more than two weeks lands in the first full week of January, and at what size - the seven-day venture counter has been carried since Christmas by a single $1.5M Brazilian seed.",
+      "Whether the Chinese rounds of the past fortnight (Foundry Bio, Qijia, AtomFlow, Biowings) ever publish sizes, valuations or leads now that the year has turned, or whether floors and bands are permanent in that market.",
+      "Whether Cellbox Labs actually draws the EUR 4M equity tranche behind its EIC grant, and on what terms - EIC approval and EIC investment are separate events, and the gap between them is the real test of blended finance.",
       "Whether J&J or LabGenius ever name a target, a payment or an option structure, and whether LabGenius turns two pharma deals in six months into a round.",
       "Which large musculoskeletal indication Formation Bio names for MIV-711, and when Greenpoint Bio puts a late-stage trial on the register - the first testable claim behind the $30M."
     ],
-    "since_last_run": "Quiet run, and the last of the year: nothing qualifying was announced since this morning's brief, so no item was added, none changed status, and nothing aged out of the 45-day window, whose floor stays at Nov 16 with Infevo, Flagship's UK origination lab and CataX AI sitting on it. The window therefore closes 2026 at 84 items and about $5.69B of disclosed closed venture money, and the seven-day venture counter stays at the $1.5M Peptidus seed. All six predictions stand, with none resolved or lapsed; the call on undisclosed data deals and the one on sub-5% upfronts both get another empty day rather than a test, which J.P. Morgan week will provide. Checked and screened out this run: intoDNA's EUR 1M round from Bitspiration Biotech III (Dec 30), a Krakow spinout whose STRIDE assay images DNA damage in single cells and whose AI appears only as a downstream image-analysis tool, CABLES, rather than as the method behind the product; Liman Bio's angel round, which Dealroom wrote up on Dec 31 at $1.5M and a lead that no primary report supports, and which Chinese coverage dates to Oct 19 at tens of millions of RMB led by Shanghai Honghui, well outside the window; Gland Pharma's $2M for a 19.9% stake in Singapore's JTW Therapeutics (filed Dec 29), where no source describes any AI component; and DataMEDS AI's purchase of the TBIA and LymPro blood tests from Todos Medical's estate (Dec 30), a listed-shell asset restructuring already screened out this morning. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and antibody design, biological foundation models, lab automation, clinical-trial AI, IPO filings, the named leaders, and Chinese, Korean, Japanese, European and Latin American coverage; Fierce's fundraising tracker still stops at Dec 17."
+    "since_last_run": "Quiet run, and the first of 2027: nothing qualifying was announced over the new year, so no deal was added from the last three days and none changed status. One item was added as a backfill rather than as news - Cellbox Labs' EIC Accelerator award of Nov 25 (EUR 2.5M grant plus up to EUR 4M equity) for a closed-loop organ-on-chip platform, which earlier runs missed and which falls inside the window. Three items dated Nov 16 aged out: Infevo's virtual-cell Pre-A, Flagship's UK origination lab and CataX AI's seed, so the window floor is now Nov 17 and the count goes from 84 items to 82, with disclosed closed venture money unchanged at about $5.69B because none of the three carried a counted figure. Flagship Pioneering drops out of the movers with those items: every move behind that entry - the Etcelera merger, the Valo-Montai merger and the GBP 100M London origination lab - now sits outside the 45-day window, and nothing has replaced them. All six predictions stand, with none resolved or lapsed; the calls on undisclosed data deals and on sub-5% upfronts each get another empty day rather than a test. Checked and screened out this run: Amorphous's $2.3M Oxford pre-seed (Dec 31) for structuring surgical reports and doctors' notes, which is hospital-records AI rather than biology; AIBotics' extension to Feb 1 of its $22M stock purchase of Empulser (amendment signed Dec 27, announced Dec 31), a defence and wireless-power robotics deal with no life-science angle; Junshi's CD20/CD3 bispecific licence to Fosun Wanbang (Dec 31), which reports no AI component; and Manifold AI's $45M Series A1 for robot control models, which is robotics rather than bio. Searches covered AI drug-discovery funding, AI-biotech M&A, pharma-AI partnerships and licensing, protein and antibody design, biological foundation models, lab automation and self-driving labs, clinical-trial AI, IPO filings, the named leaders, and Chinese, Korean, Japanese, European and Latin American coverage; Fierce's fundraising tracker still stops at Dec 17 and Japan's trade press is down for new-year maintenance until Jan 3."
   },
   "items": [
     {
@@ -526,6 +478,42 @@
       "url": "https://news.pedaily.cn/202612/573761.shtml",
       "source_name": "PEdaily (投资界)",
       "first_seen": "2026-12-28T22:10:00+00:00"
+    },
+    {
+      "id": "2026-12-28-peptidus-seed",
+      "date": "2026-12-28",
+      "type": "Funding",
+      "status": "Closed",
+      "company": "Peptidus Biotech",
+      "counterparty": null,
+      "amount_usd": 1500000,
+      "amount_label": "$1.5M seed (no lead named; Emerge also helped structure the company)",
+      "round": "Seed",
+      "valuation_label": null,
+      "investors": [
+        "SP Ventures",
+        "The Ganesha Lab",
+        "Air Capital",
+        "Emerge"
+      ],
+      "area": "Peptide design for animal health",
+      "summary": "Peptidus, a Brazilian company founded by Bernardo Petriz and Octavio Franco, closed a $1.5M seed round from SP Ventures, the Chilean accelerator The Ganesha Lab and the Argentine fund Air Capital, with the consultancy Emerge both participating and having helped set the company up. It designs therapeutic peptides with an AI platform and licenses them to animal health companies rather than developing them itself; the lead asset is an antimicrobial for bovine mastitis meant to clear the infection without leaving residues in milk, followed by a wound-healing peptide with antibacterial action, and earlier-stage candidates for canine weight control and respiratory infection.",
+      "why_invested": "The investors' stated case, as reported, is that deep tech in Brazil is underfunded because its development cycles outlast most local funds, and that Peptidus is the commercial form of its founders' academic work on antimicrobial peptides. Likely: animal health is the cheapest place to test whether a peptide design platform works at all, because a bovine mastitis product needs a residue-free kill rather than a human safety package, and the company's own route to money is licence fees reported at $500K to $4M an asset plus royalties of 4 to 7 per cent of gross sales, which pays back a seed round at a scale no human therapeutic would.",
+      "whats_next": "Watch for proof-of-concept data on the mastitis antimicrobial and the wound-healing asset, which is what the round is meant to fund, and then for the first named animal health licensee - the business only works if a large veterinary company pays the upfront. The claim worth checking is residue-free clearance in milk, since that is the whole commercial argument against existing antibiotic treatment, and the company's projection of $3B of cumulative revenue through 2040 is its own forecast with nothing yet licensed.",
+      "why_it_matters": "AI peptide design is cheap enough now that a $1.5M seed in Latin America can aim at a real indication, and it is reaching veterinary medicine, where no milestone ladder of the kind pharma pays exists and the money has to come from modest upfronts and royalties instead.",
+      "links": [
+        {
+          "title": "NeoFeed: the round, investors, founders, pipeline and licensing economics",
+          "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/"
+        },
+        {
+          "title": "Descubre.vc: round summary and use of proceeds",
+          "url": "https://www.descubre.vc/en/news/peptidus-raises-usd-1-5-million-in-seed-funding-for-animal-health-2026-12-29"
+        }
+      ],
+      "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/",
+      "source_name": "NeoFeed",
+      "first_seen": "2026-12-31T13:55:00+00:00"
     },
     {
       "id": "2026-12-28-atomflow-round",
@@ -2895,6 +2883,43 @@
       "first_seen": "2026-11-26T21:55:00+00:00"
     },
     {
+      "id": "2026-11-25-cellbox-labs-eic",
+      "date": "2026-11-25",
+      "type": "Funding",
+      "status": "Announced",
+      "company": "Cellbox Labs (Riga)",
+      "counterparty": "European Innovation Council (EIC Accelerator)",
+      "amount_usd": null,
+      "amount_label": "Up to €6.5M of blended EIC Accelerator financing: a €2.5M grant plus up to €4M of equity (the equity tranche is an approval, not a closed investment; no valuation given)",
+      "round": "EIC Accelerator blended finance (grant + equity)",
+      "valuation_label": null,
+      "investors": [
+        "European Innovation Council (EIC Accelerator)"
+      ],
+      "area": "Organ-on-chip data generation with a closed AI loop",
+      "summary": "Cellbox Labs, a Latvian organ-on-chip maker, was approved for up to €6.5M of blended EIC Accelerator financing - a €2.5M grant and up to €4M of equity - to turn its chips into a closed-loop discovery platform. The plan has three parts: human tissue models that can be run alongside complex microbial communities, automated experiments instrumented with sensors, microscopy and environmental control, and a model layer that reads each run and sets the conditions for the next one. The company aims it at drug discovery, microbiome therapeutics and nutrition research.",
+      "why_invested": "The EIC does not publish a per-company rationale, and the award sits inside a European push to fund alternatives to animal testing. Likely: the instrument is the cheap part of this bet and the data loop is the asset. A chip that merely reports a readout competes with every other assay vendor; a chip whose model chooses the next experiment compounds its own training set, and the EIC's blended structure - grant first, equity only behind it - reads as paying for that build rather than buying into a product that already sells.",
+      "whats_next": "Watch whether the €4M equity tranche is actually drawn and on what terms, since EIC approval and EIC investment are not the same event. Beyond that: whether the closed loop ships as a product or stays an internal research programme, whether any pharma or nutrition customer is named, and whether the gut-microbiome configuration produces a published dataset rather than a demonstration.",
+      "why_it_matters": "European public money is buying the experiment-generating layer under AI biology, and buying it in a country with no AI-drug champion to back instead.",
+      "links": [
+        {
+          "title": "Bionity: EIC Accelerator award, the €2.5M/€4M split and the three planned developments",
+          "url": "https://www.bionity.com/en/news/1190418/cellbox-labs-secures-up-to-6-5-million-in-eic-accelerator-funding-to-develop-ai-powered-organ-on-chip-platform.html"
+        },
+        {
+          "title": "Dealroom News: the grant in the context of Europe's non-animal testing push",
+          "url": "https://dealroom.co/news/175770-latvia-s-cellbox-labs-lands-2-5m-eic-grant-for-ai-organ-on-chip/"
+        },
+        {
+          "title": "ArcticStartup: what the platform does and how the AI adjusts later experiments",
+          "url": "https://arcticstartup.com/cellbox-labs-raises-e6-5m/"
+        }
+      ],
+      "url": "https://www.bionity.com/en/news/1190418/cellbox-labs-secures-up-to-6-5-million-in-eic-accelerator-funding-to-develop-ai-powered-organ-on-chip-platform.html",
+      "source_name": "Bionity",
+      "first_seen": "2027-01-01T13:55:00+00:00"
+    },
+    {
       "id": "2026-11-24-leash-bio-financing",
       "date": "2026-11-24",
       "type": "Funding",
@@ -3464,160 +3489,6 @@
           "url": "https://www.bloomberg.com/news/articles/2026-11-04/isomorphic-labs-in-talks-for-about-5-billion-in-funding"
         }
       ]
-    },
-    {
-      "id": "2026-11-16-infevo-pre-a",
-      "date": "2026-11-16",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "INFevo (Boundless Evolution)",
-      "counterparty": null,
-      "amount_usd": null,
-      "amount_label": "Over RMB 100M",
-      "round": "Pre-A",
-      "valuation_label": null,
-      "investors": [
-        "Xinglian Capital",
-        "Prosperity7 Ventures",
-        "Huagai Capital",
-        "Huakong Fund",
-        "DT Capital",
-        "Shunwei Capital",
-        "HongShan",
-        "Songhe Capital"
-      ],
-      "area": "Virtual cell foundation model + automated wet lab",
-      "summary": "Beijing-based INFevo, incubated by XtalPi and co-founded by XtalPi's chief innovation officer Lai Lipeng, raised more than RMB 100M in a Pre-A, five months after a tens-of-millions-yuan angel round. It builds OCOO, a multi-omics virtual-cell foundation model that predicts how cells respond to drugs and gene perturbations, and checks those predictions in its own automated cell-experiment lab.",
-      "why_invested": "Likely: backers including Aramco's Prosperity7 and returning investors Shunwei, HongShan and Songhe are buying a Chinese entrant in the virtual-cell race with a built-in data engine and XtalPi's industry ties. The company says the money goes to model R&D, a bigger automated dry-wet experiment loop and partnerships; Chinese press call it the largest single round for a Chinese virtual-cell company, a claim not independently checked.",
-      "whats_next": "Watch for a first named pharma or hospital partner, published benchmarks for OCOO against open perturbation datasets, the scale of its in-house perturbation data, and whether XtalPi folds INFevo predictions into its own pharma deals (such as Pierre Fabre).",
-      "why_it_matters": "Virtual-cell models are now drawing money in China as well as the US, and the winning pitch pairs a model with its own data-generating lab rather than a model alone.",
-      "links": [
-        {
-          "title": "PEdaily (Chinese): INFevo closes Pre-A of more than RMB 100M",
-          "url": "https://news.pedaily.cn/202611/571905.shtml"
-        },
-        {
-          "title": "Bytes Europe: Boundless Evolution secures over ¥100M Pre-A",
-          "url": "https://www.byteseu.com/2525439/"
-        },
-        {
-          "title": "Tech Startups: Startup funding news, Nov 16, 2026 (INFevo)",
-          "url": "https://techstartups.com/2026/11/16/startup-funding-news-today-november-16-2026-blackbird-coffee-daisytuner-stark-future-seawolf-stoa-more/"
-        }
-      ],
-      "url": "https://news.pedaily.cn/202611/571905.shtml",
-      "source_name": "PEdaily",
-      "first_seen": "2026-11-16T21:54:00+00:00"
-    },
-    {
-      "id": "2026-11-16-flagship-uk-origination-lab",
-      "date": "2026-11-16",
-      "type": "Funding",
-      "status": "Announced",
-      "company": "Flagship Pioneering (Flagship Origination Lab, UK)",
-      "counterparty": null,
-      "amount_usd": 131940000,
-      "amount_label": "£100M (~$132M) initial commitment; aims to draw £500M+ from partners",
-      "round": "Company-creation lab commitment (Flagship's own capital)",
-      "valuation_label": null,
-      "investors": [
-        "Flagship Pioneering"
-      ],
-      "area": "AI-native biotech company creation",
-      "summary": "Flagship Pioneering, the company-builder behind Moderna, is opening its first origination lab outside Massachusetts, anchored at its London office, and has committed an initial £100M to conceive and build AI-native biotech companies in the UK. It plans to recruit about 50 scientist-entrepreneurs and to bring in partners such as the MHRA, UK Biobank and the Crick Institute rather than buy into existing UK companies.",
-      "why_invested": "Per Reuters, Noubar Afeyan's main draw is the NHS and its patient data, which lets teams pick disease targets from real-world evidence before any molecule is made; Flagship also cites UK AI talent and a regulator it sees as forward-leaning. It hopes its £100M will pull in £500M or more from universities, corporates and other funders.",
-      "whats_next": "Watch for the first UK-born Flagship companies and their founding datasets, which partners actually put money in toward the £500M goal, any formal NHS or UK Biobank data agreement, and whether UK state funds (Sovereign AI, British Business Bank) co-invest. Generate Biomedicines' early asthma trial in Manchester is the existing UK foothold.",
-      "why_it_matters": "The largest US company-creation firm is now treating national patient data as the scarce input for AI drug discovery and moving its factory to where that data sits.",
-      "links": [
-        {
-          "title": "Reuters (via 93.3 The Drive): Flagship bets £100M to build AI-driven drug companies in Britain",
-          "url": "https://www.933thedrive.com/2026/11/16/venture-firm-flagship-bets-100-million-to-build-ai-driven-drug-companies-in-britain/"
-        },
-        {
-          "title": "Pharmaceutical Technology: Flagship expands to UK with £100M AI-native lab",
-          "url": "https://www.pharmaceutical-technology.com/news/flagship-pioneering-uk-expansion-100m-ai-native-lab/"
-        },
-        {
-          "title": "Yahoo News: Reuters report on the Flagship UK lab",
-          "url": "https://www.yahoo.com/news/articles/venture-firm-flagship-bets-100-191856697.html"
-        }
-      ],
-      "url": "https://www.933thedrive.com/2026/11/16/venture-firm-flagship-bets-100-million-to-build-ai-driven-drug-companies-in-britain/",
-      "source_name": "Reuters",
-      "first_seen": "2026-11-16T21:54:00+00:00"
-    },
-    {
-      "id": "2026-11-16-catax-ai-seed",
-      "date": "2026-11-16",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "CataX AI",
-      "counterparty": "Qiming Venture Partners",
-      "amount_usd": null,
-      "amount_label": "RMB 40M",
-      "round": "Seed",
-      "valuation_label": null,
-      "investors": [
-        "Qiming Venture Partners"
-      ],
-      "area": "Agentic AI for clinical development",
-      "summary": "Shanghai-based CataX AI, incubated by Qiming Venture Partners, raised a RMB 40M seed with Qiming as the only investor. Instead of discovering molecules, it plans to license or co-develop preclinical and early clinical assets and run them to clinical proof of concept with a small team in which one clinical lead directs AI agents for literature review, document drafting and data work.",
-      "why_invested": "Likely: Qiming is betting that the cost and speed of early clinical development, not molecule design, is where agents can save the most, and that China's deep supply of licensable early assets gives a lean asset-buyer plenty to choose from. The founders pair Microsoft Research Asia AI experience with more than 15 years in clinical development.",
-      "whats_next": "Watch for its first in-licensed or co-developed asset, the first IND or trial run under its one-lead-plus-agents model, and a larger round once a program reaches proof of concept; an out-licence to a Western partner would be the exit route.",
-      "why_it_matters": "The buy-and-develop model of Formation Bio and Biossil now has a Chinese seed-stage version, which suggests agent-run clinical development is becoming its own category on both sides of the Pacific.",
-      "links": [
-        {
-          "title": "TechNode: CataX AI raises RMB 40M to bring AI agents into clinical drug development",
-          "url": "https://technode.com/2026/11/16/catax-ai-raises-rmb-40-million-to-bring-ai-agents-into-clinical-drug-development/"
-        },
-        {
-          "title": "Dealroom: Qiming backs AI-native biotech CataX AI in sole seed bet",
-          "url": "https://dealroom.co/news/172821-qiming-backs-ai-native-biotech-catax-ai-in-sole-seed-bet/"
-        },
-        {
-          "title": "PEdaily (Chinese): CataX AI completes seed round, Qiming sole investor",
-          "url": "https://news.pedaily.cn/202611/571895.shtml"
-        }
-      ],
-      "url": "https://technode.com/2026/11/16/catax-ai-raises-rmb-40-million-to-bring-ai-agents-into-clinical-drug-development/",
-      "source_name": "TechNode",
-      "first_seen": "2026-11-16T21:54:00+00:00"
-    },
-    {
-      "id": "2026-12-28-peptidus-seed",
-      "date": "2026-12-28",
-      "type": "Funding",
-      "status": "Closed",
-      "company": "Peptidus Biotech",
-      "counterparty": null,
-      "amount_usd": 1500000,
-      "amount_label": "$1.5M seed (no lead named; Emerge also helped structure the company)",
-      "round": "Seed",
-      "valuation_label": null,
-      "investors": [
-        "SP Ventures",
-        "The Ganesha Lab",
-        "Air Capital",
-        "Emerge"
-      ],
-      "area": "Peptide design for animal health",
-      "summary": "Peptidus, a Brazilian company founded by Bernardo Petriz and Octavio Franco, closed a $1.5M seed round from SP Ventures, the Chilean accelerator The Ganesha Lab and the Argentine fund Air Capital, with the consultancy Emerge both participating and having helped set the company up. It designs therapeutic peptides with an AI platform and licenses them to animal health companies rather than developing them itself; the lead asset is an antimicrobial for bovine mastitis meant to clear the infection without leaving residues in milk, followed by a wound-healing peptide with antibacterial action, and earlier-stage candidates for canine weight control and respiratory infection.",
-      "why_invested": "The investors' stated case, as reported, is that deep tech in Brazil is underfunded because its development cycles outlast most local funds, and that Peptidus is the commercial form of its founders' academic work on antimicrobial peptides. Likely: animal health is the cheapest place to test whether a peptide design platform works at all, because a bovine mastitis product needs a residue-free kill rather than a human safety package, and the company's own route to money is licence fees reported at $500K to $4M an asset plus royalties of 4 to 7 per cent of gross sales, which pays back a seed round at a scale no human therapeutic would.",
-      "whats_next": "Watch for proof-of-concept data on the mastitis antimicrobial and the wound-healing asset, which is what the round is meant to fund, and then for the first named animal health licensee - the business only works if a large veterinary company pays the upfront. The claim worth checking is residue-free clearance in milk, since that is the whole commercial argument against existing antibiotic treatment, and the company's projection of $3B of cumulative revenue through 2040 is its own forecast with nothing yet licensed.",
-      "why_it_matters": "AI peptide design is cheap enough now that a $1.5M seed in Latin America can aim at a real indication, and it is reaching veterinary medicine, where no milestone ladder of the kind pharma pays exists and the money has to come from modest upfronts and royalties instead.",
-      "links": [
-        {
-          "title": "NeoFeed: the round, investors, founders, pipeline and licensing economics",
-          "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/"
-        },
-        {
-          "title": "Descubre.vc: round summary and use of proceeds",
-          "url": "https://www.descubre.vc/en/news/peptidus-raises-usd-1-5-million-in-seed-funding-for-animal-health-2026-12-29"
-        }
-      ],
-      "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/",
-      "source_name": "NeoFeed",
-      "first_seen": "2026-12-31T13:55:00+00:00"
     }
   ]
 }

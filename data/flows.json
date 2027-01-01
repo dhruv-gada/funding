@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T22:10:00+00:00",
+  "last_updated": "2027-01-01T13:55:00+00:00",
   "since": "2026-01-01",
   "method": {
     "cash": "Cash view: venture rounds count the full round size, split evenly across the named lead investors (or labelled 'Lead not named'). Partnerships count only disclosed upfront payments. Acquisitions count the disclosed upfront price. IPOs count gross proceeds.",
@@ -503,9 +503,14 @@
           "label": "Shanghai STVC and Minhang's Minjin co-fund Qijia's organoid data platform (Dec 28)",
           "amount": "Tens of millions of RMB",
           "deal": "v-qijia"
+        },
+        {
+          "label": "The EU's EIC funds a Latvian organ-chip maker to put a model in charge of its experiments",
+          "amount": "€2.5M grant + up to €4M equity",
+          "deal": "v-cellbox"
         }
       ],
-      "insight": "Sovereign and state funds mostly join late-stage rounds as co-investors and lead only small local deals, though the UK's Sovereign AI now co-leads seeds and pays partly in compute (Potential Sciences). The pattern looks like industrial policy, with each country backing its own champions. France's Bpifrance joined Orakl's Series A as a co-investor (Nov 12), fitting the same co-investor pattern. Shanghai's state tech investor leading Tourson Intelligence's Pre-A (Nov 9) is another local-lead case, two weeks after China Life Capital led BioGeometry's A+. The US joins through IQT, the intelligence community's venture arm, which backed Tesorai's $5.3M seed (Nov 18) for re-mining archived proteomics data, after its earlier stake in Lila Sciences. Oman's lead on MegaRobo's round of nearly $200M (Nov 19) breaks the co-investor pattern at scale: a Gulf sovereign leading a late round in a Chinese lab-automation company, with Belt and Road expansion as the stated use. The newest step, Shanghai's state manager in Xellar (Nov 18), shows state money moving from models into the human-tissue data that trains them. Local Chinese state money is also following design into production: a Guangming district group joined Liying Bio's Series A+ (Nov 27), which pays for GMP capacity and design-and-test machines rather than a drug pipeline. The UK's Dec 17 Mission One award is the first step on this chain that buys no stake at all: £34.5M through UKRI for open datasets, models and tools any scientist can use, with the call detailed in January — states funding the shared layer as private money concentrates in proprietary models. Korea's Dec 23 plan takes the same no-stake route a step further: inside 873.6 billion won of 2027 bio and medical R&D, 42.0 billion won funds two AI-bio hubs and a foundation model for intractable cancers, 57.8 billion won funds bio data including an antibody-focused centre, and the next-generation drug hub is told to demonstrate models designing candidates, robots testing them and the models retraining on the results. It reads as a direct answer to Korean pharma renting foreign models for free, which is what ABL Bio and Dong-A ST have just done with Lilly. The newest step is the smallest and the most telling: state money is now buying the human-tissue data that AI organ and cell models train on, not the models."
+      "insight": "Sovereign and state funds mostly join late-stage rounds as co-investors and lead only small local deals, though the UK's Sovereign AI now co-leads seeds and pays partly in compute (Potential Sciences). The pattern looks like industrial policy, with each country backing its own champions. France's Bpifrance joined Orakl's Series A as a co-investor (Nov 12), fitting the same co-investor pattern. Shanghai's state tech investor leading Tourson Intelligence's Pre-A (Nov 9) is another local-lead case, two weeks after China Life Capital led BioGeometry's A+. The US joins through IQT, the intelligence community's venture arm, which backed Tesorai's $5.3M seed (Nov 18) for re-mining archived proteomics data, after its earlier stake in Lila Sciences. Oman's lead on MegaRobo's round of nearly $200M (Nov 19) breaks the co-investor pattern at scale: a Gulf sovereign leading a late round in a Chinese lab-automation company, with Belt and Road expansion as the stated use. The newest step, Shanghai's state manager in Xellar (Nov 18), shows state money moving from models into the human-tissue data that trains them. Local Chinese state money is also following design into production: a Guangming district group joined Liying Bio's Series A+ (Nov 27), which pays for GMP capacity and design-and-test machines rather than a drug pipeline. The UK's Dec 17 Mission One award is the first step on this chain that buys no stake at all: £34.5M through UKRI for open datasets, models and tools any scientist can use, with the call detailed in January — states funding the shared layer as private money concentrates in proprietary models. Korea's Dec 23 plan takes the same no-stake route a step further: inside 873.6 billion won of 2027 bio and medical R&D, 42.0 billion won funds two AI-bio hubs and a foundation model for intractable cancers, 57.8 billion won funds bio data including an antibody-focused centre, and the next-generation drug hub is told to demonstrate models designing candidates, robots testing them and the models retraining on the results. It reads as a direct answer to Korean pharma renting foreign models for free, which is what ABL Bio and Dong-A ST have just done with Lilly. The newest step is the smallest and the most telling: state money is now buying the human-tissue data that AI organ and cell models train on, not the models. The newest step moves the pattern to the EU level and to its edge: the European Innovation Council's blended award to Cellbox Labs (Nov 25) puts EUR 2.5M of grant, with up to EUR 4M of equity behind it, into a Riga instrument maker building a closed experimental loop, inside Europe's push for alternatives to animal testing. Where a state has no AI-drug champion to fund, it funds the machine that generates the data one would need - and it pays grant first, equity second."
     },
     {
       "id": "c-downstream",
@@ -4386,6 +4391,27 @@
       "note": "Closed Nov 25, 2026. Price disclosed only in euros (about €22M, all cash), so not counted in USD totals. Bioinformatics and ML software that ranks antibody candidates from sequencing data; to be integrated with LiveDesign for Biologics."
     },
     {
+      "id": "v-cellbox",
+      "date": "2026-11-25",
+      "type": "Venture",
+      "company": "Cellbox Labs",
+      "sector": "Lab automation & robotics",
+      "round": "EIC Accelerator blended finance (grant + equity)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Up to €6.5M blended: €2.5M grant plus up to €4M equity",
+      "payers": [
+        {
+          "name": "European Innovation Council (EIC Accelerator)",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "participants": [],
+      "url": "https://www.bionity.com/en/news/1190418/cellbox-labs-secures-up-to-6-5-million-in-eic-accelerator-funding-to-develop-ai-powered-organ-on-chip-platform.html",
+      "source_name": "Bionity",
+      "note": "Riga organ-on-chip maker funded to add sensors, microscopy and a model that sets each next experiment. Amounts left in euros and both USD fields null: the grant is EUR 2.5M but the EUR 4M equity tranche is an approval rather than a closed investment, and no conversion date is published."
+    },
+    {
       "id": "v-genesight",
       "date": "2026-11-26",
       "type": "Venture",
@@ -5847,91 +5873,6 @@
       "note": "AI infrastructure for chemistry R&D - a molecular language, optical structure recognition and research agents - rather than a drug pipeline. Cash left null because only a floor of RMB 10M was reported."
     },
     {
-      "id": "v-qijia",
-      "date": "2026-12-28",
-      "type": "Venture",
-      "company": "Qijia Technology (淇嘉科技)",
-      "sector": "Targets, delivery & biology",
-      "round": "Pre-A",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Tens of millions of RMB (数千万元; exact size undisclosed)",
-      "payers": [
-        {
-          "name": "Huafang Capital",
-          "kind": "Venture capital"
-        },
-        {
-          "name": "Shanghai Science and Technology Venture Capital",
-          "kind": "Sovereign & state"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Minjin Investment (Minhang)",
-          "kind": "Sovereign & state"
-        }
-      ],
-      "url": "https://news.pedaily.cn/202612/573761.shtml",
-      "source_name": "PEdaily (投资界)",
-      "note": "Human organoid data generation plus AI virtual organ models; more than twenty catalogue organoid products. Cash left null because only '数千万元' was reported."
-    },
-    {
-      "id": "v-foundry-bio",
-      "date": "2026-12-30",
-      "type": "Venture",
-      "company": "Foundry Bio (Guangzhou)",
-      "sector": "Protein & antibody design",
-      "round": "New round (not named)",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "Tens of millions of US dollars (千万美元级; exact size undisclosed)",
-      "payers": [
-        {
-          "name": "Yunqi Capital",
-          "kind": "Venture capital"
-        }
-      ],
-      "participants": [
-        {
-          "name": "Baidu (Baidu Ventures)",
-          "kind": "Big tech & AI labs"
-        },
-        {
-          "name": "Unnamed healthcare fund",
-          "kind": "Undisclosed"
-        },
-        {
-          "name": "Existing shareholders",
-          "kind": "Undisclosed"
-        }
-      ],
-      "url": "https://news.pedaily.cn/202612/573855.shtml",
-      "source_name": "PEdaily (投资界)",
-      "note": "Generative protein design (ProTEUS) for longevity, sold through consumer health products as well as a drug pipeline. Cash left null because only '千万美元级' was reported."
-    },
-    {
-      "id": "p-rundo-taya",
-      "date": "2026-12-29",
-      "type": "Partnership",
-      "company": "Taya Tech (泰雅智研, Tigermed)",
-      "sector": "Clinical & development AI",
-      "round": "Strategic cooperation across clinical services",
-      "cash_usd": null,
-      "headline_usd": null,
-      "amount_label": "No terms disclosed",
-      "payers": [
-        {
-          "name": "Rundo Pharma",
-          "kind": "Pharma"
-        }
-      ],
-      "participants": [],
-      "url": "https://flcube.com/rundo-pharma-and-tigermed-affiliate-taya-tech-sign-ai-cooperation-across-clinical-services/",
-      "source_name": "FLCube",
-      "note": "AI deployed across medical writing, clinical operations, data management, pharmacovigilance, quality and translation in Rundo's studies. No fee, pilot timeline or performance commitment reported, so both amounts are null."
-    },
-    {
       "id": "v-peptidus",
       "date": "2026-12-28",
       "type": "Venture",
@@ -5968,6 +5909,91 @@
       "url": "https://neofeed.com.br/startups/fersen-lambranho-e-denis-minev-apostaram-na-deep-tech-brasileira-o-vc-agora-confirma-a-tese/",
       "source_name": "NeoFeed",
       "note": "AI-designed peptides licensed to animal health companies; lead asset an antimicrobial for bovine mastitis. No lead investor named; Emerge is a consultancy that helped structure the company as well as investing."
+    },
+    {
+      "id": "v-qijia",
+      "date": "2026-12-28",
+      "type": "Venture",
+      "company": "Qijia Technology (淇嘉科技)",
+      "sector": "Targets, delivery & biology",
+      "round": "Pre-A",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Tens of millions of RMB (数千万元; exact size undisclosed)",
+      "payers": [
+        {
+          "name": "Huafang Capital",
+          "kind": "Venture capital"
+        },
+        {
+          "name": "Shanghai Science and Technology Venture Capital",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Minjin Investment (Minhang)",
+          "kind": "Sovereign & state"
+        }
+      ],
+      "url": "https://news.pedaily.cn/202612/573761.shtml",
+      "source_name": "PEdaily (投资界)",
+      "note": "Human organoid data generation plus AI virtual organ models; more than twenty catalogue organoid products. Cash left null because only '数千万元' was reported."
+    },
+    {
+      "id": "p-rundo-taya",
+      "date": "2026-12-29",
+      "type": "Partnership",
+      "company": "Taya Tech (泰雅智研, Tigermed)",
+      "sector": "Clinical & development AI",
+      "round": "Strategic cooperation across clinical services",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "No terms disclosed",
+      "payers": [
+        {
+          "name": "Rundo Pharma",
+          "kind": "Pharma"
+        }
+      ],
+      "participants": [],
+      "url": "https://flcube.com/rundo-pharma-and-tigermed-affiliate-taya-tech-sign-ai-cooperation-across-clinical-services/",
+      "source_name": "FLCube",
+      "note": "AI deployed across medical writing, clinical operations, data management, pharmacovigilance, quality and translation in Rundo's studies. No fee, pilot timeline or performance commitment reported, so both amounts are null."
+    },
+    {
+      "id": "v-foundry-bio",
+      "date": "2026-12-30",
+      "type": "Venture",
+      "company": "Foundry Bio (Guangzhou)",
+      "sector": "Protein & antibody design",
+      "round": "New round (not named)",
+      "cash_usd": null,
+      "headline_usd": null,
+      "amount_label": "Tens of millions of US dollars (千万美元级; exact size undisclosed)",
+      "payers": [
+        {
+          "name": "Yunqi Capital",
+          "kind": "Venture capital"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Baidu (Baidu Ventures)",
+          "kind": "Big tech & AI labs"
+        },
+        {
+          "name": "Unnamed healthcare fund",
+          "kind": "Undisclosed"
+        },
+        {
+          "name": "Existing shareholders",
+          "kind": "Undisclosed"
+        }
+      ],
+      "url": "https://news.pedaily.cn/202612/573855.shtml",
+      "source_name": "PEdaily (投资界)",
+      "note": "Generative protein design (ProTEUS) for longevity, sold through consumer health products as well as a drug pipeline. Cash left null because only '千万美元级' was reported."
     }
   ]
 }
