@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-01T13:55:00+00:00",
-  "run_label": "Morning brief · Jan 1, 2027",
+  "last_updated": "2027-01-01T21:55:00+00:00",
+  "run_label": "Evening brief · Jan 1, 2027",
   "intro": "Projects you could start this week, each tied to the deals that make it timely. Every idea lists open datasets with links, a first milestone you can hit in about two weeks, and what you need to run it. Refreshed with the twice-daily deals brief.",
-  "since_last_run": "Two ideas updated, none added or retired. Cellbox Labs' EIC Accelerator award of Nov 25 (EUR 2.5M grant plus up to EUR 4M equity, backfilled into the deals brief this run) was added as evidence to the human-cell versus rat liver-injury benchmark, where it is public money betting that a human-tissue readout beats the animal study, and to the benchtop self-driving-lab project, where it funds a closed experimental loop at a scale an academic group could match. Nothing qualifying was announced over the new year, so no other idea gained evidence, and the four candidates screened out of the deals brief - an Oxford hospital-notes pre-seed, a defence robotics extension, an antibody licence with no AI component and a robot-control round - open no angle the current ideas miss. The dataset links on both updated ideas were re-checked and load: DILIrank 2.0 at 1,336 drugs, Open TG-GATEs at 170 compounds under CC BY-SA, ProteinGym under MIT and FLIP under AFL-3.0. Eleven ideas stay active, one above the usual range, so the next run that adds one should retire the weakest first; on current reading that is still the ALS digital-twin control arm, untouched since Dec 2.",
+  "since_last_run": "No changes to the ideas this run. Nothing qualifying was announced on New Year's Day after the morning brief, so no idea gained evidence and none was added or retired; eleven remain active, and the ALS digital-twin control arm is still the first candidate to retire when a new idea is added.",
   "ideas": [
     {
       "id": "virtual-cell-scaling-test",
